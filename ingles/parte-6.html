@@ -3002,6 +3002,20 @@ No inglês britânico, dizer &quot;menos&quot; muitas vezes significa &quot;muit
 
 
 
+<style id="en-override-hl-css">
+body::before { display: none !important; content: none !important; }
+#hl-floating-sidebar-toggle, body.barra-oculta #hl-floating-sidebar-toggle {
+  position: fixed !important; top: auto !important; bottom: 16px !important; right: 16px !important; left: auto !important; z-index: 45 !important;
+}
+#btn-floating-marcacoes {
+  min-width: 0 !important; height: 34px !important; padding: 0 13px !important; font-size: 12px !important;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.22) !important;
+}
+@media (max-width: 1100px) {
+  main, body.barra-oculta main { padding-top: 22px !important; }
+  body.menu-aberto .lateral { z-index: 70 !important; top: 45px !important; }
+}
+</style>
 <script id="en-topbar-js">
 (function(){
   var sumBtn = document.getElementById("en-sumario-btn");
