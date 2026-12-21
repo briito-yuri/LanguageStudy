@@ -1,0 +1,1576 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inglês · Parte 8 · TI Avançado — Gabarito Comentado</title>
+<script>try{var t=(localStorage.getItem("tema-v10")||localStorage.getItem("tema"));if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%278%27 fill=%27%232B5942%27/%3E%3Ctext x=%2716%27 y=%2722%27 text-anchor=%27middle%27 font-family=%27system-ui,sans-serif%27 font-weight=%27800%27 font-size=%2715%27 fill=%27%23F9F7F2%27%3ELS%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/v10.css">
+</head>
+<body>
+<div class="progresso" aria-hidden="true"><span></span></div>
+
+<header class="topbar" role="banner">
+  <div class="topbar-inner">
+    <a class="topbar-home-link" href="../../index.html">&larr; Idiomas</a>
+    <a class="topbar-logo" href="#topo">Inglês · Parte 8 · TI Avançado</a>
+    <nav class="topbar-nav" aria-label="Navegação por 3 Zonas">
+      <a class="zpill z1" href="#zona-entenda" data-zona="entenda">01 · Entenda</a>
+      <a class="zpill z2" href="#zona-visualize" data-zona="visualize">02 · Visualize</a>
+      <a class="zpill z3" href="#zona-teste" data-zona="teste">03 · Teste</a>
+      <span class="topbar-sep" aria-hidden="true"></span>
+      <span class="topbar-extra"></span>
+      <button class="sumario-btn" type="button" aria-expanded="false" aria-controls="drawer-sumario">Sumário</button>
+    </nav>
+    <button class="tema-btn" type="button">Tema escuro</button>
+  </div>
+</header>
+
+<div class="drawer-backdrop" aria-hidden="true"></div>
+<aside class="drawer" id="drawer-sumario" aria-label="Sumário completo" aria-hidden="true">
+  <div class="drawer-head">
+    <p class="drawer-titulo">Inglês · Parte 8 · TI Avançado</p>
+    <button class="drawer-close" type="button" aria-label="Fechar sumário">&times;</button>
+  </div>
+  <a class="voltar" href="index.html">&larr; Exercícios</a>
+  <nav><a class="nav-capa" href="#topo">Início</a><ol class="nav-unica"><li><a href="#p0-bloco-1-design-docs-rfcs-e-adrs-seção-811-q1q5"><span class="nav-num"></span>Bloco 1 — Design Docs, RFCs e ADRs (Seção 8.11 | Q1–Q5)</a></li><li><a href="#p0-bloco-2-apresentações-técnicas-demos-e-blameless-postmortems"><span class="nav-num"></span>Bloco 2 — Apresentações técnicas, demos e blameless postmortems (Seção 8.12 | Q6–Q10)</a></li><li><a href="#p0-bloco-3-negociação-técnica-liderança-e-gestão-de-incidentes-"><span class="nav-num"></span>Bloco 3 — Negociação técnica, liderança e gestão de incidentes (Seções 8.13 e 8.15 | Q11–Q16)</a></li><li><a href="#p0-bloco-4-escrita-técnica-clara-de-alto-nível-e-erros-típicos-"><span class="nav-num"></span>Bloco 4 — Escrita técnica clara de alto nível e erros típicos de brasileiros em TI (Seções 8.14, 8.16 e Abertura | Q17–Q22)</a></li><li><a href="#p0-bloco-5-compreensão-integradora-e-produção-escrita-avançada-"><span class="nav-num"></span>Bloco 5 — Compreensão integradora e produção escrita avançada (Seções 8.11–8.16 | Q23–Q25)</a></li></ol></nav>
+</aside>
+
+<main id="topo">
+  <header class="capa">
+    <p class="voltar-capa"><a class="voltar" href="index.html">&larr; Exercícios</a></p>
+    <div class="v10-stepper" aria-hidden="true">
+      <span class="step active">01 · Entenda</span>
+      <span class="step">02 · Visualize</span>
+      <span class="step">03 · Teste</span>
+      <span class="step step-kicker"><span>Inglês britânico (UK · RP/SSBE)</span><span>Parte 8 · TI Avançado</span>Gabarito Comentado</span>
+    </div>
+    <h1>Gabarito Comentado — Parte 8 (Bloco 3)<span class="h1-sub">Inglês para TI — Avançado (Arquitetura, Influência e Liderança)</span></h1>
+    <div class="v10-metricas-slot"></div>
+    <nav class="toc"><p class="toc-label">Seções</p><ol><li><span class="toc-n"></span><a href="#p0-bloco-1-design-docs-rfcs-e-adrs-seção-811-q1q5">Bloco 1 — Design Docs, RFCs e ADRs (Seção 8.11 | Q1–Q5)</a></li><li><span class="toc-n"></span><a href="#p0-bloco-2-apresentações-técnicas-demos-e-blameless-postmortems">Bloco 2 — Apresentações técnicas, demos e blameless postmortems (Seção 8.12 | Q6–Q10)</a></li><li><span class="toc-n"></span><a href="#p0-bloco-3-negociação-técnica-liderança-e-gestão-de-incidentes-">Bloco 3 — Negociação técnica, liderança e gestão de incidentes (Seções 8.13 e 8.15 | Q11–Q16)</a></li><li><span class="toc-n"></span><a href="#p0-bloco-4-escrita-técnica-clara-de-alto-nível-e-erros-típicos-">Bloco 4 — Escrita técnica clara de alto nível e erros típicos de brasileiros em TI (Seções 8.14, 8.16 e Abertura | Q17–Q22)</a></li><li><span class="toc-n"></span><a href="#p0-bloco-5-compreensão-integradora-e-produção-escrita-avançada-">Bloco 5 — Compreensão integradora e produção escrita avançada (Seções 8.11–8.16 | Q23–Q25)</a></li></ol></nav>
+    <div class="flow intro" id="zona-entenda"><p><strong class="abre">Referência:</strong> <code>lista-parte8a.md</code> e <code>03-texto-didatico-parte8.md</code> (Bloco 3 — Seções <code>8.11–8.14</code>, Abertura UK × código, Seção <code>8.15</code> — Diálogo 3 e tarefas avançadas, e Seção <code>8.16</code> — erros comuns de brasileiros em TI).<br />
+<strong>Variante-base:</strong> Inglês britânico padrão (<em>UK / RP-SSBE</em>, ortografia britânica na prosa técnica e grafia literal em identificadores de código).</p>
+<blockquote class="nota">
+<p><strong class="abre">Como usar este gabarito:</strong></p>
+<ul>
+<li>Confira suas respostas apenas após concluir cada bloco de questões.</li>
+<li>Nas questões de múltipla escolha, leia tanto a justificativa da alternativa correta quanto o motivo de erro de <strong>cada</strong> alternativa descartada.</li>
+<li>Nas questões de reescrita, tradução e produção escrita (<code>Q4, Q9, Q14, Q19, Q22, Q24, Q25</code>), compare seu texto com os modelos britânicos e verifique todos os critérios objetivos (voz ativa, ausência de culpa pessoal, ortografia UK, concisão e ausência de falsos cognatos).</li>
+</ul>
+</blockquote>
+<hr />
+</div>
+  </header>
+  <section class="parte parte-unica"><div class="flow"><h2 id="p0-bloco-1-design-docs-rfcs-e-adrs-seção-811-q1q5"><span class="tag tag-vazia"></span><span>Bloco 1 — <em>Design Docs</em>, <em>RFCs</em> e <em>ADRs</em> (<code>Seção 8.11</code> | <code>Q1–Q5</code>)</span></h2>
+<h3 id="p0-q1-seção-8111-gabarito-c"><span class="tag tag-vazia"></span><span>Q1 <code>[Seção 8.11.1]</code> — <strong>Gabarito: C</strong></span></h3>
+<ul>
+<li><strong class="abre">Por que a C está correta:</strong> Como sintetiza Malte Ubl (<em>Design Docs at Google</em>, Seção 8.11), o propósito de um <em>Design Doc</em> / RFC é identificar falhas de arquitetura <strong>antes</strong> de escrever código — quando mudar o rumo ainda é barato — explicitando <em>trade-offs</em>, comparando abordagens descartadas em <em>Alternatives Considered</em> e delimitando <em>Non-Goals</em> para evitar <em>scope creep</em> durante a revisão.</li>
+<li><strong class="abre">Por que A está errada:</strong> O <em>Design Doc</em> é escrito <strong>antes</strong> da construção para alinhar decisões; ele não é documentação pós-implantação e não substitui referência de API nem <em>runbooks</em> operacionais.</li>
+<li><strong class="abre">Por que B está errada:</strong> A Seção 8.11 adverte expressamente: <em>&quot;Nunca pule a seção Non-Goals&quot;</em>. Explicitar o que fica fora de escopo protege o cronograma e evita discussões infinitas (<em>scope creep</em>), reduzindo — e não criando — conflitos na revisão.</li>
+<li><strong class="abre">Por que D está errada:</strong> A seção <em>Alternatives Considered</em> existe justamente para demonstrar maturidade arquitetural comparando 2–3 abordagens descartadas e registrando <strong>por que</strong> foram rejeitadas.</li>
+</ul>
+<hr />
+<h3 id="p0-q2-seção-8112-gabarito-a"><span class="tag tag-vazia"></span><span>Q2 <code>[Seção 8.11.2]</code> — <strong>Gabarito: A</strong></span></h3>
+<ul>
+<li><strong class="abre">Por que a A está correta:</strong> Reproduz integralmente as diretrizes literais de Michael Nygard (2011) apresentadas na Seção 8.11.2: <code>Context</code> redigido em linguagem neutra em valor (<em>value-neutral</em>), descrevendo fatos e forças em tensão; <code>Decision</code> em frases completas e voz ativa começando por <strong><code>We will…</code></strong>; e <code>Consequences</code> listando <strong>todas</strong> as consequências — positivas, negativas e neutras.</li>
+<li><strong class="abre">Por que B está errada:</strong> Nunca se apagam ADRs antigos do repositório; eles são preservados e marcados com o status <strong><code>Deprecated</code></strong> ou <strong><code>Superseded by ADR-XXX</code></strong> para manter a história do porquê das decisões.</li>
+<li><strong class="abre">Por que C está errada:</strong> Nygard exige <strong>voz ativa</strong> (<em>&quot;We will use PostgreSQL advisory locks…&quot;</em>) na seção <code>Decision</code>, não voz passiva impessoal, e exige incluir consequências negativas e neutras — não apenas os pontos positivos.</li>
+<li><strong class="abre">Por que D está errada:</strong> Um ADR é um registro <strong>curto (1–2 páginas)</strong> que documenta <strong>uma única decisão arquitetural significativa</strong>, complementando <em>Design Docs</em> e <em>RFCs</em>, e não um relatório trimestral extenso.</li>
+</ul>
+<hr />
+<h3 id="p0-q3-seções-8111-e-8113-respostas-esperadas-e-comentários"><span class="tag tag-vazia"></span><span>Q3 <code>[Seções 8.11.1 e 8.11.3]</code> — <strong>Respostas esperadas e comentários</strong></span></h3>
+<ol>
+<li><strong class="abre"><code>Non-Goals</code></strong> — <em>&quot;In our <strong>Non-Goals</strong>, we explicitly rule out redesigning the invoice template or migrating legacy archives so the review stays focused.&quot;</em> (Delimita o que fica fora de escopo — Seção 8.11.1.)</li>
+<li><strong class="abre"><code>tight temporal coupling</code></strong> — <em>&quot;Option B (calling the PDF microservice synchronously via gRPC) was rejected because it preserves <strong>tight temporal coupling</strong> during downstream outages.&quot;</em> (Justificativa clássica na seção <em>Alternatives Considered</em> — Seção 8.11.1.)</li>
+<li><strong class="abre"><code>eventual consistency</code></strong> — <em>&quot;Trade-off: we accept <strong>eventual consistency</strong> of up to 10 seconds before the receipt appears in order history in exchange for higher checkout availability.&quot;</em> (Exemplo literal de <em>Trade-offs</em> — Seção 8.11.1.)</li>
+<li><strong class="abre"><code>opted against</code></strong> — <em>&quot;Thanks for raising the Redis caching point — I've updated Section 4 to document why we <strong>opted against</strong> it.&quot;</em> (Fraseologia de fechamento de <em>thread</em> em revisão assíncrona — Seção 8.11.3.)</li>
+<li><strong class="abre"><code>blocking issues</code></strong> — <em>&quot;Please leave comments by Thursday 5 pm GMT; if there are no unresolved <strong>blocking issues</strong>, we'll move the RFC to 'Accepted' on Friday.&quot;</em> (Contrato de leitura com prazo e critério objetivo de aprovação — Seção 8.11.3.)</li>
+</ol>
+<p><em>Expressões extras não utilizadas:</em> <code>comment deadline</code> e <code>scope creep</code> (ambas pertencem ao vocabulário da Seção 8.11, mas não se encaixam sintática ou semanticamente nas cinco lacunas dadas).</p>
+<hr />
+<h3 id="p0-q4-seção-8112-respostas-modelo-e-comentários"><span class="tag tag-vazia"></span><span>Q4 <code>[Seção 8.11.2]</code> — <strong>Respostas-modelo e comentários</strong></span></h3>
+<ol>
+<li>
+<p><strong class="abre">Context (neutro em valor e factual):</strong></p>
+<blockquote class="nota">
+<p><em>&quot;Scheduled billing cron jobs currently execute across multiple application instances without distributed coordination. During end-of-month runs, concurrent executions process the same accounts and generate duplicate customer invoices.&quot;</em><br />
+<em>(Comentário: elimina adjetivos opinativos e emocionais como &quot;terrible&quot;, &quot;poorly engineered&quot; e &quot;nobody likes&quot;, descrevendo fatos verificáveis — regra de Nygard: &quot;value-neutral&quot;.)</em></p>
+</blockquote>
+</li>
+<li>
+<p><strong class="abre">Decision (frase completa, voz ativa, iniciando por <code>We will…</code>):</strong></p>
+<blockquote class="nota">
+<p><em>&quot;We will use PostgreSQL advisory locks to coordinate scheduled billing jobs rather than introducing a dedicated ZooKeeper cluster.&quot;</em><br />
+<em>(Comentário: substitui a voz passiva hesitante &quot;should probably be used&quot; pela fórmula afirmativa ativa exigida por Nygard.)</em></p>
+</blockquote>
+</li>
+<li>
+<p><strong class="abre">Status (ciclo de vida correto + destino do <code>ADR-006</code>):</strong></p>
+<blockquote class="nota">
+<p><strong class="abre"><code>Status:</code></strong> <code>Accepted</code> <em>(Supersedes ADR-006)</em><br />
+<strong>Regra para o <code>ADR-006</code>:</strong> <code>ADR-006</code> must <strong>not</strong> be deleted from the repository; its status must be updated to <strong><code>Superseded by ADR-014</code></strong> so the historical context of the earlier decision is preserved.</p>
+</blockquote>
+</li>
+<li>
+<p><strong class="abre">Consequences (positivas, negativas/restrições e, opcionalmente, neutras):</strong></p>
+<blockquote class="nota">
+<ul>
+<li><em>(Positive)</em> Prevents duplicate invoice generation without adding or operating new distributed-coordination infrastructure.</li>
+<li><em>(Negative)</em> Job coordination depends on the availability of the primary PostgreSQL instance, and application code must ensure session-level locks are released cleanly if a worker disconnects unexpectedly.<br />
+<em>(Comentário: corrige o viés otimista &quot;zero downsides&quot;, contemplando ganhos e custos reais.)</em></li>
+</ul>
+</blockquote>
+</li>
+</ol>
+<hr />
+<h3 id="p0-q5-seção-811-respostas-esperadas-e-comentários"><span class="tag tag-vazia"></span><span>Q5 <code>[Seção 8.11]</code> — <strong>Respostas esperadas e comentários</strong></span></h3>
+<ol>
+<li><strong class="abre">Problema operacional:</strong> a geração de PDFs de recibos de liquidação (<em>settlement PDF generation</em>) ocorre de forma <strong>síncrona</strong> dentro do <em>endpoint</em> de <em>checkout</em> de cartões no Reino Unido; nos picos de fim de mês, o renderizador de PDF degrada o <em>checkout</em> e dispara novas tentativas (<em>client retries</em>).<br />
+<strong>Dois indicadores numéricos do <code>Context</code>:</strong> latência do renderizador de PDF superior a <strong>4 segundos</strong> (<code>&gt; 4 seconds</code>) e violação do <strong>SLO de latência p99 de 500 ms</strong> (<code>500 ms SLO</code>).</li>
+<li>Indica que o <code>ADR-011</code> <strong>permanece versionado no repositório</strong> (não é excluído), tendo seu status alterado para <strong><code>Superseded by ADR-019</code></strong>, preservando a memória arquitetural do projeto.</li>
+<li>A equipe aceitou <strong>consistência eventual (<em>eventual consistency</em>) de até 10 segundos</strong> antes de o recibo aparecer para download no histórico de pedidos, além de assumir a <strong>responsabilidade operacional de manter uma fila <em>dead-letter</em> (DLQ) no SQS</strong>, em troca de manter o p99 do <em>checkout</em> abaixo de 350 ms e isolá-lo de quedas no renderizador de PDF.</li>
+<li>Quando uma <em>thread</em> de revisão assíncrona fica longa ou densa sem convergir (ultrapassando 4–5 réplicas), a boa prática da Seção 8.11.3 é <strong>propor uma chamada breve (15 minutos)</strong> para destravar o impasse; o passo final obrigatório é <strong>registrar a decisão tomada de volta no documento</strong> (<em>&quot;capture the decision back in the document&quot;</em>) para que o histórico escrito continue sendo a fonte da verdade.</li>
+</ol>
+<hr />
+<h2 id="p0-bloco-2-apresentações-técnicas-demos-e-blameless-postmortems"><span class="tag tag-vazia"></span><span>Bloco 2 — Apresentações técnicas, <em>demos</em> e <em>blameless postmortems</em> (<code>Seção 8.12</code> | <code>Q6–Q10</code>)</span></h2>
+<h3 id="p0-q6-seção-8121-gabarito-c"><span class="tag tag-vazia"></span><span>Q6 <code>[Seção 8.12.1]</code> — <strong>Gabarito: C</strong></span></h3>
+<ul>
+<li><strong class="abre">Por que a C está correta:</strong> Reflete exatamente os descritores C1–C2 de <em>Addressing audiences</em> e <em>Explaining data</em> (CEFR Companion Volume, 2020) e a tabela da Seção 8.12.1: adaptar conteúdo e linguagem ao público (<em>stakeholders</em> de negócio → problema resolvido, fluxo visível, métrica de impacto; pares de engenharia → restrições, arquitetura, <em>trade-offs</em>, modos de falha) e empregar <em>signposting</em> técnico para transitar entre camadas.</li>
+<li><strong class="abre">Por que A está errada:</strong> É justamente o &quot;erro mais caro&quot; apontado na Seção 8.12.1: começar falando de particionamento e bibliotecas para <em>stakeholders</em> de negócio que precisam entender primeiro o impacto ao usuário e o risco de negócio.</li>
+<li><strong class="abre">Por que B está errada:</strong> O <em>Scrum Guide 2020</em> (citado na Seção 8.12.1) define a <em>Sprint Review</em> como uma <strong>sessão de trabalho colaborativa</strong> com <em>stakeholders</em>, e <strong>não</strong> como uma apresentação passiva unilateral.</li>
+<li><strong class="abre">Por que D está errada:</strong> Diante de um imprevisto em <em>demo</em> ao vivo, o profissional mantém compostura britânica (<em>poise</em>) e aciona imediatamente um <strong>plano B</strong> (como uma gravação prévia ou ambiente reserva), em vez de deixar executivos esperando enquanto depura <em>logs</em> ao vivo.</li>
+</ul>
+<hr />
+<h3 id="p0-q7-seção-8122-gabarito-b"><span class="tag tag-vazia"></span><span>Q7 <code>[Seção 8.12.2]</code> — <strong>Gabarito: B</strong></span></h3>
+<ul>
+<li><strong class="abre">Por que a B está correta:</strong> Resume fielmente o Capítulo 15 do <em>Google SRE Book</em> (Lunney &amp; Lueder, 2016): pressupõe-se boa-fé com as informações disponíveis no momento; remover culpa é <strong>gestão de risco</strong> (pois a cultura de culpa leva pessoas a varrer incidentes para debaixo do tapete — <em>&quot;swept under the rug&quot;</em>), permitindo atacar causas sistêmicas em processos, automações e salvaguardas.</li>
+<li><strong class="abre">Por que A está errada:</strong> Remover a culpa individual <strong>não</strong> é indulgência nem elimina responsabilização; pelo contrário, o <em>postmortem</em> exige <strong><code>Action Items</code></strong> concretos com <strong>tipo, dono, ticket e prazo</strong>.</li>
+<li><strong class="abre">Por que C está errada:</strong> Apontar um indivíduo como causa raiz e escrever <em>&quot;Be more careful next time&quot;</em> são dois antipadrões clássicos expressamente condenados na tabela da Seção 8.12.2.</li>
+<li><strong class="abre">Por que D está errada:</strong> A seção <strong><code>Where we got lucky</code></strong> é descrita na Seção 8.12.2 como uma seção preciosa justamente porque <strong>expõe riscos latentes</strong> que só não pioraram o incidente por acaso.</li>
+</ul>
+<hr />
+<h3 id="p0-q8-seção-8121-respostas-esperadas-e-comentários"><span class="tag tag-vazia"></span><span>Q8 <code>[Seção 8.12.1]</code> — <strong>Respostas esperadas e comentários</strong></span></h3>
+<ol>
+<li><strong class="abre"><code>brought that down to</code></strong> — <em>&quot;Today I'll show how we <strong>brought that down to</strong> under three seconds.&quot;</em> (Foco em métrica de impacto para <em>stakeholders</em> — Seção 8.12.1.)</li>
+<li><strong class="abre"><code>skip the UI walkthrough</code></strong> — <em>&quot;I'll <strong>skip the UI walkthrough</strong> and jump straight into the partitioning scheme.&quot;</em> (Adaptação para pares de engenharia em <em>Tech Talk</em> — Seção 8.12.1.)</li>
+<li><strong class="abre"><code>failure modes</code></strong> — <em>&quot;I'll also highlight the two <strong>failure modes</strong> we hit in staging and explain why we chose at-least-once delivery.&quot;</em> (Vocabulário de revisão arquitetural — Seção 8.12.1.)</li>
+<li><strong class="abre"><code>frame the business constraint</code></strong> — <em>&quot;Before I dive into the implementation details, let me <strong>frame the business constraint</strong> we were working under.&quot;</em> (<em>Signposting</em> técnico — Seção 8.12.1.)</li>
+<li><strong class="abre"><code>zoom back out</code></strong> — <em>&quot;To <strong>zoom back out</strong> for a moment, what this architectural change means for end users is faster checkout confirmation.&quot;</em> (Transição de detalhes técnicos para impacto ao usuário — Seção 8.12.1.)</li>
+</ol>
+<p><em>Expressões extras não utilizadas:</em> <code>live-demo curse</code> (usada ao lidar com falha de <em>staging</em> durante <em>demo</em> ao vivo) e <code>swept under the rug</code> (usada em <em>blameless postmortems</em>, Seção 8.12.2).</p>
+<hr />
+<h3 id="p0-q9-seção-8122-respostas-modelo-e-comentários"><span class="tag tag-vazia"></span><span>Q9 <code>[Seção 8.12.2]</code> — <strong>Respostas-modelo e comentários</strong></span></h3>
+<ol>
+<li>
+<p><strong class="abre">Reescrita <em>blameless</em> (ausência de gate de CI):</strong></p>
+<blockquote class="nota">
+<p><em>&quot;The CI pipeline did not enforce an automated schema compatibility check before deployment, allowing an incompatible database migration to reach production.&quot;</em><br />
+<em>(Comentário: remove o nome pessoal &quot;Liam&quot; e o advérbio acusatório &quot;carelessly&quot;, apontando a lacuna na automação do pipeline.)</em></p>
+</blockquote>
+</li>
+<li>
+<p><strong class="abre">Reescrita <em>blameless</em> (roteamento de alerta):</strong></p>
+<blockquote class="nota">
+<p><em>&quot;The outage alert routed to a low-priority Slack channel rather than PagerDuty, resulting in a 25-minute detection delay.&quot;</em><br />
+<em>(Comentário: substitui &quot;was too slow&quot; por descrição objetiva do mecanismo de alerta e da métrica de atraso na detecção.)</em></p>
+</blockquote>
+</li>
+<li>
+<p><strong class="abre">Reescrita <em>blameless</em> (runbook + salvaguarda de CLI):</strong></p>
+<blockquote class="nota">
+<p><em>&quot;The operational runbook did not clearly distinguish between primary and replica nodes, and the CLI accepted the restart command during peak traffic without a production safeguard prompt.&quot;</em><br />
+<em>(Comentário: elimina o contrafactual acusatório &quot;Chloe should have known better&quot; e identifica duas falhas sistêmicas corrigíveis.)</em></p>
+</blockquote>
+</li>
+<li>
+<p><strong class="abre">Reescrita <em>blameless</em> (<em>Action Item</em> completo):</strong></p>
+<blockquote class="nota">
+<p><em>&quot;Action item (<code>[Prevention]</code>): Add an automated dry-run schema compatibility gate to the CI pipeline before production deployments (<code>INFRA-618</code>, owner: Platform team, due: 18 Nov).&quot;</em><br />
+<em>(Comentário: elimina o antipadrão &quot;be more careful&quot; e inclui ação concreta de prevenção, ticket, dono e prazo britânico.)</em></p>
+</blockquote>
+</li>
+</ol>
+<hr />
+<h3 id="p0-q10-seção-8122-respostas-esperadas-e-comentários"><span class="tag tag-vazia"></span><span>Q10 <code>[Seção 8.12.2]</code> — <strong>Respostas esperadas e comentários</strong></span></h3>
+<ol>
+<li><strong class="abre">Gatilho imediato (<em>trigger</em>):</strong> uma rotação programada de certificado TLS no <em>relay</em> de e-mail de saída expirou um pacote intermediário (<em>intermediate bundle</em>) que não era rastreado pelo monitoramento automatizado.<br />
+<strong>Causa raiz sistêmica (<em>root cause</em>):</strong> o <em>worker</em> de notificações não possuía um mecanismo de <em>circuit-breaker</em> / <em>fallback</em> para o provedor secundário de e-mail no Reino Unido.</li>
+<li><strong class="abre">Não.</strong> Tanto os pagamentos com cartão (<em>card payments</em>) quanto a criação de pedidos (<em>order creation</em>) permaneceram <strong>sem impacto</strong> (<em>unaffected</em>). O incidente consumiu <strong>35% do <em>error budget</em> mensal do SLO de notificações</strong> (durante 42 minutos, 100% dos e-mails de confirmação no Reino Unido ficaram enfileirados).</li>
+<li>Expõe dois riscos latentes: (a) se a falha tivesse ocorrido <strong>após as 09:00 UTC</strong> (pico matinal do varejo), o volume seria muito maior; e (b) a fila de <em>retry</em> suportou 14.200 mensagens sem descartar <em>payloads</em>, o que poderia ter estourado a capacidade sob pico de tráfego.</li>
+<li><strong class="abre">Sim, estão completos e totalmente alinhados à cultura <em>blameless</em>.</strong> Nenhum item culpa pessoas ou pede &quot;mais cuidado&quot;; ambos corrigem lacunas sistêmicas e apresentam os <strong>quatro elementos obrigatórios</strong> da Seção 8.12.2:
+<ul>
+<li><strong class="abre">Tipo:</strong> <code>[Detection]</code> e <code>[Mitigation]</code>;</li>
+<li><strong class="abre">Dono (<em>Owner</em>):</strong> <code>Platform SRE</code> e <code>Messaging Team</code>;</li>
+<li><strong class="abre">Ticket:</strong> <code>SRE-411</code> e <code>MSG-204</code>;</li>
+<li><strong class="abre">Prazo (<em>Due</em>):</strong> <code>24 Oct</code> e <code>7 Nov</code>.</li>
+</ul>
+</li>
+</ol>
+<hr />
+<h2 id="p0-bloco-3-negociação-técnica-liderança-e-gestão-de-incidentes-"><span class="tag tag-vazia"></span><span>Bloco 3 — Negociação técnica, liderança e gestão de incidentes (<code>Seções 8.13 e 8.15</code> | <code>Q11–Q16</code>)</span></h2>
+<h3 id="p0-q11-seção-8131-gabarito-b"><span class="tag tag-vazia"></span><span>Q11 <code>[Seção 8.13.1]</code> — <strong>Gabarito: B</strong></span></h3>
+<ul>
+<li><strong class="abre">Por que a B está correta:</strong> Resume fielmente os dois conceitos da Seção 8.13.1: Ward Cunningham (OOPSLA '92) explicou dívida técnica a executivos financeiros como um empréstimo que pode acelerar uma entrega estratégica, mas acumula &quot;juros&quot; crescentes se não for amortizado por refatoração; e Mark Roth (<em>Google SRE Book</em>, Cap. 3) apresentou <em>error budgets</em> para equilibrar objetivamente <em>product velocity</em> e <em>reliability</em> a partir de um <em>SLO</em> acordado.</li>
+<li><strong class="abre">Por que A está errada:</strong> Cunningham não disse que atalhos são sempre proibidos; pelo contrário, reconheceu que contrair dívida técnica pode ser uma escolha estratégica de curto prazo, desde que amortizada depois.</li>
+<li><strong class="abre">Por que C está errada:</strong> <em>Error budget</em> não é uma verba financeira em libras esterlinas para multas contratuais, mas sim a margem de erro/indisponibilidade permitida por um <em>SLO</em> (por exemplo, 0,1% de falha em um SLO de 99,9%).</li>
+<li><strong class="abre">Por que D está errada:</strong> É o oposto exato do <em>Google SRE Book</em>: quando o <em>error budget</em> se esgota, a prioridade desloca-se <strong>para estabilidade, confiabilidade e automação</strong>, não para acelerar o lançamento de novas <em>features</em>.</li>
+</ul>
+<hr />
+<h3 id="p0-q12-seções-8132-e-8133-gabarito-c"><span class="tag tag-vazia"></span><span>Q12 <code>[Seções 8.13.2 e 8.13.3]</code> — <strong>Gabarito: C</strong></span></h3>
+<ul>
+<li><strong class="abre">Por que a C está correta:</strong> Combina com precisão as duas seções: <em>disagree and commit</em> (Andy Grove / Jeff Bezos) tem duas fases — debater com franqueza e evidências antes da decisão e executar sem sabotagem passiva após a definição do <em>DRI</em> —, e o <em>Incident Command System</em> (<em>Google SRE Book</em>, Cap. 14) separa <strong>Incident Commander</strong> (visão global e coordenação), <strong>Ops Lead</strong> (único grupo autorizado a alterar o sistema) e <strong>Communications Lead</strong> (atualizações a <em>stakeholders</em> e clientes), com comunicação direta, nominal e sem rodeios.</li>
+<li><strong class="abre">Por que A está errada:</strong> <em>Disagree and commit</em> exige justamente <strong>debater com franqueza e colocar reservas registradas</strong> antes da decisão (<em>&quot;Have Backbone&quot;</em>), jamais omitir objeções técnicas por falsa harmonia.</li>
+<li><strong class="abre">Por que B está errada:</strong> O <em>Incident Commander</em> <strong>não</strong> deve mexer diretamente no sistema nem acumular a escrita de comunicados externos; a separação de papéis existe exatamente para preservar a visão global do IC, delegando execução técnica ao <em>Ops Lead</em> e comunicação externa ao <em>Comms Lead</em>.</li>
+<li><strong class="abre">Por que D está errada:</strong> A Seção 8.13.3 adverte expressamente que em um <em>SEV-1</em> <strong>não há espaço para rodeios britânicos nem ambiguidade</strong>; a comunicação precisa ser calma, concisa, nominal e com prazo explícito (<em>closed-loop communication</em>).</li>
+</ul>
+<hr />
+<h3 id="p0-q13-seções-8131-e-8132-respostas-esperadas-e-comentários"><span class="tag tag-vazia"></span><span>Q13 <code>[Seções 8.13.1 e 8.13.2]</code> — <strong>Respostas esperadas e comentários</strong></span></h3>
+<ol>
+<li><strong class="abre"><code>core differentiator</code></strong> — <em>&quot;Authentication isn't our <strong>core differentiator</strong>. Buying a managed provider gets us SOC 2 compliance and MFA in two weeks.&quot;</em> (Argumento executivo de <em>build vs. buy</em> — Seção 8.13.1.)</li>
+<li><strong class="abre"><code>error budget</code></strong> — <em>&quot;We've burned 90% of this quarter's <strong>error budget</strong> after two database incidents…&quot;</em> (Negociação de confiabilidade × <em>features</em> — Seção 8.13.1.)</li>
+<li><strong class="abre"><code>on the record</code></strong> — <em>&quot;I want to put my reservation <strong>on the record</strong>: moving to microservices now adds operational overhead…&quot;</em> (Fase 1 de <em>disagree and commit</em> — Seção 8.13.2.)</li>
+<li><strong class="abre"><code>disagree and commit</code></strong> — <em>&quot;That said, if the team decides the deployment independence outweighs that cost, I'll happily <strong>disagree and commit</strong> and help make the rollout succeed.&quot;</em> (Fase 2 de <em>disagree and commit</em> — Seção 8.13.2.)</li>
+<li><strong class="abre"><code>course-correct</code></strong> — <em>&quot;…we'll review the latency metrics in six weeks so we can <strong>course-correct</strong> if my assumption proves wrong.&quot;</em> (Encerramento de debate circular por líder técnico com critério de revisão — Seção 8.13.2.)</li>
+</ol>
+<p><em>Expressões extras não utilizadas:</em> <code>scope creep</code> (Seção 8.11) e <code>swept under the rug</code> (Seção 8.12.2).</p>
+<hr />
+<h3 id="p0-q14-seção-8131-respostas-modelo-e-comentários"><span class="tag tag-vazia"></span><span>Q14 <code>[Seção 8.13.1]</code> — <strong>Respostas-modelo e comentários</strong></span></h3>
+<ol>
+<li>
+<p><strong class="abre">Escopo e prazo (opções A/B com <em>trade-offs</em> explícitos):</strong></p>
+<blockquote class="nota">
+<p><em>&quot;We have two realistic paths for Friday: Option A ships the core checkout without multi-currency and hits the deadline cleanly; Option B includes multi-currency support but moves launch to next Wednesday. Which trade-off works better for the campaign?&quot;</em><br />
+<em>(Comentário: substitui o bloqueio seco &quot;We can't&quot; por escolhas executivas objetivas com data e escopo claros.)</em></p>
+</blockquote>
+</li>
+<li>
+<p><strong class="abre">Dívida técnica (impacto mensurável e retorno do investimento):</strong></p>
+<blockquote class="nota">
+<p><em>&quot;Currently, every billing change takes three days instead of half a day because the legacy tax module lacks test coverage. Spending one sprint to decouple it will cut future delivery time roughly in half and reduce regression risk.&quot;</em><br />
+<em>(Comentário: traduz &quot;is a mess&quot; em custo de entrega em dias e mitigação de risco, alinhado à metáfora de Ward Cunningham.)</em></p>
+</blockquote>
+</li>
+<li>
+<p><strong class="abre"><em>Build vs. buy</em> (diferencial de negócio + custo de manutenção):</strong></p>
+<blockquote class="nota">
+<p><em>&quot;Authentication isn't our core differentiator. Buying a managed provider gets us SOC 2 compliance and MFA in two weeks, whereas building in-house ties up two engineers permanently on security maintenance.&quot;</em><br />
+<em>(Comentário: enquadra a decisão em retorno estratégico, conformidade e custo de oportunidade de engenharia.)</em></p>
+</blockquote>
+</li>
+</ol>
+<hr />
+<h3 id="p0-q15-seção-8133-respostas-esperadas-e-comentários"><span class="tag tag-vazia"></span><span>Q15 <code>[Seção 8.13.3]</code> — <strong>Respostas esperadas e comentários</strong></span></h3>
+<ol>
+<li><strong class="abre">Papéis do <em>Incident Command System</em> (ICS):</strong>
+<ul>
+<li><strong class="abre">Incident Commander (IC):</strong> Eleanor;</li>
+<li><strong class="abre">Ops Lead:</strong> Priya — <strong>única autorizada</strong> a coordenar/executar alterações técnicas de mitigação no sistema (<em>&quot;Please route all mitigation actions through Priya&quot;</em>);</li>
+<li><strong class="abre">Communications Lead (Comms Lead):</strong> Sam.</li>
+</ul>
+</li>
+<li><strong class="abre">Início do impacto:</strong> <code>14:02 UTC</code>.<br />
+<strong>Impacto afetado:</strong> aproximadamente <strong>40% dos pagamentos com cartão no Reino Unido</strong> recebendo erro <code>HTTP 503</code> na API de <em>checkout</em>.<br />
+<strong>Meios não afetados:</strong> <strong>PayPal</strong> e <strong>Apple Pay</strong> (<em>unaffected</em>).</li>
+<li><strong class="abre">Três elementos de <em>closed-loop communication</em> às <code>14:16 UTC</code></strong> (qualquer trio entre os abaixo é válido):
+<ul>
+<li><strong class="abre">Ação específica com dono nominal:</strong> Priya executando o <em>rollback</em> da <code>v4.18.2</code> para <code>v4.18.1</code> no cluster <code>EU-West</code>;</li>
+<li><strong class="abre">Prazo estimado explícito (<code>ETA</code>):</strong> <code>ETA 4 minutes</code>;</li>
+<li><strong class="abre">Segunda frente paralela com dono nominal:</strong> David verificando <em>database replication lag</em>;</li>
+<li><strong class="abre">Horário exato da próxima atualização + gatilho antecipado:</strong> <code>Next status update in 10 minutes (14:25 UTC), or sooner if error rates drop below 1%</code>.</li>
+</ul>
+</li>
+<li><strong class="abre">Por que <code>Mitigated</code> às <code>14:23 UTC</code> e <code>Resolved</code> às <code>14:43 UTC</code>:</strong> às <code>14:23 UTC</code>, o <em>rollback</em> havia terminado e a taxa de <code>5xx</code> estava em <code>0,02%</code> há 5 minutos (o &quot;sangramento&quot; foi estancado), mas Eleanor manteve o incidente aberto por <strong>20 minutos adicionais de monitoramento</strong> para confirmar estabilidade sustentada antes de encerrar formalmente às <code>14:43 UTC</code>.<br />
+<strong>Artefato prometido até quinta-feira:</strong> o rascunho do <em><strong>blameless postmortem</strong></em> (<em>&quot;Postmortem draft will be circulated by Thursday&quot;</em>).</li>
+</ol>
+<hr />
+<h3 id="p0-q16-seção-8151-gabarito-b"><span class="tag tag-vazia"></span><span>Q16 <code>[Seção 8.15.1]</code> — <strong>Gabarito: B</strong></span></h3>
+<ul>
+<li><strong class="abre">Por que a B está correta:</strong> Descreve com exatidão a condução de Marina no Diálogo 3: ela reconhece a importância do prazo de <code>15 November</code>, enquadra a restrição em termos objetivos de confiabilidade (85% do <em>error budget</em> do Q4 já consumido + risco de saturar o <em>connection pool</em> do <em>checkout</em>), oferece <strong>Option A</strong> (15 November, síncrona, limitada estritamente a 1.000 linhas atrás de <em>feature flag</em> para contas beta) × <strong>Option B</strong> (29 November, fila <em>outbox</em> assíncrona completa para 50.000 linhas) e exige o compromisso de amortizar a fila no Sprint 24 para evitar dívida técnica permanente.</li>
+<li><strong class="abre">Por que A está errada:</strong> Marina não recusa categoricamente a data nem faz ameaças de escalonamento ao CTO; ela viabiliza o lançamento em <code>15 November</code> com escopo protegido.</li>
+<li><strong class="abre">Por que C está errada:</strong> Ela <strong>não</strong> aceita o risco irrestrito de 50.000 linhas síncronas; ela protege o <em>checkout</em> com teto rígido de 1.000 linhas e <em>feature flag</em>.</li>
+<li><strong class="abre">Por que D está errada:</strong> Marina quantifica exatamente o consumo do <em>error budget</em> (85%), o limite de linhas (1.000 vs. 50.000), o impacto no <em>connection pool</em> e as datas precisas das duas opções.</li>
+</ul>
+<hr />
+<h2 id="p0-bloco-4-escrita-técnica-clara-de-alto-nível-e-erros-típicos-"><span class="tag tag-vazia"></span><span>Bloco 4 — Escrita técnica clara de alto nível e erros típicos de brasileiros em TI (<code>Seções 8.14, 8.16 e Abertura</code> | <code>Q17–Q22</code>)</span></h2>
+<h3 id="p0-q17-seção-8141-gabarito-c"><span class="tag tag-vazia"></span><span>Q17 <code>[Seção 8.14.1]</code> — <strong>Gabarito: C</strong></span></h3>
+<ul>
+<li><strong class="abre">Por que a C está correta:</strong> Sintetiza integralmente os seis pilares convergentes do <em>Google Technical Writing</em> e do <em>GOV.UK Style Guide</em> (Seção 8.14.1): voz ativa com sujeito explícito, verbos fortes sem <em>weasel words</em>, repetição do substantivo técnico em vez de pronomes ambíguos, listas paralelas, consistência terminológica e revisão por cortes (<em>editing by cutting</em>).</li>
+<li><strong class="abre">Por que A está errada:</strong> Alternar <code>endpoint</code>, <code>route</code>, <code>URL</code> e <code>handler</code> como sinônimos na mesma especificação viola diretamente o <strong>Pilar 5 (Precisão e consistência terminológica)</strong> e obriga o leitor a adivinhar se se trata do mesmo conceito ou de conceitos diferentes.</li>
+<li><strong class="abre">Por que B está errada:</strong> A Seção 8.14.2 orienta expressamente a <strong>apagar</strong> <em>simply, easily, obviously</em> e <em>just</em> — destacando que <em>simply</em> e <em>easily</em> frustram leitores que estão presos em um erro.</li>
+<li><strong class="abre">Por que D está errada:</strong> A voz ativa é preferida justamente para evitar que o leitor faça conversão mental (<em>&quot;skip the preprocessor stage&quot;</em>) e para impedir que o agente da ação fique oculto.</li>
+</ul>
+<hr />
+<h3 id="p0-q18-seção-8142-respostas-esperadas-e-comentários"><span class="tag tag-vazia"></span><span>Q18 <code>[Seção 8.14.2]</code> — <strong>Respostas esperadas e comentários</strong></span></h3>
+<ol>
+<li><strong class="abre"><code>verifies</code></strong> — <em>&quot;The CI job <strong>verifies</strong> the OpenAPI schema before merging.&quot;</em> (Nominalização <code>performs a verification of</code> → verbo direto <code>verifies</code>.)</li>
+<li><strong class="abre"><code>decide on</code></strong> — <em>&quot;The architecture group must <strong>decide on</strong> the message broker by Friday.&quot;</em> (Nominalização <code>make a decision regarding</code> → <code>decide on</code>.)</li>
+<li><strong class="abre"><code>consider</code></strong> — <em>&quot;Before migrating, <strong>consider</strong> backwards compatibility with v1 clients.&quot;</em> (Nominalização <code>give consideration to</code> → <code>consider</code>.)</li>
+<li><strong class="abre"><code>To</code></strong> — <em>&quot;<strong>To</strong> connect to the staging cluster, configure your VPN client.&quot;</em> (Corte das palavras vazias <code>In order to be able to</code> e <code>simply</code>.)</li>
+<li><strong class="abre"><code>constraint</code></strong> <em>(também aceito: <strong><code>limit</code></strong> ou <strong><code>rate limit</code></strong>)</em> — <em>&quot;The downstream API enforces a strict 100 req/s rate limit. <strong>This constraint</strong> prevents synchronous batch retries.&quot;</em> (Resolução do teste do <code>this</code> solto, acrescentando o substantivo técnico correspondente — Seção 8.14.2.)</li>
+</ol>
+<hr />
+<h3 id="p0-q19-seção-8141-respostas-modelo-e-comentários"><span class="tag tag-vazia"></span><span>Q19 <code>[Seção 8.14.1]</code> — <strong>Respostas-modelo e comentários</strong></span></h3>
+<ol>
+<li>
+<p><strong class="abre">Voz ativa com sujeito explícito (Pilar 1):</strong></p>
+<blockquote class="nota">
+<p><em>&quot;The API gateway validates the JWT token and returns HTTP 401 if the token has expired.&quot;</em><br />
+<em>(Também aceito: <code>…if it has expired</code>, pois aqui há apenas um antecedente possível no singular <code>the JWT token</code> após o sujeito <code>The API gateway</code>.)</em></p>
+</blockquote>
+</li>
+<li>
+<p><strong class="abre">Verbos fortes sem <em>weasel words</em> (Pilar 2):</strong></p>
+<blockquote class="nota">
+<p><em>&quot;This service reads cached organisation data from Redis before querying PostgreSQL.&quot;</em><br />
+<em>(Comentário: elimina <code>basically</code>, <code>facilitates</code> e <code>seamless utilisation</code>, mantendo a ortografia britânica <code>organisation</code>.)</em></p>
+</blockquote>
+</li>
+<li>
+<p><strong class="abre">Eliminação de pronomes ambíguos (Pilar 3):</strong></p>
+<blockquote class="nota">
+<p><em>&quot;When the reverse proxy forwards the payload to the worker, <strong>the reverse proxy</strong> logs a warning if <strong>the payload</strong> exceeds 1 MB.&quot;</em><br />
+<em>(Comentário: repete os dois substantivos técnicos exatos, removendo toda ambiguidade sobre quem faz o log e o que excede 1 MB.)</em></p>
+</blockquote>
+</li>
+<li>
+<p><strong class="abre">Lista com paralelismo gramatical (Pilar 4):</strong></p>
+<blockquote class="nota">
+<p><em>&quot;The deployment script:</em><br />
+<em>- validates the YAML configuration;</em><br />
+<em>- checks required environment variables;</em><br />
+<em>- writes a summary report to <code>stdout</code>.&quot;</em><br />
+<em>(Comentário: todos os três itens começam com verbos na 3.ª pessoa do singular do Present Simple — <code>validates</code>, <code>checks</code>, <code>writes</code> — com capitalização e pontuação uniformes.)</em></p>
+</blockquote>
+</li>
+</ol>
+<hr />
+<h3 id="p0-q20-seção-816-e-abertura-gabarito-c"><span class="tag tag-vazia"></span><span>Q20 <code>[Seção 8.16 e Abertura]</code> — <strong>Gabarito: C</strong></span></h3>
+<ul>
+<li><strong class="abre">Por que a C está correta:</strong> Integra rigorosamente as regras da Abertura (prosa UK consistente com <code>behaviour, optimise, organisation</code>, <code>program</code> para software, <code>disk</code> para armazenamento magnético × grafia literal norte-americana preservada em código <code>color</code>, <code>serialize</code>), da Seção 8.16.2 (evitar transferência pragmática de tom brusco focando no código) e da Seção 8.16.3 / 8.1.2 (pronúncias IPA UK exatas: <em>cache</em> <code>/kæʃ/</code>, <em>queue</em> <code>/kjuː/</code>, <em>route</em> <code>/ruːt/</code>, <em>status</em> <code>/ˈsteɪtəs/</code>, <em>beta</em> <code>/ˈbiːtə/</code>).</li>
+<li><strong class="abre">Por que A está errada:</strong> Britanizar propriedades CSS (<code>colour</code>) ou nomes de métodos especificados em inglês americano (<code>serialize()</code>) <strong>quebra o código/build</strong> — regra explícita da Abertura.</li>
+<li><strong class="abre">Por que B está errada:</strong> Inverte a regra documentada do <em>Guardian</em> e do <em>GOV.UK</em> (Abertura): usa-se <strong><code>program</code></strong> para programas de computador em qualquer país anglófono, e <strong><code>programme</code></strong> no inglês britânico geral (TV, cursos, políticas públicas, eventos).</li>
+<li><strong class="abre">Por que D está errada:</strong> <code>/ˈstætəs/</code> (<em>status</em>) e <code>/ˈbeɪtə/</code> (<em>beta</em>) são as pronúncias <strong>norte-americanas</strong> predominantes (no UK prevalecem <code>/ˈsteɪtəs/</code> e <code>/ˈbiːtə/</code>), e <em>height</em> termina sempre em <code>/t/</code> seco (<code>/haɪt/</code>), jamais <code>/θ/</code>.</li>
+</ul>
+<hr />
+<h3 id="p0-q21-seção-8161-respostas-esperadas-e-comentários"><span class="tag tag-vazia"></span><span>Q21 <code>[Seção 8.16.1]</code> — <strong>Respostas esperadas e comentários</strong></span></h3>
+<ol>
+<li><strong class="abre"><code>Currently</code></strong> — <em>Actually</em> significa &quot;na verdade / de fato&quot; (contraste); &quot;atualmente&quot; é <em><strong>currently</strong></em>.</li>
+<li><strong class="abre"><code>intermittently</code></strong> — <em>Eventually</em> significa &quot;por fim / cedo ou tarde&quot;; &quot;às vezes / intermitentemente&quot; é <em><strong>intermittently</strong></em> (ou <em>occasionally</em>).</li>
+<li><strong class="abre"><code>intend</code></strong> — <em>Pretend</em> significa &quot;fingir&quot;; &quot;pretender / planejar&quot; é <em><strong>intend</strong></em> (ou <em>plan</em>).</li>
+<li><strong class="abre"><code>sensitive</code></strong> — <em>Sensible</em> significa &quot;sensato / razoável&quot; (<em>a sensible default</em>); dados sensíveis/confidenciais são <em><strong>sensitive</strong></em> data.</li>
+<li><strong class="abre"><code>deploy</code> ... <code>roll out</code></strong> — O inglês separa rigorosamente as três etapas: <em><strong>implement</strong></em> (codar) → <em><strong>deploy</strong></em> (subir para produção) → <em><strong>roll out</strong></em> (liberar gradualmente aos usuários). <em>Attend</em> significa comparecer a um evento/reunião.</li>
+<li><strong class="abre"><code>explain ... to me ... inform</code></strong> — Em inglês, <em>explain</em> exige <strong><code>to + pessoa</code></strong> (<code>explain this timeout error to me</code>, nunca <s><code>explain me</code></s>), e <em>inform</em> exige <strong>objeto direto de pessoa sem <code>to</code></strong> (<code>inform the stakeholders about…</code>, nunca <s><code>inform to</code></s>).</li>
+</ol>
+<hr />
+<h3 id="p0-q22-seções-8161-8162-e-8163-respostas-esperadas-e-comentário"><span class="tag tag-vazia"></span><span>Q22 <code>[Seções 8.16.1, 8.16.2 e 8.16.3]</code> — <strong>Respostas esperadas e comentários</strong></span></h3>
+<ol>
+<li>
+<p><strong class="abre">(a) Erros:</strong> dois falsos cognatos da Seção 8.16.1 — <strong><code>archive</code></strong> (arquivo histórico ou pacote compactado <code>.tar.gz</code>/<code>.zip</code>, em vez de <strong><code>file</code></strong> para arquivo comum de configuração) e <strong><code>attend</code></strong> (comparecer a reunião/evento, em vez de <strong><code>handle</code> / <code>work on</code></strong> para atender/tratar um chamado ou incidente).<br />
+<strong>(b) Reescrita UK:</strong></p>
+<blockquote class="nota">
+<p><em>&quot;Please check the YAML config <strong>file</strong> before you <strong>handle</strong> <em>(ou <strong>work on</strong>)</em> the SEV-1 incident ticket.&quot;</em></p>
+</blockquote>
+</li>
+<li>
+<p><strong class="abre">(a) Erro:</strong> confusão lexical com <strong><code>deprecated</code></strong> (Seção 8.16.1). <em>Deprecated</em> significa desencorajado e marcado para remoção futura (<strong>ainda funciona</strong> por ora), não &quot;apagado/quebrado&quot; (<em>removed / broken</em>).<br />
+<strong>(b) Reescrita UK:</strong></p>
+<blockquote class="nota">
+<p><em>&quot;The v1 <code>/payments</code> endpoint is <strong>deprecated</strong>: it still works for now, but it is scheduled for removal in the next major release.&quot;</em><br />
+<em>(Nota: se a intenção fosse dizer que já foi removido, deveria usar <code>has been removed</code> sem <code>deprecated</code>.)</em></p>
+</blockquote>
+</li>
+<li>
+<p><strong class="abre">(a) Erro:</strong> inconsistência ortográfica US × UK na mesma frase de prosa técnica (Seção 8.16.3 e Abertura) — mistura as formas americanas <code>optimize</code> e <code>behavior</code> com as britânicas <code>organisation</code> e <code>stabilise</code>.<br />
+<strong>(b) Reescrita UK:</strong></p>
+<blockquote class="nota">
+<p><em>&quot;We need to <strong>optimise</strong> the query <strong>behaviour</strong> so the <strong>organisation</strong> can <strong>stabilise</strong> checkout latency.&quot;</em></p>
+</blockquote>
+</li>
+<li>
+<p><strong class="abre">(a) Erro:</strong> transferência pragmática de tom brusco (Thomas, 1983 — Seção 8.16.2), atacando o autor com <code>Why did you…</code>, <code>It makes no sense</code> e imperativo seco <code>change it</code>.<br />
+<strong>(b) Reescrita UK (foco no código + polidez colaborativa britânica):</strong></p>
+<blockquote class="nota">
+<p><em>&quot;Without a composite index, this query will scan the full table as traffic grows. Could we add a composite index before Friday's rollout?&quot;</em><br />
+<em>(Comentário: retira o pronome acusatório <code>you</code>, explica o impacto técnico objetivo e formula sugestão colaborativa com <code>Could we…?</code>.)</em></p>
+</blockquote>
+</li>
+</ol>
+<hr />
+<h2 id="p0-bloco-5-compreensão-integradora-e-produção-escrita-avançada-"><span class="tag tag-vazia"></span><span>Bloco 5 — Compreensão integradora e produção escrita avançada (<code>Seções 8.11–8.16</code> | <code>Q23–Q25</code>)</span></h2>
+<h3 id="p0-q23-seções-811-813-e-814-respostas-esperadas-e-comentários"><span class="tag tag-vazia"></span><span>Q23 <code>[Seções 8.11, 8.13 e 8.14]</code> — <strong>Respostas esperadas e comentários</strong></span></h3>
+<ol>
+<li><strong class="abre">Métrica de confiabilidade:</strong> o consumo de <strong>78% do <em>error budget</em> do Q4</strong> do serviço central de faturamento (<em>core billing</em>).<br />
+<strong>Causa técnica:</strong> a conciliação noturna de Débito Direto do Reino Unido (<em>Direct Debit reconciliation</em>) roda dentro do monólito de <em>billing</em>, compartilhando o mesmo <em>pool</em> de conexões de banco de dados (<em>database connection pool</em>) com os repasses ao vivo aos lojistas (<em>live merchant payouts</em>), causando três eventos de saturação do <em>pool</em> durante picos de lote (<em>batch spikes</em>).</li>
+<li>Para <strong>evitar <em>scope creep</em></strong> durante a revisão da RFC — deixando explícito o que está fora do escopo desta entrega e impedindo que a discussão derive para troca de provedor BACS, mudança de formato de CSV ou reescrita da calculadora de taxas.</li>
+<li>Porque escalar verticalmente CPU e memória da instância primária do PostgreSQL <strong>apenas adia o esgotamento do <em>pool</em> em cerca de seis meses</strong>, sem eliminar o acoplamento do raio de impacto (<em>blast-radius coupling</em>) entre tarefas em lote e pagamentos ao vivo.</li>
+<li>Os <strong>dois <em>trade-offs</em> aceitos</strong> na Seção 4 são:
+<ul>
+<li>Aumento do custo mensal de infraestrutura em aproximadamente <strong>£1.400</strong> (pela réplica de leitura dedicada);</li>
+<li>Introdução de até <strong>2 segundos de atraso de replicação (<em>replication lag</em>)</strong> nos <em>dashboards</em> de conciliação.</li>
+</ul>
+</li>
+<li><strong class="abre">Validação segura (<em>rollout</em>):</strong> lançamento atrás da <em>feature flag</em> <code>isolated_dd_reconciliation</code> em modo <strong><em>dark launch</em> por 7 dias</strong>, comparando os totais conciliados pelo novo serviço contra o caminho legado antes de migrar 100% do tráfego (<em>cutover</em>).<br />
+<strong>Reversão imediata (<em>rollback</em>):</strong> desativar a <em>feature flag</em> restaura instantaneamente o fluxo existente no monólito de faturamento.</li>
+</ol>
+<hr />
+<h3 id="p0-q24-seções-811814-respostas-modelo-e-comentários"><span class="tag tag-vazia"></span><span>Q24 <code>[Seções 8.11–8.14]</code> — <strong>Respostas-modelo e comentários</strong></span></h3>
+<ol>
+<li><strong class="abre">Rollout e rollback com <em>feature flag</em> (Seção 8.11.1):</strong>
+<blockquote class="nota">
+<p><em>&quot;We will roll out the change behind a feature flag at 5% → 25% → 100% traffic over seven days; toggling the flag off immediately restores the synchronous path.&quot;</em></p>
+</blockquote>
+</li>
+<li><strong class="abre"><em>Signposting</em> técnico em apresentação (Seção 8.12.1):</strong>
+<blockquote class="nota">
+<p><em>&quot;Before I dive into the implementation details, let me frame the business constraint we were working under.&quot;</em></p>
+</blockquote>
+</li>
+<li><strong class="abre"><em>Disagree and commit</em> (Seção 8.13.2):</strong>
+<blockquote class="nota">
+<p><em>&quot;I want to put my reservation on the record: moving to microservices now adds operational overhead. That said, if the team decides to go ahead, I'll happily disagree and commit and help make the rollout succeed.&quot;</em></p>
+</blockquote>
+</li>
+<li><strong class="abre">Negociação de <em>error budget</em> (Seção 8.13.1):</strong>
+<blockquote class="nota">
+<p><em>&quot;We've already burned 85% of this quarter's error budget; rather than freezing all product work, I'd suggest dedicating 30% of next sprint to connection-pool hardening.&quot;</em></p>
+</blockquote>
+</li>
+</ol>
+<p><em>(Nota de correção: pequenas variações lexicais naturais em inglês britânico — como <code>switching the flag off</code> em vez de <code>toggling the flag off</code>, <code>proceed</code> em vez de <code>go ahead</code>, ou <code>consumed</code> em vez de <code>burned</code> — são plenamente válidas, desde que preservem precisão técnica, voz ativa e consistência britânica.)</em></p>
+<hr />
+<h3 id="p0-q25-seções-811-812-813-e-814-respostas-modelo-e-critérios-ob"><span class="tag tag-vazia"></span><span>Q25 <code>[Seções 8.11, 8.12, 8.13 e 8.14]</code> — <strong>Respostas-modelo e critérios objetivos de correção</strong></span></h3>
+<h4 id="p0-resposta-modelo-opção-a-architecture-decision-record-adr-no-">Resposta-modelo — Opção A: <em>Architecture Decision Record</em> (ADR no modelo Michael Nygard — ~153 palavras)</h4>
+<blockquote class="nota">
+<p><strong class="abre">ADR 022: Adopt Managed Message Queue for Asynchronous PDF Invoice Generation</strong><br />
+<strong>Status:</strong> Accepted <em>(Supersedes ADR-012)</em></p>
+<p><strong class="abre">Context:</strong><br />
+Currently, the UK checkout service calls the PDF invoice renderer synchronously over HTTP within the payment request. During end-of-month peaks, PDF rendering spikes above 4 seconds, pushing checkout p99 latency past our 500 ms SLO and exposing card payments to downstream renderer outages.</p>
+<p><strong class="abre">Decision:</strong><br />
+We will publish invoice-generation events to a managed Amazon SQS queue and process PDF rendering asynchronously via a dedicated worker pool. Because event payloads contain customer PII, services MUST encrypt all messages in transit using TLS 1.3 and redact personal fields from application logs.</p>
+<p><strong class="abre">Consequences:</strong></p>
+<ul>
+<li><em>(Positive)</em> Isolates checkout availability from PDF renderer failures and reduces checkout p99 latency below 350 ms.</li>
+<li><em>(Negative)</em> Introduces up to 10 seconds of eventual consistency before invoices appear in customer history and adds operational monitoring for a dead-letter queue.</li>
+<li><em>(Neutral)</em> Keeps existing invoice templates and archival storage unchanged.</li>
+</ul>
+</blockquote>
+<hr />
+<h4 id="p0-resposta-modelo-opção-b-comunicado-de-incident-commander-sev">Resposta-modelo — Opção B: Comunicado de <em>Incident Commander</em> (<em>SEV-1</em>) + <em>Action Item blameless</em> (~170 palavras)</h4>
+<blockquote class="nota">
+<p><strong class="abre">Channel <code>#inc-2026-0918</code></strong></p>
+<p><strong class="abre">14:10 UTC — Update 1:</strong><br />
+I'm taking Incident Command for SEV-1 #518. Priya is Ops Lead; Sam is Comms Lead. Please route all mitigation actions through Priya. Status (14:10 UTC): the UK Checkout API has been returning HTTP 503 for ~45% of card payments since 14:01 UTC. PayPal and Apple Pay remain unaffected.</p>
+<p><strong class="abre">14:15 UTC — Update 2:</strong><br />
+Priya is rolling back release <code>v5.4.2</code> to <code>v5.4.1</code> on the EU-West cluster now; ETA 4 minutes. David is verifying database connection-pool saturation. Next status update in 10 minutes (14:25 UTC), or sooner if 5xx error rates drop below 1%.</p>
+<p><strong class="abre">14:24 UTC — Update 3:</strong><br />
+Mitigated (14:24 UTC): Rollback complete; 5xx error rate has remained below 0.03% for 5 consecutive minutes. We will keep the incident open for 20 minutes of monitoring before resolving. I will circulate the blameless postmortem draft by Thursday 5 pm GMT.</p>
+<p><strong class="abre">Postmortem Action Item:</strong><br />
+<code>[Prevention]</code> Add an automated canary rollback gate in CI/CD when 5xx rates exceed 1% for 2 minutes — <strong>Owner:</strong> Platform Team · <strong>Ticket:</strong> <code>INFRA-742</code> · <strong>Due:</strong> 28 Nov.</p>
+</blockquote>
+<hr />
+<h4 id="p0-critérios-objetivos-de-correção-rubrica-de-10-pontos-distrib">Critérios objetivos de correção (rubrica de 10 pontos distribuídos em 6 critérios — use para autoavaliação)</h4>
+<ol>
+<li><strong class="abre">Aderência estrutural ao gênero escolhido (2,0 pts):</strong>
+<ul>
+<li><em>Opção A:</em> contém todos os 5 blocos de Michael Nygard (<code>Title</code>, <code>Status</code>, <code>Context</code> neutro em valor, <code>Decision</code> em voz ativa começando por <strong><code>We will…</code></strong>, e <code>Consequences</code> com efeitos <strong>positivos, negativos e neutros</strong>), além de uma regra normativa válida em MAIÚSCULAS da RFC 2119 (<code>MUST</code> / <code>MUST NOT</code>).</li>
+<li><em>Opção B:</em> contém as 3 atualizações cronológicas em <strong><code>UTC</code></strong> com papéis ICS separados (<code>IC</code>, <code>Ops Lead</code> exclusivo para alterações, <code>Comms Lead</code>), impacto exato + serviços não afetados, <em>closed-loop</em> (dono + <code>ETA</code> + próximo <em>update</em>), métrica objetiva de mitigação + período de monitoramento + prazo do <em>postmortem</em>, e 1 <em>action item blameless</em> com <strong>tipo, descrição sistêmica, dono, ticket e prazo</strong>.</li>
+</ul>
+</li>
+<li><strong class="abre">Precisão de registro e cultura de liderança (2,0 pts):</strong>
+<ul>
+<li><em>Opção A:</em> zero juízos de valor no <code>Context</code>; consequências equilibradas sem ocultar custos operacionais.</li>
+<li><em>Opção B:</em> tom calmo, nominal e sem rodeios britânicos nas atualizações de crise; zero culpa pessoal no <em>action item</em> (nunca <em>&quot;be more careful&quot;</em>).</li>
+</ul>
+</li>
+<li><strong class="abre">Seis pilares da escrita técnica clara — Seção 8.14 (2,0 pts):</strong>
+<ul>
+<li>Predomínio claro de <strong>voz ativa</strong> e sujeitos explícitos; ausência de <em>weasel words</em> (<code>basically, simply, obviously, facilitate, utilise, leverage</code>); ausência de pronomes ambíguos (<code>it</code>, <code>this</code> solto); listas gramaticalmente paralelas (especialmente nas <code>Consequences</code> da Opção A).</li>
+</ul>
+</li>
+<li><strong class="abre">Inglês britânico consistente (1,5 pt):</strong>
+<ul>
+<li>Ortografia britânica na prosa (<code>organisation, behaviour, optimise, serialise</code>, datas <code>28 Nov</code>, fuso <code>UTC</code>/<code>GMT</code>), mantendo identificadores literais de código sem alteração quando entre crases.</li>
+</ul>
+</li>
+<li><strong class="abre">Vocabulário técnico exato e ausência de falsos cognatos — Seção 8.16 (1,5 pt):</strong>
+<ul>
+<li>Uso preciso de <em>currently</em> (não <em>actually</em>), <em>sensitive</em> (não <em>sensible</em>), <em>deploy / roll out</em> (não <em>implement</em> para produção), <em>file</em> (não <em>archive</em>), <em>eventual consistency</em>, <em>SLO</em>, <em>p99 latency</em>, <em>dead-letter queue</em> / <em>rollback</em>.</li>
+</ul>
+</li>
+<li><strong class="abre">Extensão e clareza imediata (1,0 pt):</strong>
+<ul>
+<li>Texto dentro da faixa de <strong>140 a 200 palavras</strong>, direto e compreensível na primeira leitura, sem redundâncias (<em>editing by cutting</em>).</li>
+</ul>
+</li>
+</ol>
+</div></section>
+  <footer class="rodape"><p>Inglês Britânico · Parte 8 · TI Avançado · Gabarito Comentado · Modelo V10</p></footer>
+
+</main>
+
+<script>
+(function(){
+  // copiar código
+  document.querySelectorAll("pre.code").forEach(function(pre){
+    var b=document.createElement("button");b.className="copiar";b.type="button";b.textContent="Copiar";
+    b.addEventListener("click",function(){
+      navigator.clipboard.writeText(pre.querySelector("code").innerText).then(function(){
+        b.textContent="Copiado";setTimeout(function(){b.textContent="Copiar";},1400);
+      });
+    });
+    pre.appendChild(b);
+  });
+
+  // tema Claro <-> Spotify Dark (#121212)
+  var tbtn=document.querySelector(".tema-btn");
+  function isDark(){
+    var r=document.documentElement;
+    return r.dataset.theme ? r.dataset.theme==="dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+  }
+  function syncTemaBtn(){
+    if(tbtn) tbtn.textContent = isDark() ? "Tema claro" : "Tema escuro";
+  }
+  syncTemaBtn();
+  if(tbtn){
+    tbtn.addEventListener("click",function(){
+      var next = isDark() ? "light" : "dark";
+      document.documentElement.dataset.theme = next;
+      try{localStorage.setItem("tema-v10", next); localStorage.setItem("tema", next);}catch(e){}
+      syncTemaBtn();
+    });
+  }
+
+  // drawer de sumário (sob demanda, sem sidebar fixa!)
+  var sbtn=document.querySelector(".sumario-btn"),
+      drawer=document.querySelector(".drawer"),
+      backdrop=document.querySelector(".drawer-backdrop"),
+      closeBtn=document.querySelector(".drawer-close");
+  function setDrawer(open){
+    document.body.classList.toggle("drawer-aberto", open);
+    if(sbtn) sbtn.setAttribute("aria-expanded", String(open));
+    if(drawer) drawer.setAttribute("aria-hidden", String(!open));
+  }
+  if(sbtn) sbtn.addEventListener("click",function(){setDrawer(!document.body.classList.contains("drawer-aberto"));});
+  if(backdrop) backdrop.addEventListener("click",function(){setDrawer(false);});
+  if(closeBtn) closeBtn.addEventListener("click",function(){setDrawer(false);});
+  if(drawer) drawer.addEventListener("click",function(e){if(e.target.closest("a"))setDrawer(false);});
+  document.addEventListener("keydown",function(e){if(e.key==="Escape")setDrawer(false);});
+
+  // âncoras inteligentes das 3 Zonas
+  var z1=document.querySelector('[data-zona="entenda"]'),
+      z2=document.querySelector('[data-zona="visualize"]'),
+      z3=document.querySelector('[data-zona="teste"]');
+  var p1=document.getElementById("parte-1") || document.getElementById("zona-entenda");
+  var firstFig=document.querySelector("figure.fig") || document.getElementById("parte-2");
+  var p5=document.getElementById("parte-5") || document.querySelector(".resumo") || document.querySelector("main h2[id]");
+  if(z1 && p1 && p1.id) z1.setAttribute("href","#"+p1.id);
+  if(z2 && firstFig && firstFig.id) z2.setAttribute("href","#"+firstFig.id);
+  if(z3 && p5 && p5.id) z3.setAttribute("href","#"+p5.id);
+
+  // barra de progresso e seção ativa no drawer
+  var bar=document.querySelector(".progresso span");
+  var links={};document.querySelectorAll(".drawer a[href^='#']").forEach(function(a){links[a.getAttribute("href").slice(1)]=a;});
+  var alvos=Array.prototype.filter.call(document.querySelectorAll("main h2[id], main header.abertura[id]"),function(h){return links[h.id];});
+  var atual=null;
+  function marcar(){
+    var y=window.scrollY,h=document.documentElement.scrollHeight-innerHeight;
+    if(bar) bar.style.width=(h>0?y/h*100:0)+"%";
+    var ult=null;for(var i=0;i<alvos.length;i++){if(alvos[i].getBoundingClientRect().top<120)ult=alvos[i];else break;}
+    if(ult!==atual){
+      if(atual)links[atual.id].classList.remove("atual");
+      atual=ult;
+      if(atual){var a=links[atual.id];a.classList.add("atual");var d=a.closest("details");if(d&&!d.open)d.open=true;}
+    }
+  }
+  addEventListener("scroll",marcar,{passive:true});marcar();
+})();
+</script>
+
+
+<style id="en-audio-css">
+/* ==================== MÓDULO DE ÁUDIO EM INGLÊS BRITÂNICO v2 · MODELO V10 ==================== */
+/* Clique direto nas 26 letras do alfabeto britânico (Seção 1.13.1) */
+.en-letter-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-width: 44px;
+  padding: 5px 11px;
+  border-radius: 9px;
+  border: 1.5px solid var(--linha);
+  background: var(--lavado);
+  color: var(--tinta);
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: 700;
+  line-height: 1.25;
+  cursor: pointer;
+  transition: transform .12s ease, background .15s ease, border-color .15s ease, color .15s ease, box-shadow .15s ease;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.en-letter-btn:hover,
+.en-letter-btn:focus-visible {
+  background: var(--destaque-claro);
+  border-color: var(--destaque);
+  color: var(--destaque);
+  transform: translateY(-1px);
+  outline: none;
+}
+.en-letter-btn.tocando {
+  background: var(--secundario) !important;
+  border-color: var(--secundario) !important;
+  color: var(--sobre-destaque) !important;
+  animation: enPulse 1.05s ease-in-out infinite;
+}
+
+/* Dica discreta acima das tabelas do alfabeto */
+.en-alpha-hint {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin: 4px 0 8px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--linha);
+  background: var(--destaque-claro);
+  color: var(--destaque);
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Palavra / expressão / frase clicável diretamente no texto (sem poluição de ícones!) */
+.en-tap {
+  cursor: pointer;
+  border-bottom: 1.5px dotted var(--destaque);
+  border-radius: 3px;
+  padding: 0 2px;
+  transition: background .14s ease, color .14s ease, border-color .14s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+.en-tap:hover,
+.en-tap:focus-visible {
+  background: var(--destaque-claro);
+  color: var(--destaque);
+  border-bottom-style: solid;
+  outline: none;
+}
+.en-tap.tocando {
+  background: var(--secundario-claro) !important;
+  color: var(--secundario) !important;
+  border-bottom: 2px solid var(--secundario) !important;
+}
+
+@keyframes enPulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(174, 85, 40, 0.35); }
+  50% { box-shadow: 0 0 0 6px rgba(174, 85, 40, 0); }
+}
+
+/* Faixa compacta de Áudios HD no topo de cada Parte */
+.en-studio-strip {
+  margin: 14px 0 22px;
+  border: 1px solid var(--linha);
+  border-left: 4px solid var(--destaque);
+  border-radius: var(--radius, 12px);
+  background: var(--cartao);
+  overflow: hidden;
+}
+.en-studio-strip > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  padding: 11px 15px;
+  cursor: pointer;
+  list-style: none;
+  font-family: var(--sans);
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--tinta);
+}
+.en-studio-strip > summary::-webkit-details-marker { display: none; }
+.en-studio-strip-meta {
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--destaque);
+  background: var(--destaque-claro);
+  padding: 3px 9px;
+  border-radius: 999px;
+}
+.en-studio-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 8px;
+  padding: 4px 14px 14px;
+  border-top: 1px solid var(--linha);
+  background: var(--papel);
+}
+.en-track-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 9px 11px;
+  border-radius: 9px;
+  border: 1px solid var(--linha);
+  background: var(--cartao);
+  cursor: pointer;
+  text-align: left;
+  transition: border-color .15s ease, background .15s ease;
+  width: 100%;
+  box-sizing: border-box;
+}
+.en-track-card:hover {
+  border-color: var(--destaque);
+  background: var(--lavado);
+}
+.en-track-card.tocando {
+  border-color: var(--secundario);
+  background: var(--secundario-claro);
+}
+.en-track-play {
+  flex: 0 0 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--destaque);
+  color: var(--sobre-destaque);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  margin-top: 1px;
+}
+.en-track-card.tocando .en-track-play {
+  background: var(--secundario);
+}
+.en-track-body {
+  min-width: 0;
+  flex: 1;
+}
+.en-track-cat {
+  font-family: var(--mono);
+  font-size: 9.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--suave);
+  margin-bottom: 2px;
+}
+.en-track-title {
+  font-family: var(--sans);
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--tinta);
+  line-height: 1.3;
+  margin-bottom: 3px;
+}
+.en-track-sample {
+  font-family: var(--serif);
+  font-size: 12px;
+  color: var(--suave);
+  line-height: 1.35;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Botão flutuante do Laboratório de Áudio */
+.en-audio-fab {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 940;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 15px;
+  border-radius: 999px;
+  border: 1px solid var(--destaque);
+  background: var(--destaque);
+  color: var(--sobre-destaque);
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.en-audio-fab:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.28);
+}
+.en-audio-fab svg {
+  width: 16px;
+  height: 16px;
+  fill: currentColor;
+  flex-shrink: 0;
+}
+
+/* Barra flutuante de reprodução ativa */
+.en-audio-bar {
+  position: fixed;
+  left: 50%;
+  bottom: 18px;
+  transform: translateX(-50%) translateY(120%);
+  z-index: 950;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  max-width: min(640px, calc(100vw - 28px));
+  width: max-content;
+  padding: 9px 14px;
+  border-radius: 14px;
+  border: 1px solid var(--linha);
+  background: var(--cartao);
+  color: var(--tinta);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+  opacity: 0;
+  pointer-events: none;
+  transition: transform .2s ease, opacity .2s ease;
+}
+.en-audio-bar.ativo {
+  transform: translateX(-50%) translateY(0);
+  opacity: 1;
+  pointer-events: auto;
+}
+.en-bar-info {
+  min-width: 0;
+  flex: 1;
+  max-width: 390px;
+}
+.en-bar-meta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--mono);
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--suave);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.en-bar-badge {
+  background: var(--destaque-claro);
+  color: var(--destaque);
+  padding: 1px 6px;
+  border-radius: 999px;
+}
+.en-bar-txt {
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--tinta);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-top: 2px;
+}
+.en-bar-ctrls {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  flex-shrink: 0;
+}
+.en-bar-btn {
+  padding: 5px 9px;
+  border-radius: 8px;
+  border: 1px solid var(--linha);
+  background: var(--lavado);
+  color: var(--tinta);
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.en-bar-btn:hover { border-color: var(--destaque); color: var(--destaque); }
+.en-bar-btn.ativo-vel {
+  background: var(--destaque);
+  border-color: var(--destaque);
+  color: var(--sobre-destaque);
+}
+.en-bar-btn.parar {
+  background: var(--secundario-claro);
+  border-color: var(--secundario);
+  color: var(--secundario);
+}
+
+/* Gaveta (Drawer) do Laboratório de Áudio */
+.en-drawer-bg {
+  position: fixed;
+  inset: 0;
+  z-index: 960;
+  background: rgba(0, 0, 0, 0.45);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .2s ease;
+}
+.en-drawer-bg.aberto { opacity: 1; pointer-events: auto; }
+.en-audio-drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 970;
+  width: min(460px, 94vw);
+  background: var(--papel);
+  color: var(--tinta);
+  border-left: 1px solid var(--linha);
+  display: flex;
+  flex-direction: column;
+  transform: translateX(102%);
+  transition: transform .22s ease;
+  box-shadow: -12px 0 36px rgba(0, 0, 0, 0.25);
+}
+.en-audio-drawer.aberto { transform: translateX(0); }
+.en-ad-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 15px 18px;
+  border-bottom: 1px solid var(--linha);
+  background: var(--cartao);
+}
+.en-ad-title {
+  font-family: var(--sans);
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--tinta);
+  margin: 0;
+}
+.en-ad-sub {
+  font-family: var(--sans);
+  font-size: 11.5px;
+  color: var(--suave);
+  margin: 2px 0 0;
+}
+.en-ad-close {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  border: 1px solid var(--linha);
+  background: var(--lavado);
+  color: var(--tinta);
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+}
+.en-ad-tools {
+  padding: 11px 16px;
+  border-bottom: 1px solid var(--linha);
+  background: var(--cartao);
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+.en-ad-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.en-ad-search {
+  flex: 1;
+  min-width: 0;
+  padding: 7px 11px;
+  border-radius: 8px;
+  border: 1px solid var(--linha);
+  background: var(--papel);
+  color: var(--tinta);
+  font-family: var(--sans);
+  font-size: 13px;
+}
+.en-ad-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.en-ad-pill {
+  padding: 4px 9px;
+  border-radius: 999px;
+  border: 1px solid var(--linha);
+  background: var(--lavado);
+  color: var(--suave);
+  font-family: var(--mono);
+  font-size: 10.5px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.en-ad-pill.ativo {
+  background: var(--destaque);
+  border-color: var(--destaque);
+  color: var(--sobre-destaque);
+}
+.en-ad-list {
+  flex: 1;
+  overflow-y: auto;
+  padding: 12px 14px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+@media (max-width: 640px) {
+  .en-audio-fab {
+    right: 12px;
+    bottom: 12px;
+    padding: 9px 12px;
+    font-size: 12px;
+  }
+  .en-audio-bar {
+    left: 10px;
+    right: 10px;
+    bottom: 10px;
+    width: auto;
+    max-width: none;
+    transform: translateY(130%);
+    flex-wrap: wrap;
+    padding: 9px 11px;
+    gap: 7px;
+  }
+  .en-audio-bar.ativo { transform: translateY(0); }
+  .en-bar-ctrls { width: 100%; justify-content: flex-end; }
+  .en-studio-grid { grid-template-columns: 1fr; }
+}
+
+/* 100% limpo no PDF A4 / impressão! */
+@media print {
+  .en-letter-btn {
+    border: none !important;
+    background: transparent !important;
+    padding: 0 !important;
+    min-width: 0 !important;
+    color: inherit !important;
+    box-shadow: none !important;
+  }
+  .en-tap {
+    border-bottom: none !important;
+    background: transparent !important;
+    padding: 0 !important;
+    color: inherit !important;
+  }
+  .en-alpha-hint,
+  .en-studio-strip,
+  .en-audio-fab,
+  .en-audio-bar,
+  .en-drawer-bg,
+  .en-audio-drawer {
+    display: none !important;
+  }
+}
+</style>
+
+<button type="button" class="en-audio-fab" id="en-audio-fab" aria-label="Abrir Laboratório de Áudio em Inglês Britânico">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-9 9v7a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2v-4a2 2 0 0 0-2-2H5v-1a7 7 0 0 1 14 0v1h-2a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2v-7a9 9 0 0 0-9-9z"/></svg>
+  <span id="en-fab-label">Áudios UK</span>
+</button>
+
+<div class="en-audio-bar" id="en-audio-bar" role="region" aria-label="Player de pronúncia em inglês britânico">
+  <div class="en-bar-info">
+    <div class="en-bar-meta">
+      <span class="en-bar-badge" id="en-bar-badge">Voz UK HD</span>
+      <span id="en-bar-voice">Hollie / Oliver (en-GB)</span>
+    </div>
+    <div class="en-bar-txt" id="en-bar-txt">—</div>
+  </div>
+  <div class="en-bar-ctrls">
+    <button type="button" class="en-bar-btn" id="en-btn-slow" title="Pronúncia lenta (0.75×)">0.75×</button>
+    <button type="button" class="en-bar-btn ativo-vel" id="en-btn-norm" title="Velocidade normal (1.0×)">1.0×</button>
+    <button type="button" class="en-bar-btn parar" id="en-btn-stop">Parar</button>
+  </div>
+</div>
+
+<div class="en-drawer-bg" id="en-drawer-bg" aria-hidden="true"></div>
+<aside class="en-audio-drawer" id="en-audio-drawer" aria-label="Laboratório de Áudios em Inglês Britânico" aria-hidden="true">
+  <div class="en-ad-head">
+    <div>
+      <h2 class="en-ad-title">Laboratório de Áudio · Inglês UK HD</h2>
+      <p class="en-ad-sub" id="en-ad-sub">Vozes Britânicas HD (Hollie &amp; Oliver · en-GB) · clique direto nas letras e palavras</p>
+    </div>
+    <button type="button" class="en-ad-close" id="en-ad-close" aria-label="Fechar laboratório de áudio">&times;</button>
+  </div>
+  <div class="en-ad-tools">
+    <div class="en-ad-row">
+      <input type="search" class="en-ad-search" id="en-ad-search" placeholder="Buscar palavra, som IPA, diálogo…">
+      <button type="button" class="en-bar-btn" id="en-ad-rate" title="Alternar velocidade">Vel: 1.0×</button>
+      <button type="button" class="en-bar-btn" id="en-ad-seq" title="Ouvir todas as faixas filtradas em sequência">▶ Sequência</button>
+    </div>
+    <div class="en-ad-pills" id="en-ad-pills"></div>
+  </div>
+  <div class="en-ad-list" id="en-ad-list"></div>
+</aside>
+
+
+<script id="en-audio-pack" type="application/json">{"tracks":[{"id":"p1-00-alphabet-uk","p":1,"c":"Alfabeto & Soletração","t":"Ay, Bee, Cee, Dee, Ee, Eff, Gee, Aitch, Eye, Jay, Kay, Ell, Em, En, Oh, Pee, Cue, Are, Ess, Tee, You, Vee, Double-u, Ex, Why, Zed.","l":"Alfabeto inglês completo em britânico padrão (A–Z, com Z = /zed/)","v":"Hollie UK HD","file":"p1-00-alphabet-uk.mp3"},{"id":"p1-01-spelling-emails","p":1,"c":"Alfabeto & Soletração","t":"How do you spell that? Could you spell your surname, please? B, E, double N, E, double T. Ana dot Silva at mail dot com.","l":"Soletração prática: double, dot, at, hyphen, underscore, forward slash","v":"Oliver UK HD","file":"p1-01-spelling-emails.mp3"},{"id":"p1-02-vowels-long-short","p":1,"c":"Fonética IPA (UK)","t":"sheep, ship. see, sit. eat, it. beat, bit. leave, live. feel, fill.","l":"Pares mínimos: /iː/ longo vs. /ɪ/ curto (sheep × ship)","v":"Hollie UK HD","file":"p1-02-vowels-long-short.mp3"},{"id":"p1-03-vowels-ae-e-uh","p":1,"c":"Fonética IPA (UK)","t":"bed, bad. pen, pan. men, man. cat, cup. bad, love. apple, bus.","l":"Contraste /e/ × /æ/ × /ʌ/ (bed/bad, cat/cup)","v":"Oliver UK HD","file":"p1-03-vowels-ae-e-uh.mp3"},{"id":"p1-04-non-rhotic-r","p":1,"c":"Fonética IPA (UK)","t":"car, bath, father, can't, park, water, teacher, better, red, right.","l":"R não rótico britânico (/ɑː/, schwa final) vs. R inicial","v":"Hollie UK HD","file":"p1-04-non-rhotic-r.mp3"},{"id":"p1-05-th-sounds","p":1,"c":"Fonética IPA (UK)","t":"think, thank, three, bath, month. this, that, these, those, the, brother, mother.","l":"Consoantes TH: surdo /θ/ (think) e sonoro /ð/ (this, the)","v":"Oliver UK HD","file":"p1-05-th-sounds.mp3"},{"id":"p1-06-h-vs-r-and-dark-l","p":1,"c":"Fonética IPA (UK)","t":"hat, rat. head, red. hair, rare. house, hotel. feel, full, milk, bottle, little.","l":"H aspirado (/h/ × /r/) e L escuro em fim de sílaba","v":"Hollie UK HD","file":"p1-06-h-vs-r-and-dark-l.mp3"},{"id":"p1-07-diphthongs-uk","p":1,"c":"Fonética IPA (UK)","t":"day, name, rain. go, home, no, phone. time, five, my. boy, choice. now, house. near, here. square, there.","l":"Ditongos britânicos: /eɪ/, /əʊ/ (go/home UK), /aɪ/, /ɔɪ/, /aʊ/, /ɪə/, /eə/","v":"Oliver UK HD","file":"p1-07-diphthongs-uk.mp3"},{"id":"p1-08-uk-vs-us","p":1,"c":"Britânico × Americano","t":"flat, lift, underground, autumn, holiday, pavement, queue, rubbish, lorry, CV, programme, colour, centre.","l":"Vocabulário e grafia britânica (UK) de uso diário","v":"Hollie UK HD","file":"p1-08-uk-vs-us.mp3"},{"id":"p1-09-numbers-0-20","p":1,"c":"Números, Datas & Horas","t":"zero, nought, one, two, three, four, five, six, seven, eight, nine, ten, eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen, twenty.","l":"Números de 0 a 20 (incluindo nought /nɔːt/ britânico)","v":"Oliver UK HD","file":"p1-09-numbers-0-20.mp3"},{"id":"p1-10-tens-dates-uk","p":1,"c":"Números, Datas & Horas","t":"thirty, forty, fifty, sixty, seventy, eighty, ninety, a hundred. the first of May, the fifth of November, the twenty-second of July.","l":"Dezenas e datas no formato britânico (the fifth of November)","v":"Hollie UK HD","file":"p1-10-tens-dates-uk.mp3"},{"id":"p1-11-days-months","p":1,"c":"Números, Datas & Horas","t":"Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday. January, February, March, April, May, June, July, August, September, October, November, December.","l":"Dias da semana e meses do ano (atenção a Wednesday /ˈwenzdeɪ/)","v":"Oliver UK HD","file":"p1-11-days-months.mp3"},{"id":"p1-12-telling-time-uk","p":1,"c":"Números, Datas & Horas","t":"What time is it? It's eight o'clock. It's quarter past three. It's half past seven. Half seven. It's quarter to four. It's ten to nine.","l":"Horas no padrão britânico (quarter past, half past, half seven)","v":"Hollie UK HD","file":"p1-12-telling-time-uk.mp3"},{"id":"p1-13-greetings-politeness","p":1,"c":"Cumprimentos & Sobrevivência","t":"Good morning. Good afternoon. Good evening. Hello, nice to meet you. Excuse me. Please. Thank you very much. Cheers! Sorry. No problem.","l":"Cumprimentos, apresentações e cortesia britânica (cheers, sorry)","v":"Oliver UK HD","file":"p1-13-greetings-politeness.mp3"},{"id":"p1-14-verb-to-be","p":1,"c":"Gramática Pré-A1","t":"I'm from Brazil. You're welcome. He's an engineer. She's British. It's late. We're students. They're at home. Are you Brazilian? Yes, I am. No, I'm not.","l":"Verbo to be no presente: afirmativa, negativa e respostas curtas","v":"Hollie UK HD","file":"p1-14-verb-to-be.mp3"},{"id":"p1-15-articles-a-an-the","p":1,"c":"Gramática Pré-A1","t":"a book, a university, a European city. an apple, an hour, an honest answer. the sun, the underground, the United Kingdom.","l":"Artigos a/an (som, não letra: a university, an hour) e the","v":"Oliver UK HD","file":"p1-15-articles-a-an-the.mp3"},{"id":"p1-16-plurals-demonstratives","p":1,"c":"Gramática Pré-A1","t":"book, books. bus, buses. city, cities. man, men. woman, women. child, children. person, people. This book, that chair, these keys, those bags.","l":"Plurais regulares/irregulares e demonstrativos (this/that/these/those)","v":"Hollie UK HD","file":"p1-16-plurals-demonstratives.mp3"},{"id":"p1-17-survival-classroom","p":1,"c":"Sala de Aula & Viagem","t":"Could you repeat that, please? Could you speak more slowly, please? How do you say that in English? What does this mean? Where is the toilet? How much is it?","l":"Frases prontas de sala de aula e sobrevivência em viagem","v":"Oliver UK HD","file":"p1-17-survival-classroom.mp3"},{"id":"p1-18-brazilian-traps-p1","p":1,"c":"Erros de Brasileiros","t":"I'm twenty years old. There's a bank near here. It's raining today. Actually, I'm at university. I'd like a receipt, please.","l":"Armadilhas típicas: idade com be, there's, sujeito it, falsos cognatos","v":"Hollie UK HD","file":"p1-18-brazilian-traps-p1.mp3"},{"id":"p1-19-dialogue-pre-a1-uk","p":1,"c":"Diálogo (2 Vozes UK)","t":"[F] Good morning! Welcome to London English School. What's your name, please? [M] Good morning! My name's Lucas Silva. I'm from Brazil. [F] Nice to meet you, Lucas. Could you spell your surname, please? [M] Yes, of course. S, I, L, V, A. [F] Thank you. And what's your email address? [M] It's lucas dot silva at mail dot com. [F] Lovely. Your class is in Room four at half past nine. [M] Room four at half past nine. Thank you very much!","l":"Diálogo Pré-A1: apresentação num curso de inglês em Londres (2 vozes UK)","v":"Diálogo UK HD · Hollie & Oliver","file":"p1-19-dialogue-pre-a1-uk.mp3"},{"id":"p2-01-present-simple","p":2,"c":"Tempos Verbais A1","t":"I work in a bank. She works from home. He goes to London on Mondays. Do you live in Bristol? Does she speak English? No, she doesn't.","l":"Present simple: rotina, 3ª pessoa (-s/-es) e auxiliares do/does","v":"Hollie UK HD","file":"p2-01-present-simple.mp3"},{"id":"p2-02-present-continuous","p":2,"c":"Tempos Verbais A1","t":"I'm studying English at the moment. She's waiting for the bus. Are they working today? It isn't raining now.","l":"Present continuous: ações em andamento agora","v":"Oliver UK HD","file":"p2-02-present-continuous.mp3"},{"id":"p2-03-have-got-uk","p":2,"c":"Gramática Britânica A1","t":"I've got a flat near the station. Have you got a pen? Yes, I have. She hasn't got a car. We've got two meetings this afternoon.","l":"Posse britânica com have got (afirmativa, negativa e pergunta)","v":"Hollie UK HD","file":"p2-03-have-got-uk.mp3"},{"id":"p2-04-there-is-possessives","p":2,"c":"Estrutura A1","t":"There's a café on the corner. There aren't any chairs here. Whose bag is this? It's Sarah's bag. That's my parents' house.","l":"There is/are, possessivos, genitivo 's e whose","v":"Oliver UK HD","file":"p2-04-there-is-possessives.mp3"},{"id":"p2-05-can-imperative","p":2,"c":"Funções A1","t":"I can swim, but I can't drive. Can you open the window, please? Turn left at the traffic lights and go straight on.","l":"Can/can't (habilidade/pedido) e imperativo para direções","v":"Hollie UK HD","file":"p2-05-can-imperative.mp3"},{"id":"p2-06-prepositions-in-on-at","p":2,"c":"Preposições A1","t":"at the weekend, at night, at half past eight, at home, at university. on Monday, on the fifteenth of June, on the bus. in May, in autumn, in London.","l":"Preposições in, on, at (destaque britânico: at the weekend)","v":"Oliver UK HD","file":"p2-06-prepositions-in-on-at.mp3"},{"id":"p2-07-countable-would-like","p":2,"c":"Quantidades & Pedidos","t":"I'd like a cup of tea, please. Would you like some milk? I love cooking, and I hate queuing. How much water do we need? How many apples are there?","l":"Contáveis/incontáveis, like/love/hate + -ing e would like","v":"Hollie UK HD","file":"p2-07-countable-would-like.mp3"},{"id":"p2-08-pronunciation-a1","p":2,"c":"Pronúncia UK A1","t":"works, plays, watches. buses, boxes, finishes. comfortable, vegetable, chocolate, Wednesday, library.","l":"Terminação -s/-es (/s/, /z/, /ɪz/) e redução silábica britânica","v":"Oliver UK HD","file":"p2-08-pronunciation-a1.mp3"},{"id":"p2-09-dialogue-a1-cafe-uk","p":2,"c":"Diálogo (2 Vozes UK)","t":"[F] Hello! What can I get you today? [M] Hi! I'd like a flat white and a cheese sandwich, please. [F] Sure. To have here or to take away? [M] To take away, please. Have you got any oat milk? [F] Yes, we have. That's six pounds fifty altogether. [M] Here you are. Excuse me, is there a post office near here? [F] Yes, turn right outside, walk for two minutes, and it's on your left, opposite the bookshop. [M] Brilliant, cheers! Have a lovely day.","l":"Diálogo A1: pedindo café e direções em Oxford (2 vozes UK)","v":"Diálogo UK HD · Hollie & Oliver","file":"p2-09-dialogue-a1-cafe-uk.mp3"},{"id":"p3-01-past-simple-ed","p":3,"c":"Passado A2","t":"worked, watched, stopped. played, lived, travelled. wanted, decided, needed. I went to Edinburgh last weekend. Did you enjoy the trip?","l":"Past simple: pronúncia de -ed (/t/, /d/, /ɪd/) e irregulares","v":"Hollie UK HD","file":"p3-01-past-simple-ed.mp3"},{"id":"p3-02-past-continuous","p":3,"c":"Passado A2","t":"I was walking to the station when it started to rain. While we were having dinner, the phone rang.","l":"Past continuous + past simple (cena de fundo × interrupção)","v":"Oliver UK HD","file":"p3-02-past-continuous.mp3"},{"id":"p3-03-future-forms-shall","p":3,"c":"Futuro A2 (UK)","t":"I'm going to study tonight. We're meeting Tom at seven. I'll carry that bag for you. Shall we grab a coffee? Shall I open the window?","l":"Futuro (going to, present continuous, will) e shall britânico","v":"Hollie UK HD","file":"p3-03-future-forms-shall.mp3"},{"id":"p3-04-comparatives-adverbs","p":3,"c":"Comparação & Advérbios","t":"London is bigger and more expensive than Manchester. That's the best café in town. She speaks clearly and carefully. I hardly ever eat fast food.","l":"Comparativos, superlativos, advérbios de modo e frequência","v":"Oliver UK HD","file":"p3-04-comparatives-adverbs.mp3"},{"id":"p3-05-quantifiers-a2","p":3,"c":"Quantificadores A2","t":"There's a little milk left, and a few biscuits. We haven't got much time, and there aren't many seats. There are a lot of people in the queue.","l":"some/any, much/many, a lot of, a few e a little","v":"Hollie UK HD","file":"p3-05-quantifiers-a2.mp3"},{"id":"p3-06-modals-a2","p":3,"c":"Modais A2 (UK)","t":"You mustn't park here. You don't have to wear a tie. You needn't bring anything. You should see a doctor. It might rain later.","l":"Modais A2: mustn't × don't have to, needn't (UK), should, might","v":"Oliver UK HD","file":"p3-06-modals-a2.mp3"},{"id":"p3-07-present-perfect-intro","p":3,"c":"Present Perfect A2 (UK)","t":"Have you ever been to Scotland? I've never tried haggis. She's just arrived. We've already booked the tickets. Have you finished yet?","l":"Present perfect introdutório britânico: ever, never, just, already, yet","v":"Hollie UK HD","file":"p3-07-present-perfect-intro.mp3"},{"id":"p3-08-verb-patterns-a2","p":3,"c":"Padrões Verbais A2","t":"I want to learn English. She decided to move to Leeds. I enjoy reading novels. Have you finished writing the email?","l":"Verbo + to-infinitivo vs. verbo + -ing no nível A2","v":"Oliver UK HD","file":"p3-08-verb-patterns-a2.mp3"},{"id":"p3-09-dialogue-a2-interview","p":3,"c":"Diálogo (2 Vozes UK)","t":"[F] Thanks for coming in today, Daniel. Tell me a bit about your last job. [M] I worked as a customer assistant in a bookshop for two years. I really enjoyed helping people. [F] Great. Have you ever used a stock management system? [M] Yes, I have. I used one every day and I learnt it quite quickly. [F] That's lovely. Can you work at the weekend? [M] Yes, I don't mind working on Saturdays, and I can start next Monday. [F] Brilliant. We'll call you on Friday afternoon to let you know. [M] Thank you very much. I look forward to hearing from you.","l":"Diálogo A2: entrevista de emprego simples em Manchester (2 vozes UK)","v":"Diálogo UK HD · Hollie & Oliver","file":"p3-09-dialogue-a2-interview.mp3"},{"id":"p4-01-present-perfect-for-since","p":4,"c":"Tempos B1","t":"I've lived in London for three years. She's worked here since twenty twenty-two. How long have you known him? I moved here in twenty twenty-three.","l":"Present perfect × past simple com for, since e how long","v":"Hollie UK HD","file":"p4-01-present-perfect-for-since.mp3"},{"id":"p4-02-narrative-past-perfect","p":4,"c":"Narrativa B1","t":"When we arrived at the station, the train had already left. I realised I had forgotten my passport at home.","l":"Tempos narrativos e past perfect simples","v":"Oliver UK HD","file":"p4-02-narrative-past-perfect.mp3"},{"id":"p4-03-used-to-would","p":4,"c":"Hábitos no Passado","t":"I used to live in a small village. We didn't use to have a car. Every summer, we would cycle down to the coast.","l":"used to (hábitos e estados) vs. would (ações repetidas)","v":"Hollie UK HD","file":"p4-03-used-to-would.mp3"},{"id":"p4-04-conditionals-0-1-2","p":4,"c":"Condicionais B1","t":"If you heat ice, it melts. Unless we leave now, we'll miss the train. If I were you, I'd accept the offer, as long as the salary is fair.","l":"Condicionais 0, 1 e 2 com unless, as long as e If I were you","v":"Oliver UK HD","file":"p4-04-conditionals-0-1-2.mp3"},{"id":"p4-05-passive-voice-b1","p":4,"c":"Voz Passiva B1","t":"The bridge was built in eighteen ninety-four. Tea is grown in India. The parcel has just been delivered. This room is cleaned every morning.","l":"Voz passiva (presente, passado e present perfect)","v":"Hollie UK HD","file":"p4-05-passive-voice-b1.mp3"},{"id":"p4-06-reported-speech-b1","p":4,"c":"Discurso Indireto B1","t":"She said she was busy. He told me he had finished the report. They asked whether I could attend the meeting on Thursday.","l":"Reported speech: say vs. tell, recuo verbal e whether/if","v":"Oliver UK HD","file":"p4-06-reported-speech-b1.mp3"},{"id":"p4-07-relative-clauses-phrasal","p":4,"c":"Relativas & Phrasal Verbs","t":"That's the colleague who helped me. The laptop that I bought yesterday is brilliant. We ran out of coffee, so I'll pick some up on the way back.","l":"Relative clauses e phrasal verbs frequentes do B1","v":"Hollie UK HD","file":"p4-07-relative-clauses-phrasal.mp3"},{"id":"p4-08-pronunciation-b1-tags","p":4,"c":"Pronúncia & Tags B1","t":"It's a lovely day, isn't it? You haven't seen my keys, have you? Let's take a break, shall we? Could you possibly clarify that point?","l":"Question tags (entonação descendente × ascendente) e aulas B1","v":"Oliver UK HD","file":"p4-08-pronunciation-b1-tags.mp3"},{"id":"p4-09-dialogue-b1-consumer-uk","p":4,"c":"Diálogo (2 Vozes UK)","t":"[M] Excuse me, I bought these headphones here last Tuesday, and the left side has stopped working. [F] I'm really sorry to hear that. Have you got the receipt with you? [M] Yes, here it is. I've only used them twice, so I'd prefer a refund rather than a replacement, if that's alright. [F] Of course. Under the Consumer Rights Act, you're entitled to a full refund within thirty days. [M] That's brilliant, thank you. Will it go straight back onto my card? [F] Yes, it should appear in two to three working days. Let me process that for you right now.","l":"Diálogo B1: reclamação educada numa loja britânica (2 vozes UK)","v":"Diálogo UK HD · Hollie & Oliver","file":"p4-09-dialogue-b1-consumer-uk.mp3"},{"id":"p5-01-conditionals-3-mixed","p":5,"c":"Condicionais B2","t":"If we had left earlier, we wouldn't have missed the flight. If I had studied medicine, I would be a doctor now.","l":"Terceira condicional e condicionais mistas (would've / hadn't)","v":"Hollie UK HD","file":"p5-01-conditionals-3-mixed.mp3"},{"id":"p5-02-wish-if-only-rather","p":5,"c":"Desejos & Preferências","t":"I wish I lived closer to the centre. If only I hadn't sent that email! I'd rather you didn't mention it yet. It's high time we updated the policy.","l":"wish, if only, would rather e it's high time","v":"Oliver UK HD","file":"p5-02-wish-if-only-rather.mp3"},{"id":"p5-03-perfect-modals","p":5,"c":"Modais Perfeitos B2","t":"She must have forgotten about the call. He can't have finished already. You shouldn't have said that. We could have avoided the delay.","l":"Modais perfeitos: must have, can't have, shouldn't have, could have","v":"Hollie UK HD","file":"p5-03-perfect-modals.mp3"},{"id":"p5-04-advanced-passive-reporting","p":5,"c":"Passiva & Relato B2","t":"I'm having my laptop repaired. The project is expected to launch in October. She insisted on paying. He denied having leaked the memo.","l":"Passiva causativa (have something done) e verbos de relato","v":"Oliver UK HD","file":"p5-04-advanced-passive-reporting.mp3"},{"id":"p5-05-discourse-markers-b2","p":5,"c":"Coesão & Escrita B2","t":"However, the data suggests otherwise. Nevertheless, we proceeded. Whereas the first option is cheaper, the second is far more scalable. Yours sincerely, Yours faithfully.","l":"Marcadores de discurso, contraste formal e fechos britânicos","v":"Hollie UK HD","file":"p5-05-discourse-markers-b2.mp3"},{"id":"p5-06-verb-patterns-used-to","p":5,"c":"Padrões & Be Used To","t":"I remembered to lock the door. I remember locking the door. Stop to rest vs. stop smoking. I'm getting used to driving on the left in the UK.","l":"Verbo + -ing × infinitivo com mudança de sentido e be/get used to","v":"Oliver UK HD","file":"p5-06-verb-patterns-used-to.mp3"},{"id":"p5-07-phrasal-collocations-b2","p":5,"c":"Phrasal Verbs & Colocações","t":"We need to come up with a solution and put off the launch until Friday. She brought up an important issue. Make a decision, take responsibility, reach a consensus.","l":"Phrasal verbs de 3 partes e colocações fortes do B2","v":"Hollie UK HD","file":"p5-07-phrasal-collocations-b2.mp3"},{"id":"p5-08-pronunciation-hedging-b2","p":5,"c":"Prosódia & Hedging B2","t":"It tends to be rather expensive. To some extent, I agree, although the evidence appears to be inconclusive. That's a fair point, isn't it?","l":"Hedging acadêmico/britânico e entonação fall-rise","v":"Oliver UK HD","file":"p5-08-pronunciation-hedging-b2.mp3"},{"id":"p5-09-dialogue-b2-pub-remote","p":5,"c":"Diálogo (2 Vozes UK)","t":"[M] So, are they really asking everyone to go back to the office four days a week? [F] Apparently so, yes. I mean, I can see why management want more collaboration, though it feels a bit short-sighted. [M] Definitely. If they'd consulted the team first, they wouldn't have had such a backlash. [F] Exactly. To be fair, being in the office twice a week is great for mentoring juniors, whereas commuting every day just drains your energy. [M] You're spot on. I've got so used to hybrid working that I'd seriously think about looking elsewhere if they made it mandatory. [F] Same here. Still, they might soften the policy once they see the survey results.","l":"Diálogo B2: debate britânico no pub sobre trabalho remoto (2 vozes UK)","v":"Diálogo UK HD · Hollie & Oliver","file":"p5-09-dialogue-b2-pub-remote.mp3"},{"id":"p6-01-inversion-c1","p":6,"c":"Sintaxe C1","t":"Not only did the proposal cut costs, but it also improved reliability. Rarely have I seen such thorough analysis. Little did we know how quickly the market would shift. Had we acted sooner, the outage would have been prevented.","l":"Inversão negativa e condicional sem if (Not only did..., Rarely have..., Had we...)","v":"Hollie UK HD","file":"p6-01-inversion-c1.mp3"},{"id":"p6-02-cleft-sentences","p":6,"c":"Ênfase & Clefts C1","t":"It was the latency spike that triggered the alert. What worries me most is the lack of observability. All I'm asking for is a realistic timeline.","l":"It-clefts, wh-clefts e foco informacional","v":"Oliver UK HD","file":"p6-02-cleft-sentences.mp3"},{"id":"p6-03-participle-clauses","p":6,"c":"Cláusulas Participiais","t":"Having reviewed the evidence, the committee revised its recommendation. Built to withstand heavy traffic, the platform rarely slows down.","l":"Participle clauses adverbiais e prevenção de dangling participles","v":"Hollie UK HD","file":"p6-03-participle-clauses.mp3"},{"id":"p6-04-academic-hedging-c1","p":6,"c":"Registro Acadêmico C1","t":"These findings lend support to the hypothesis, albeit with notable caveats. It would be premature to draw definitive conclusions without longitudinal data.","l":"Escrita acadêmica avançada: hedging calibrado e nominalização","v":"Oliver UK HD","file":"p6-04-academic-hedging-c1.mp3"},{"id":"p6-05-british-understatement","p":6,"c":"Pragmática Britânica C1","t":"That's a brave decision. I'm not entirely convinced that will work. With respect, there may be a slight flaw in that assumption. It's not quite what we had in mind.","l":"Understatement britânico em reuniões e discordância diplomática","v":"Hollie UK HD","file":"p6-05-british-understatement.mp3"},{"id":"p6-06-negotiation-chairing","p":6,"c":"Reuniões & Negociação C1","t":"Shall we kick off? Let's park that for now and circle back to it under any other business. Where do we have room to manoeuvre on the deadline?","l":"Condução de reuniões (chairing) e negociação em inglês britânico","v":"Oliver UK HD","file":"p6-06-negotiation-chairing.mp3"},{"id":"p6-07-prominence-prosody-c1","p":6,"c":"Prosódia & Prominência C1","t":"We didn't say the design was wrong; we said the timing was risky. I do appreciate the effort, honestly.","l":"Acento contrastivo (prominence), auxiliar enfático do e tom fall-rise","v":"Hollie UK HD","file":"p6-07-prominence-prosody-c1.mp3"},{"id":"p6-08-dialogue-c1-boardroom","p":6,"c":"Diálogo (2 Vozes UK)","t":"[F] Right, thanks everyone for joining. Before we sign off on the Q3 roadmap, there's one constraint we ought to address. [M] Go ahead. Is this about the compliance audit being brought forward? [F] Precisely. Had the deadline stayed in November, we'd have had plenty of buffer. As it stands, trying to ship both features looks rather ambitious. [M] I hear you. What if we ring-fence the audit deliverables and push the analytics dashboard to October? [F] That's a sensible compromise. Provided the stakeholders agree to the phased rollout, I'm happy to champion that proposal. [M] Brilliant. I'll circulate a concise summary before close of play today.","l":"Diálogo C1: negociação de escopo e prazo em reunião em Londres (2 vozes UK)","v":"Diálogo UK HD · Hollie & Oliver","file":"p6-08-dialogue-c1-boardroom.mp3"},{"id":"p7-01-fronting-precision-c2","p":7,"c":"Sintaxe & Estilo C2","t":"Compelling though the argument may appear, its premise remains unsubstantiated. Seldom, if ever, has a regulatory reform provoked such polarisation.","l":"Fronting concessivo (though/as), elipse refinada e precisão sintática","v":"Hollie UK HD","file":"p7-01-fronting-precision-c2.mp3"},{"id":"p7-02-register-nuance-c2","p":7,"c":"Semântica Fina & Registro","t":"Childish versus childlike. Economical versus economic. Disinterested versus uninterested. A moot point in British English means open to debate.","l":"Conotação fina, precisão lexical e nuances UK (a moot point)","v":"Oliver UK HD","file":"p7-02-register-nuance-c2.mp3"},{"id":"p7-03-nativelike-selection","p":7,"c":"Colocações & Naturalidade","t":"Bitterly disappointed, deeply ingrained, starkly contrasting, a foregone conclusion, to err on the side of caution, to take something with a pinch of salt.","l":"Nativelike selection: colocações de alta sofisticação e idioms UK","v":"Hollie UK HD","file":"p7-03-nativelike-selection.mp3"},{"id":"p7-04-stylistic-editing-c2","p":7,"c":"Escrita & Voz Autoral C2","t":"Avoid zombie nouns: instead of 'the implementation of the optimisation of the process', write 'we optimised the process'. Clarity outperforms pomposity.","l":"Corte de nominalizações excessivas (zombie nouns) e estilo claro","v":"Oliver UK HD","file":"p7-04-stylistic-editing-c2.mp3"},{"id":"p7-05-hostile-qa-mediation","p":7,"c":"Pressão & Mediação C2","t":"That's a fair challenge, and it gets to the heart of the trade-off. If I may reframe the question, the crux isn't whether we invest, but where the marginal return is highest.","l":"Questionamento hostil, mediação e síntese sob pressão","v":"Hollie UK HD","file":"p7-05-hostile-qa-mediation.mp3"},{"id":"p7-06-cpe-prosody-c2","p":7,"c":"Exame C2 & Prosódia","t":"C2 Proficiency tests precision under time pressure: nuanced register control, effortless turn-taking, and noticing subtle pragmatic cues in real British speech.","l":"C2 Proficiency (CPE), noticing e o caminho pós-C2","v":"Oliver UK HD","file":"p7-06-cpe-prosody-c2.mp3"},{"id":"p7-07-dialogue-c2-seminar","p":7,"c":"Diálogo (2 Vozes UK)","t":"[M] Compelling though your corpus findings are, couldn't one argue that the sample skews heavily towards metropolitan speakers? [F] That's a very fair challenge, and one we wrestled with extensively. While the London sub-corpus is admittedly over-represented, the regional controls yielded virtually identical pragmatic patterns. [M] Interesting — so the divergence isn't merely geographical, then? [F] Precisely. It's generational and institutional register that accounts for most of the variance, rather than postcode alone. [M] That certainly reframes the debate. I'd be keen to see how the longitudinal follow-up bears that out. [F] Likewise — we're aiming to submit the follow-up for peer review early next autumn.","l":"Diálogo C2: defesa crítica em seminário acadêmico britânico (2 vozes UK)","v":"Diálogo UK HD · Hollie & Oliver","file":"p7-07-dialogue-c2-seminar.mp3"},{"id":"p8-01-it-pronunciation-uk","p":8,"c":"TI Básico · Pronúncia","t":"cache, queue, query, schema, daemon, archive, deprecation, latency, throughput, boolean, asynchronous, tuple, hierarchy, route.","l":"Pronúncia IPA UK de termos essenciais de computação (cache, route, schema)","v":"Hollie UK HD","file":"p8-01-it-pronunciation-uk.mp3"},{"id":"p8-02-errors-logs-rfc","p":8,"c":"TI Básico · Logs & RFC 2119","t":"Null pointer exception. Connection timed out. Permission denied. Under RFC 2119, MUST means an absolute requirement, SHOULD means recommended, and MAY means truly optional.","l":"Mensagens de erro, stack traces, logs e verbos normativos RFC 2119","v":"Oliver UK HD","file":"p8-02-errors-logs-rfc.mp3"},{"id":"p8-03-async-no-hello","p":8,"c":"TI Básico · Assíncrono","t":"Hi Alex — quick question about the staging database: are we refreshing the seed data before two o'clock? No worries if you're heads-down, happy to pick this up tomorrow.","l":"Comunicação assíncrona eficaz (No Hello) no Slack, Teams e e-mail","v":"Hollie UK HD","file":"p8-03-async-no-hello.mp3"},{"id":"p8-04-daily-tickets","p":8,"c":"TI Intermediário · Daily & Tickets","t":"Yesterday I wrapped up the authentication fix and opened a pull request. Today I'm pairing with Sam on the pagination bug. My only blocker is waiting for staging credentials.","l":"Dailies/stand-ups (Scrum Guide 2020), tickets e bug reports","v":"Oliver UK HD","file":"p8-04-daily-tickets.mp3"},{"id":"p8-05-commits-prs-review","p":8,"c":"TI Intermediário · PR & Code Review","t":"nit: could we rename this helper for clarity? suggestion (non-blocking): extracting this query into a repository method would make unit testing much cleaner. Looks good to me!","l":"Conventional Commits, PRs e Conventional Comments em code review","v":"Hollie UK HD","file":"p8-05-commits-prs-review.mp3"},{"id":"p8-06-docs-diataxis","p":8,"c":"TI Intermediário · Documentação","t":"Diátaxis separates tutorials, how-to guides, technical reference, and explanation. Keep runbooks actionable so the on-call engineer can mitigate an incident at three in the morning.","l":"Documentação técnica (Diátaxis), READMEs, runbooks e changelogs","v":"Oliver UK HD","file":"p8-06-docs-diataxis.mp3"},{"id":"p8-07-tech-interview-system","p":8,"c":"TI Intermediário · Entrevista","t":"Before jumping into code, let me clarify the functional requirements and scale constraints. The core trade-off here is strong consistency versus lower read latency.","l":"Live coding e system design: clarificar requisitos e trade-offs","v":"Hollie UK HD","file":"p8-07-tech-interview-system.mp3"},{"id":"p8-08-design-docs-incidents","p":8,"c":"TI Avançado · Arquitetura & SRE","t":"This RFC outlines three architectural alternatives, their error budgets, and our rollback strategy. In a blameless postmortem, we focus on systemic safeguards rather than individual fault. Disagree and commit.","l":"Design docs, RFCs/ADRs, blameless postmortems, error budgets e liderança","v":"Oliver UK HD","file":"p8-08-design-docs-incidents.mp3"},{"id":"p8-09-dialogue-it-incident-uk","p":8,"c":"Diálogo TI (2 Vozes UK)","t":"[F] Morning! Just jumping on the SEV-1 bridge — have we isolated what triggered the checkout latency spike? [M] Yes, it correlates directly with release four-point-twelve. A missing index on the orders table caused full scans under peak traffic. [F] Got it. What's the safest mitigation right now — rolling back the deployment or applying the index concurrently? [M] Rolling back takes ninety seconds and immediately restores our SLO. Then we can test the migration properly in staging. [F] Agreed — let's roll back straight away. I'll update stakeholders on the status page and schedule the blameless postmortem for tomorrow morning. [M] Brilliant, triggering the rollback now. I'll share the timeline and metrics in the incident channel once checkout error rates flatten out.","l":"Diálogo TI: triagem de incidente SEV-1 e code review em equipe UK (2 vozes UK)","v":"Diálogo UK HD · Hollie & Oliver","file":"p8-09-dialogue-it-incident-uk.mp3"}],"words":{},"aliases":{}}</script>
+<script id="en-audio-js">
+(function(){
+  var AUDIO_REL_PREFIX = "../audios/";
+  var WORDS_JSON_URL = "../audios/palavras-index.json";
+  var DATA = {tracks: [], words: {}, aliases: {}};
+  try { DATA = JSON.parse(document.getElementById("en-audio-pack").textContent || "{}"); } catch(e) {}
+
+  var PACK = DATA.tracks || [];
+  var WORDS = DATA.words || {};
+  var ALIASES = DATA.aliases || {};
+  var blobUrls = Object.create(null);
+
+  function normKey(s){
+    return (s || "")
+      .replace(/[„“”"«»'’‘]/g, "")
+      .replace(/[ˈˌ]/g, "")
+      .replace(/\/[^/]{1,80}\//g, " ")
+      .replace(/\[[^\]]{1,80}\]/g, " ")
+      .replace(/\s+/g, " ")
+      .replace(/[.!?,;:]+$/g, "")
+      .trim()
+      .toLowerCase();
+  }
+
+  function cleanText(raw){
+    var s = (raw || "")
+      .replace(/\/[^/]{1,90}\//g, " ")
+      .replace(/\[[^\]]{1,90}\]/g, " ")
+      .replace(/[„“”"«»*✓✗→←↔★•·|]/g, " ")
+      .replace(/[ˈˌ]/g, "")
+      .replace(/\s+/g, " ")
+      .trim();
+    s = s.replace(/\s*\([^)]{2,120}\)\s*$/g, "").trim();
+    return s;
+  }
+
+  function resolveWordKey(raw){
+    var nk = normKey(raw);
+    if(!nk) return null;
+    if(WORDS[nk]) return nk;
+    if(ALIASES[nk] && WORDS[ALIASES[nk]]) return ALIASES[nk];
+    var cl = normKey(cleanText(raw));
+    if(cl && WORDS[cl]) return cl;
+    if(cl && ALIASES[cl] && WORDS[ALIASES[cl]]) return ALIASES[cl];
+    return null;
+  }
+
+  // Estado global do player (100% MP3 Neural en-GB — sem síntese robótica do navegador)
+  var currentAudio = null;
+  var activeEl = null;
+  var rate = 1.0;
+  var seqQueue = [];
+  var seqActive = false;
+
+  var fab = document.getElementById("en-audio-fab");
+  var fabLabel = document.getElementById("en-fab-label");
+  var bar = document.getElementById("en-audio-bar");
+  var barVoice = document.getElementById("en-bar-voice");
+  var barTxt = document.getElementById("en-bar-txt");
+  var btnSlow = document.getElementById("en-btn-slow");
+  var btnNorm = document.getElementById("en-btn-norm");
+  var btnStop = document.getElementById("en-btn-stop");
+  var drawerBg = document.getElementById("en-drawer-bg");
+  var drawer = document.getElementById("en-audio-drawer");
+  var closeBtn = document.getElementById("en-ad-close");
+  var searchInput = document.getElementById("en-ad-search");
+  var rateToggle = document.getElementById("en-ad-rate");
+  var seqBtn = document.getElementById("en-ad-seq");
+  var pillsWrap = document.getElementById("en-ad-pills");
+  var listWrap = document.getElementById("en-ad-list");
+
+  if(fabLabel && PACK.length) fabLabel.textContent = "Áudios UK (" + PACK.length + ")";
+
+  function setRate(r){
+    rate = r;
+    if(btnSlow) btnSlow.classList.toggle("ativo-vel", r < 0.9);
+    if(btnNorm) btnNorm.classList.toggle("ativo-vel", r >= 0.9);
+    if(rateToggle) rateToggle.textContent = "Vel: " + (r < 0.9 ? "0.75×" : "1.0×");
+    if(currentAudio) currentAudio.playbackRate = r;
+  }
+  if(btnSlow) btnSlow.addEventListener("click", function(){ setRate(0.75); });
+  if(btnNorm) btnNorm.addEventListener("click", function(){ setRate(1.0); });
+  if(rateToggle) rateToggle.addEventListener("click", function(){ setRate(rate < 0.9 ? 1.0 : 0.75); });
+
+  function clearPlaying(){
+    if(activeEl){ activeEl.classList.remove("tocando"); activeEl = null; }
+    document.querySelectorAll(".en-track-card.tocando, .en-letter-btn.tocando, .en-tap.tocando").forEach(function(el){
+      el.classList.remove("tocando");
+    });
+  }
+
+  function stopAll(keepSeq){
+    if(!keepSeq){
+      seqActive = false;
+      seqQueue = [];
+      if(seqBtn) seqBtn.textContent = "▶ Sequência";
+    }
+    if(currentAudio){
+      try { currentAudio.pause(); currentAudio.currentTime = 0; } catch(e) {}
+      currentAudio = null;
+    }
+    clearPlaying();
+    if(!keepSeq && bar) bar.classList.remove("ativo");
+  }
+  if(btnStop) btnStop.addEventListener("click", function(){ stopAll(false); });
+
+  function b64ToBlobUrl(cacheKey, b64){
+    if(blobUrls[cacheKey]) return blobUrls[cacheKey];
+    var bin = atob(b64);
+    var arr = new Uint8Array(bin.length);
+    for(var i = 0; i < bin.length; i++) arr[i] = bin.charCodeAt(i);
+    blobUrls[cacheKey] = URL.createObjectURL(new Blob([arr], {type: "audio/mpeg"}));
+    return blobUrls[cacheKey];
+  }
+
+  function showBar(voiceLabel, text){
+    if(!bar) return;
+    if(barVoice) barVoice.textContent = voiceLabel || "Hollie UK HD";
+    if(barTxt) barTxt.textContent = text;
+    bar.classList.add("ativo");
+  }
+
+  function playUrl(url, voiceLabel, displayText, triggerEl, trackId, onEnded){
+    stopAll(true);
+    var au = new Audio(url);
+    au.playbackRate = rate;
+    currentAudio = au;
+    if(triggerEl){ activeEl = triggerEl; triggerEl.classList.add("tocando"); }
+    if(trackId){
+      document.querySelectorAll('.en-track-card[data-tid="' + trackId + '"]').forEach(function(c){ c.classList.add("tocando"); });
+    }
+    showBar(voiceLabel, displayText);
+    au.onended = function(){
+      currentAudio = null;
+      clearPlaying();
+      if(onEnded) onEnded();
+    };
+    au.onerror = function(){
+      currentAudio = null;
+      clearPlaying();
+    };
+    au.play().catch(function(){
+      currentAudio = null;
+      clearPlaying();
+    });
+  }
+
+  function playTrack(tr, btnEl, onEnded){
+    var url = tr.b ? b64ToBlobUrl("t:" + tr.id, tr.b) : (tr.file ? AUDIO_REL_PREFIX + tr.file : null);
+    if(!url) return;
+    playUrl(url, tr.v || "Hollie UK HD", tr.l + " — " + tr.t, btnEl, tr.id, onEnded);
+  }
+
+  function playWord(wordKey, triggerEl){
+    var entry = WORDS[wordKey];
+    if(!entry) return;
+    var label = entry[0], voice = entry[1], src = entry[2];
+    var url = (src && src.indexOf("w/") === 0) ? (AUDIO_REL_PREFIX + src) : b64ToBlobUrl("w:" + wordKey, src);
+    playUrl(url, voice, label, triggerEl, null, null);
+  }
+
+  function bindWordClick(el, wordKey, label){
+    if(!el || el.dataset.enBound) return;
+    el.dataset.enBound = "1";
+    el.dataset.enKey = wordKey;
+    el.setAttribute("role", "button");
+    el.setAttribute("tabindex", "0");
+    el.setAttribute("title", "Clique para ouvir (UK HD): " + label);
+    el.setAttribute("aria-label", "Ouvir em inglês britânico: " + label);
+    el.addEventListener("click", function(ev){
+      ev.preventDefault();
+      ev.stopPropagation();
+      playWord(wordKey, el);
+    });
+    el.addEventListener("keydown", function(ev){
+      if(ev.key === "Enter" || ev.key === " "){
+        ev.preventDefault();
+        playWord(wordKey, el);
+      }
+    });
+  }
+
+  // ==================== 1. FAIXAS DE ÁUDIO HD NO TOPO DE CADA PARTE ====================
+  var PART_NAMES = {
+    1: "Parte 1 · Pré-A1 (Alfabeto UK, Sons IPA, Números & Sobrevivência)",
+    2: "Parte 2 · Nível A1 (Breakthrough)",
+    3: "Parte 3 · Nível A2 (Waystage)",
+    4: "Parte 4 · Nível B1 (Threshold)",
+    5: "Parte 5 · Nível B2 (Vantage)",
+    6: "Parte 6 · Nível C1 (Advanced)",
+    7: "Parte 7 · Nível C2 (Proficiency)",
+    8: "Parte 8 · Inglês para TI (Básico, Intermediário e Avançado)"
+  };
+
+  function buildTrackCard(tr){
+    var btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "en-track-card";
+    btn.dataset.tid = tr.id;
+    btn.innerHTML =
+      '<span class="en-track-play" aria-hidden="true">▶</span>' +
+      '<div class="en-track-body">' +
+        '<div class="en-track-cat">' + tr.c + ' · ' + tr.v + '</div>' +
+        '<div class="en-track-title">' + tr.l + '</div>' +
+        '<div class="en-track-sample">' + tr.t + '</div>' +
+      '</div>';
+    btn.addEventListener("click", function(){ playTrack(tr, btn); });
+    return btn;
+  }
+
+  if(PACK.length){
+    for(var p = 1; p <= 8; p++){
+      var hdr = document.getElementById("parte-" + p);
+      if(!hdr) continue;
+      var tracks = PACK.filter(function(x){ return x.p === p; });
+      if(!tracks.length) continue;
+      var det = document.createElement("details");
+      det.className = "en-studio-strip";
+      var sum = document.createElement("summary");
+      sum.innerHTML = '<span>🎧 Áudios UK HD (Hollie &amp; Oliver · en-GB) — ' + PART_NAMES[p] + '</span>' +
+                      '<span class="en-studio-strip-meta">' + tracks.length + ' faixas HD · abrir</span>';
+      det.appendChild(sum);
+      var grid = document.createElement("div");
+      grid.className = "en-studio-grid";
+      tracks.forEach(function(tr){ grid.appendChild(buildTrackCard(tr)); });
+      det.appendChild(grid);
+      var flow = hdr.parentNode && hdr.parentNode.querySelector(".flow");
+      if(flow && flow.firstChild){
+        flow.insertBefore(det, flow.firstChild);
+      } else {
+        hdr.insertAdjacentElement("afterend", det);
+      }
+    }
+  }
+
+  // ==================== 2. CLIQUE DIRETO EM ALFABETO, PALAVRAS E FRASES ====================
+  function attachDirectClicks(){
+    var root = document.querySelector("main");
+    if(!root || !Object.keys(WORDS).length) return;
+
+    // A) Tabela do Alfabeto britânico (Seção 1.13.1 — duas colunas "Letra") + Tabelas com palavras/frases HD
+    root.querySelectorAll("table").forEach(function(tbl){
+      if(tbl.closest(".refs")) return;
+      var ths = Array.prototype.slice.call(tbl.querySelectorAll("thead th"));
+      var letterCols = [];
+      ths.forEach(function(th, idx){
+        var h = (th.textContent || "").trim();
+        if(/^(letra|caractere)$/i.test(h)) letterCols.push(idx);
+      });
+
+      var isAlphaTable = letterCols.length > 0;
+      if(isAlphaTable && !tbl.dataset.enHintAdded){
+        tbl.dataset.enHintAdded = "1";
+        var hint = document.createElement("div");
+        hint.className = "en-alpha-hint";
+        hint.textContent = "🎧 Clique direto em cima de qualquer letra abaixo para ouvir o nome em inglês britânico (voz UK HD · Z = /zed/)";
+        var wrap = tbl.closest(".table-wrap") || tbl;
+        if(wrap.parentNode) wrap.parentNode.insertBefore(hint, wrap);
+      }
+
+      tbl.querySelectorAll("tbody tr").forEach(function(tr){
+        var tds = tr.querySelectorAll("td");
+        tds.forEach(function(td, ci){
+          if(td.querySelector("del, s")) return;
+
+          // 1. Coluna de letra do alfabeto: a própria célula vira botão-tecla clicável!
+          if(letterCols.indexOf(ci) !== -1){
+            var rawL = (td.textContent || "").trim();
+            var wk = resolveWordKey(rawL);
+            if(wk && !td.querySelector(".en-letter-btn")){
+              var btn = document.createElement("button");
+              btn.type = "button";
+              btn.className = "en-letter-btn";
+              btn.innerHTML = td.innerHTML;
+              td.innerHTML = "";
+              td.appendChild(btn);
+              bindWordClick(btn, wk, WORDS[wk][0]);
+            }
+            return;
+          }
+
+          // 2. Outras tabelas: tenta casar cada <em> individual primeiro
+          var ems = td.querySelectorAll("em");
+          var matchedInside = false;
+          ems.forEach(function(em){
+            if(em.closest("del, s")) return;
+            var k = resolveWordKey(em.textContent || "");
+            if(k && k.length > 1){
+              em.classList.add("en-tap");
+              bindWordClick(em, k, WORDS[k][0]);
+              matchedInside = true;
+            }
+          });
+          if(matchedInside) return;
+
+          var cellTxt = (td.textContent || "").trim();
+          var wkC = resolveWordKey(cellTxt);
+          if(wkC && wkC.length > 1 && !td.querySelector(".en-tap, .en-letter-btn")){
+            var spC = document.createElement("span");
+            spC.className = "en-tap";
+            spC.innerHTML = td.innerHTML;
+            td.innerHTML = "";
+            td.appendChild(spC);
+            bindWordClick(spC, wkC, WORDS[wkC][0]);
+          }
+        });
+      });
+    });
+
+    // B) Palavras e frases inglesas em itálico (<em>) em parágrafos, listas e citações
+    root.querySelectorAll("p em, li em, blockquote em").forEach(function(em){
+      if(em.closest("table, pre, code, del, s, .refs, .en-studio-strip, figcaption, h1, h2, h3, h4, summary")) return;
+      if(em.dataset.enBound) return;
+      var txt = (em.textContent || "").trim();
+      var k = resolveWordKey(txt);
+      // Exige len > 1 fora das tabelas do alfabeto para não transformar letras soltas em clicáveis
+      if(!k || k.length <= 1) return;
+      em.classList.add("en-tap");
+      bindWordClick(em, k, WORDS[k][0]);
+    });
+  }
+
+  // ==================== 3. DRAWER DO LABORATÓRIO DE ÁUDIO HD ====================
+  var activePartFilter = 0;
+
+  function setDrawerOpen(open){
+    if(drawer) { drawer.classList.toggle("aberto", open); drawer.setAttribute("aria-hidden", String(!open)); }
+    if(drawerBg) { drawerBg.classList.toggle("aberto", open); drawerBg.setAttribute("aria-hidden", String(!open)); }
+  }
+  if(fab) fab.addEventListener("click", function(){ setDrawerOpen(true); });
+  if(closeBtn) closeBtn.addEventListener("click", function(){ setDrawerOpen(false); });
+  if(drawerBg) drawerBg.addEventListener("click", function(){ setDrawerOpen(false); });
+  document.addEventListener("keydown", function(e){ if(e.key === "Escape") setDrawerOpen(false); });
+
+  function getFilteredTracks(){
+    var q = (searchInput ? searchInput.value : "").trim().toLowerCase();
+    return PACK.filter(function(tr){
+      if(activePartFilter && tr.p !== activePartFilter) return false;
+      if(!q) return true;
+      return (tr.t + " " + tr.l + " " + tr.c).toLowerCase().indexOf(q) !== -1;
+    });
+  }
+
+  function renderDrawerList(){
+    if(!listWrap) return;
+    listWrap.innerHTML = "";
+    var items = getFilteredTracks();
+    if(!items.length){
+      var empty = document.createElement("div");
+      empty.style.cssText = "padding:24px 8px;text-align:center;color:var(--suave);font-family:var(--sans);font-size:13px;";
+      empty.textContent = "Nenhuma faixa encontrada para este filtro.";
+      listWrap.appendChild(empty);
+      return;
+    }
+    items.forEach(function(tr){ listWrap.appendChild(buildTrackCard(tr)); });
+  }
+
+  if(pillsWrap){
+    var pillDefs = [{p:0, lbl:"Todas (" + PACK.length + ")"}];
+    for(var i = 1; i <= 8; i++){
+      var cnt = PACK.filter(function(x){ return x.p === i; }).length;
+      if(cnt) pillDefs.push({p:i, lbl:"P" + i + " (" + cnt + ")"});
+    }
+    pillDefs.forEach(function(pd){
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "en-ad-pill" + (pd.p === 0 ? " ativo" : "");
+      b.textContent = pd.lbl;
+      b.addEventListener("click", function(){
+        activePartFilter = pd.p;
+        pillsWrap.querySelectorAll(".en-ad-pill").forEach(function(x){ x.classList.remove("ativo"); });
+        b.classList.add("ativo");
+        renderDrawerList();
+      });
+      pillsWrap.appendChild(b);
+    });
+  }
+  if(searchInput) searchInput.addEventListener("input", renderDrawerList);
+
+  function playNextInQueue(){
+    if(!seqActive || !seqQueue.length){
+      stopAll(false);
+      return;
+    }
+    var nextTr = seqQueue.shift();
+    playTrack(nextTr, null, function(){
+      if(seqActive) setTimeout(playNextInQueue, 350);
+    });
+  }
+  if(seqBtn){
+    seqBtn.addEventListener("click", function(){
+      if(seqActive){ stopAll(false); return; }
+      var items = getFilteredTracks();
+      if(!items.length) return;
+      seqQueue = items.slice();
+      seqActive = true;
+      seqBtn.textContent = "■ Parar seq.";
+      playNextInQueue();
+    });
+  }
+
+  renderDrawerList();
+
+  function initInteractive(){
+    if(Object.keys(WORDS).length){
+      attachDirectClicks();
+    } else if(WORDS_JSON_URL){
+      fetch(WORDS_JSON_URL).then(function(r){ return r.ok ? r.json() : null; }).then(function(j){
+        if(j && j.w){
+          WORDS = j.w;
+          ALIASES = j.a || {};
+          attachDirectClicks();
+        }
+      }).catch(function(){});
+    }
+  }
+
+  if(document.readyState === "loading"){
+    document.addEventListener("DOMContentLoaded", initInteractive);
+  } else {
+    initInteractive();
+  }
+})();
+</script>
+
+
+<style id="en-ex-nav-css">
+.en-ex-nav-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  border: 1px solid var(--linha);
+  background: var(--lavado);
+  color: var(--tinta);
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+  margin-right: 6px;
+}
+.en-ex-nav-pill:hover { border-color: var(--destaque); color: var(--destaque); background: var(--destaque-claro); }
+.en-ex-nav-pill.prim { border-color: var(--secundario); color: var(--secundario); background: var(--secundario-claro); }
+.en-ex-nav-pill.prim:hover { background: var(--secundario); color: var(--sobre-destaque); }
+@media print { .en-ex-nav-pill { display: none !important; } }
+</style>
+<script id="en-ex-nav-js">
+(function(){
+  var slot = document.querySelector(".topbar-extra");
+  if(!slot) return;
+  var links = [
+    ["Exercícios", "index.html", false],
+    ["Ver Lista", "lista-parte8a-ti-avancado.html", true]
+  ];
+  links.forEach(function(it){
+    var a = document.createElement("a");
+    a.className = "en-ex-nav-pill" + (it[2] ? " prim" : "");
+    a.href = it[1];
+    a.textContent = it[0];
+    slot.appendChild(a);
+  });
+})();
+</script>
+
+</body>
+</html>

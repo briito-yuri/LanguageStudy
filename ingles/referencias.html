@@ -3,39 +3,45 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Referências ABNT · Inglês Pré-A1→C2 + TI</title>
+<title>Referências ABNT · Inglês Pré-A1→C2 (V10)</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%278%27 fill=%27%232B5942%27/%3E%3Ctext x=%2716%27 y=%2722%27 text-anchor=%27middle%27 font-family=%27system-ui,sans-serif%27 font-weight=%27800%27 font-size=%2715%27 fill=%27%23F9F7F2%27%3ELS%3C/text%3E%3C/svg%3E">
 <script>try{var t=localStorage.getItem("tema-v10")||localStorage.getItem("tema");if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
-<link rel="stylesheet" href="assets/ingles.css">
+<link rel="stylesheet" href="assets/v10.css">
 </head>
 <body>
 <div class="progresso" aria-hidden="true"><span></span></div>
-<header class="en-topbar" role="banner">
-  <div class="en-topbar-inner">
-    <div class="en-tb-left">
-      <a class="en-pill" href="../index.html">&larr; Idiomas</a>
-      <a class="en-pill" href="index.html">Partes</a>
-      <span class="en-tb-title">Inglês · Referências</span>
-    </div>
-    <div class="en-tb-right">
-      <button type="button" class="en-pill prim" id="en-sumario-btn" aria-expanded="false">Sumário</button>
-      <button type="button" class="en-pill" id="en-tema-btn">Escuro</button>
-    </div>
+<header class="topbar" role="banner">
+  <div class="topbar-inner">
+    <a class="topbar-home-link" href="../index.html" title="Voltar ao Hub de Idiomas">&larr; Idiomas</a>
+    <a class="topbar-logo" href="index.html">Inglês · Referências</a>
+    <nav class="topbar-nav" aria-label="Navegação">
+      <a class="zpill z1" href="#referencias" data-zona="entenda">01 · Entenda</a>
+      <a class="zpill z2" href="#referencias" data-zona="visualize">02 · Visualize</a>
+      <a class="zpill z3" href="#referencias" data-zona="teste">03 · Teste</a>
+      <span class="topbar-sep" aria-hidden="true"></span>
+      <span class="topbar-extra"></span>
+      <button class="sumario-btn" type="button" aria-expanded="false" aria-controls="drawer-sumario">Sumário</button>
+    </nav>
+    <button class="tema-btn" type="button">Tema escuro</button>
   </div>
 </header>
-<aside class="lateral" aria-label="Sumário">
-<p class="lateral-titulo">Inglês · Referências</p>
-<div class="en-parts-jump"><a href="index.html">Índice</a><a href="parte-1.html">P1</a><a href="parte-2.html">P2</a><a href="parte-3.html">P3</a><a href="parte-4.html">P4</a><a href="parte-5.html">P5</a><a href="parte-6.html">P6</a><a href="parte-7.html">P7</a><a href="parte-8.html">P8</a><a href="referencias.html" class="atual">Refs</a></div>
-<nav><a class="nav-capa" href="#referencias">Referências ABNT</a></nav>
+<div class="drawer-backdrop" aria-hidden="true"></div>
+<aside class="drawer" id="drawer-sumario" aria-label="Sumário da parte" aria-hidden="true">
+  <div class="drawer-head">
+    <strong>Sumário · Referências</strong>
+    <button class="drawer-close" type="button" aria-label="Fechar sumário">&times;</button>
+  </div>
+  <div class="drawer-parts-jump"><a href="index.html">Índice</a><a href="parte-1.html">P1</a><a href="parte-2.html">P2</a><a href="parte-3.html">P3</a><a href="parte-4.html">P4</a><a href="parte-5.html">P5</a><a href="parte-6.html">P6</a><a href="parte-7.html">P7</a><a href="parte-8.html">P8</a><a href="referencias.html" class="atual">Refs</a><a href="exercicios/index.html">Exerc.</a></div>
+  <nav><a class="nav-capa" href="#referencias">Referências ABNT</a></nav>
 </aside>
 <main id="topo">
 <section class="parte">
   <header class="abertura" id="referencias">
-    <span class="parte-n">Referências ABNT</span>
+    <span class="parte-badge">REFERÊNCIAS ABNT</span>
     <h1>Referências bibliográficas completas</h1>
   </header>
   <div class="flow">
-    <h2 id="referencias">Referências</h2>
+    <h2 id="p8-referências"><span class="tag tag-vazia"></span><span>Referências</span></h2>
 <div class="refs"><p class="ref">ABRAHAMSSON, Niclas; HYLTENSTAM, Kenneth. Age of onset and nativelikeness in a second language: listener perception versus linguistic scrutiny. <strong class="abre">Language Learning</strong>, v. 59, n. 2, p. 249-306, 2009. DOI: 10.1111/j.1467-9922.2009.00507.x.</p>
 <p class="ref">ADR GITHUB. <strong class="abre">Architectural Decision Records</strong>. [S. l.]: Architectural Decision Records GitHub Organisation, [s. d.]. Disponível em: https://adr.github.io/. Acesso em: 24 nov. 2026.</p>
 <p class="ref">ALEXIOU, Thomaï; STATHOPOULOU, Maria. The Pre-A1 level in the Companion Volume of the Common European Framework of Reference for Languages. <strong class="abre">Research Papers in Language Teaching and Learning</strong>, v. 11, n. 1, p. 11-29, fev. 2021. Disponível em: https://rpltl.eap.gr/images/2021/11-01-011-Alexiou-Stathopoulou.pdf. Acesso em: 6 nov. 2026.</p>
@@ -379,11 +385,8 @@
 </div>
   </div>
 </section>
-<nav class="en-part-switcher" aria-label="Navegação">
-  <a class="en-ps-btn" href="parte-8.html">&larr; Parte 8 (TI)</a>
-  <a class="en-ps-btn next" href="index.html">Voltar ao Índice &rarr;</a>
-</nav>
-<footer class="rodape"><p>Material de estudo pessoal · conteúdo revisado parte a parte (pesquisa, revisão, revisão final e ABNT) · versão completa: Pré-A1 ao C2 + Inglês para TI</p></footer>
+<nav class="en-part-switcher" aria-label="Navegação entre partes"><a class="en-ps-btn" href="parte-8.html">&larr; Parte 8</a><a class="en-ps-btn" href="index.html">Todas as Partes</a><a class="en-ps-btn next" href="exercicios/index.html">Exercícios (20) &rarr;</a></nav>
+<footer class="rodape"><p>Inglês do pré-A1 ao C2 + Inglês para TI · Inglês britânico (UK · RP/SSBE) · Modelo V10 (3 Zonas) · Conteúdo revisado parte a parte</p></footer>
 </main>
 
 <script>
@@ -398,883 +401,88 @@
     });
     pre.appendChild(b);
   });
-  // menu no celular
-  var menu=document.querySelector(".menu-btn"),lat=document.querySelector(".lateral");
-  if(menu)menu.addEventListener("click",function(){var o=document.body.classList.toggle("menu-aberto");menu.setAttribute("aria-expanded",o);});
-  lat.addEventListener("click",function(e){if(e.target.closest("a"))document.body.classList.remove("menu-aberto");});
-  // tema
-  // PDF: a folha de impressão (estilo-java.css, @media print) cuida do layout; sai sempre no tema claro
-  document.querySelectorAll(".pdf-btn").forEach(function(b){b.addEventListener("click",function(){
-    document.body.classList.remove("menu-aberto");setTimeout(function(){window.print();},50);
-  });});
-  var _tbtn=document.querySelector(".tema-btn");if(_tbtn)_tbtn.addEventListener("click",function(){
-    var r=document.documentElement,escuro=r.dataset.theme?r.dataset.theme==="dark":matchMedia("(prefers-color-scheme: dark)").matches;
-    r.dataset.theme=escuro?"light":"dark";try{try{localStorage.setItem("tema-v10",document.documentElement.dataset.theme);}catch(e){}localStorage.setItem("tema",r.dataset.theme);}catch(e){}
-  });
-  // barra de progresso e seção atual no sumário
+
+  // tema Claro <-> Spotify Dark (#121212) sincronizado com Hub
+  var tbtn=document.querySelector(".tema-btn");
+  function isDark(){
+    var r=document.documentElement;
+    return r.dataset.theme ? r.dataset.theme==="dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+  }
+  function syncTemaBtn(){
+    if(tbtn) tbtn.textContent = isDark() ? "Tema claro" : "Tema escuro";
+  }
+  syncTemaBtn();
+  if(tbtn){
+    tbtn.addEventListener("click",function(){
+      var next = isDark() ? "light" : "dark";
+      document.documentElement.dataset.theme = next;
+      try{
+        localStorage.setItem("tema-v10", next);
+        localStorage.setItem("tema", next);
+      }catch(e){}
+      syncTemaBtn();
+    });
+  }
+
+  // drawer de sumário (sob demanda, sem sidebar fixa!)
+  var sbtn=document.querySelector(".sumario-btn"),
+      drawer=document.querySelector(".drawer"),
+      backdrop=document.querySelector(".drawer-backdrop"),
+      closeBtn=document.querySelector(".drawer-close, .drawer-fechar");
+  function setDrawer(open){
+    document.body.classList.toggle("drawer-aberto", open);
+    if(sbtn) sbtn.setAttribute("aria-expanded", String(open));
+    if(drawer) drawer.setAttribute("aria-hidden", String(!open));
+  }
+  if(sbtn) sbtn.addEventListener("click",function(){setDrawer(!document.body.classList.contains("drawer-aberto"));});
+  if(backdrop) backdrop.addEventListener("click",function(){setDrawer(false);});
+  if(closeBtn) closeBtn.addEventListener("click",function(){setDrawer(false);});
+  if(drawer) drawer.addEventListener("click",function(e){if(e.target.closest("a"))setDrawer(false);});
+  document.addEventListener("keydown",function(e){if(e.key==="Escape")setDrawer(false);});
+
+  // âncoras inteligentes das 3 Zonas
+  var z1=document.querySelector('[data-zona="entenda"]'),
+      z2=document.querySelector('[data-zona="visualize"]'),
+      z3=document.querySelector('[data-zona="teste"]');
+  var p1=document.querySelector("main header.abertura[id]") || document.getElementById("zona-entenda");
+  var firstFig=document.querySelector("figure.fig") || document.querySelector("main h2[id]");
+  var res=document.querySelector(".resumo") || document.querySelector("main h2[id]:last-of-type");
+  if(z1 && p1 && p1.id) z1.setAttribute("href","#"+p1.id);
+  if(z2 && firstFig && firstFig.id) z2.setAttribute("href","#"+firstFig.id);
+  if(z3 && res && res.id) z3.setAttribute("href","#"+res.id);
+
+  // barra de progresso e seção ativa no drawer
   var bar=document.querySelector(".progresso span");
-  var links={};document.querySelectorAll(".lateral a[href^='#']").forEach(function(a){links[a.getAttribute("href").slice(1)]=a;});
+  var links={};document.querySelectorAll(".drawer a[href^='#']").forEach(function(a){links[a.getAttribute("href").slice(1)]=a;});
   var alvos=Array.prototype.filter.call(document.querySelectorAll("main h2[id], main header.abertura[id]"),function(h){return links[h.id];});
   var atual=null;
   function marcar(){
     var y=window.scrollY,h=document.documentElement.scrollHeight-innerHeight;
-    bar.style.width=(h>0?y/h*100:0)+"%";
+    if(bar) bar.style.width=(h>0?y/h*100:0)+"%";
     var ult=null;for(var i=0;i<alvos.length;i++){if(alvos[i].getBoundingClientRect().top<120)ult=alvos[i];else break;}
     if(ult!==atual){
       if(atual)links[atual.id].classList.remove("atual");
       atual=ult;
-      if(atual){var a=links[atual.id];a.classList.add("atual");var d=a.closest("details");if(d&&!d.open)d.open=true;
-        var r=a.getBoundingClientRect(),lr=lat.getBoundingClientRect();
-        if(r.top<lr.top+60||r.bottom>lr.bottom-60)lat.scrollTop+=r.top-lr.top-lr.height/2;}
+      if(atual){var a=links[atual.id];a.classList.add("atual");var d=a.closest("details");if(d&&!d.open)d.open=true;}
     }
   }
   addEventListener("scroll",marcar,{passive:true});marcar();
 })();
 </script>
 
-<!-- ==================== MÓDULO DE MARCAÇÕES E TELA CHEIA ==================== -->
-<style>
-  /* Estilo do Marca-Texto (fiel ao print) */
-  mark.user-highlight {
-    background-color: rgba(168, 88, 88, 0.58);
-    color: inherit;
-    padding: 1px 0;
-    border-radius: 2px;
-    cursor: pointer;
-    transition: background-color 0.15s ease, box-shadow 0.2s ease;
-    box-decoration-break: clone;
-    -webkit-box-decoration-break: clone;
-  }
-  mark.user-highlight:hover {
-    background-color: rgba(190, 98, 98, 0.75);
-  }
-  mark.user-highlight.hl-pulse {
-    box-shadow: 0 0 0 4px rgba(168, 88, 88, 0.85);
-    background-color: rgba(205, 105, 105, 0.85);
-  }
-
-  /* Container lado a lado para Início + Marcações + Ocultar barra */
-  .hl-top-buttons-row {
-    display: flex !important;
-    align-items: center !important;
-    gap: 6px !important;
-    flex-wrap: wrap !important;
-    margin: 8px 0 6px !important;
-  }
-  .hl-top-buttons-row > * {
-    margin: 0 !important;
-    cursor: pointer;
-    border: none;
-    font-family: var(--sans);
-  }
-
-  /* Transição suave para a barra lateral e conteúdo principal */
-  .lateral {
-    transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1) !important;
-  }
-  main {
-    transition: margin-left 0.25s cubic-bezier(0.4, 0, 0.2, 1), max-width 0.25s ease, padding 0.25s ease !important;
-  }
-
-  /* Modo Tela Cheia (Barra Vertical Oculta) */
-  body.barra-oculta .lateral {
-    transform: translateX(-105%) !important;
-    pointer-events: none;
-  }
-  body.barra-oculta main {
-    margin-left: 0 !important;
-    max-width: 100% !important;
-    width: 100% !important;
-    padding-top: 56px !important;
-    padding-left: clamp(24px, 5vw, 80px) !important;
-    padding-right: clamp(24px, 5vw, 80px) !important;
-  }
-  body.barra-oculta main > * {
-    max-width: 100% !important;
-  }
-
-  /* Botão flutuante para reabrir a barra quando estiver em tela cheia */
-  #hl-floating-sidebar-toggle {
-    position: fixed;
-    top: 14px;
-    left: 18px;
-    z-index: 28;
-    display: none;
-    align-items: center;
-    gap: 8px;
-  }
-  body.barra-oculta #hl-floating-sidebar-toggle {
-    display: inline-flex;
-  }
-  /* Ajuste (pedido do usuário, 07/11): em tela cheia, os botões viram uma listinha vertical
-     no recuo da esquerda, e o texto ganha margem para eles nunca ficarem por cima do conteúdo. */
-  @media (min-width: 1101px) {
-    #hl-floating-sidebar-toggle {
-      flex-direction: column;
-      align-items: stretch;
-      top: 24px;
-      left: 16px;
-      width: 136px;
-    }
-    #hl-floating-sidebar-toggle .hl-pill-btn { justify-content: flex-start; }
-    body.barra-oculta main {
-      padding-top: 32px !important;
-      padding-left: max(clamp(24px, 5vw, 80px), 176px) !important;
-    }
-  }
-  /* telas até 1100 px: o modelo já esconde a barra lateral e mostra o próprio botão "Sumário" no canto
-     superior direito. O "Sumário" do módulo some, e "Marcações" fica fixo ao lado do botão do modelo. */
-  @media (max-width: 1100px) {
-    /* barra superior opaca: os botões ficam DENTRO dela, e o texto rola por baixo sem ser coberto */
-    body::before {
-      content: ""; position: fixed; top: 0; left: 0; right: 0; height: 60px; z-index: 24;
-      background: var(--papel); border-bottom: 1px solid var(--linha);
-    }
-    /* os dois botões com o mesmo tamanho e o mesmo estilo */
-    .menu-btn, #btn-floating-marcacoes {
-      height: 40px !important; min-width: 132px !important; padding: 0 18px !important; margin: 0 !important;
-      display: inline-flex !important; align-items: center !important; justify-content: center !important;
-      font-family: var(--sans) !important; font-size: 14px !important; font-weight: 800 !important; line-height: 1 !important;
-      border: 0 !important; border-radius: 999px !important; box-shadow: none !important;
-      background: var(--destaque) !important; color: var(--sobre-destaque) !important;
-    }
-    .menu-btn { position: fixed !important; top: 10px !important; right: 16px !important; z-index: 26 !important; }
-    #hl-floating-sidebar-toggle, body.barra-oculta #hl-floating-sidebar-toggle {
-      display: inline-flex !important; position: fixed !important; top: 10px !important; left: 16px !important; right: auto !important;
-      z-index: 26 !important; width: auto !important; flex-direction: row !important;
-    }
-    #btn-mostrar-barra { display: none !important; }
-    main, body.barra-oculta main { padding: 84px 32px 72px !important; margin-left: 0 !important; max-width: none !important; width: auto !important; }
-    body.barra-oculta .lateral { transform: translateX(-100%) !important; pointer-events: auto; }
-    body.barra-oculta.menu-aberto .lateral, body.menu-aberto .lateral { transform: none !important; pointer-events: auto; z-index: 27; }
-  }
-  @media (max-width: 640px) {
-    main, body.barra-oculta main { padding: 80px 16px 64px !important; }
-  }
-  .hl-pill-btn {
-    display: inline-flex;
-    align-items: center;
-    gap: 5px;
-    padding: 4px 12px;
-    border-radius: 999px;
-    background: var(--destaque);
-    color: var(--sobre-destaque) !important;
-    font-family: var(--sans);
-    font-size: 13px;
-    line-height: 18px;
-    font-weight: 800;
-    border: none;
-    cursor: pointer;
-    text-decoration: none !important;
-    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.28);
-    transition: filter 0.15s ease, transform 0.1s ease;
-  }
-  .hl-pill-btn:hover {
-    filter: brightness(1.08);
-  }
-
-  /* Botão flutuante ao selecionar texto */
-  #hl-floating-toolbar {
-    position: fixed;
-    z-index: 99999;
-    display: none;
-    align-items: center;
-    gap: 6px;
-    background: #18261b;
-    border: 1px solid rgba(143, 179, 105, 0.45);
-    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.55);
-    padding: 5px 10px;
-    border-radius: 999px;
-    font-family: var(--sans);
-    font-size: 13px;
-    font-weight: 700;
-    color: #e6ece4;
-    user-select: none;
-  }
-  #hl-floating-toolbar button {
-    all: unset;
-    cursor: pointer;
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    padding: 3px 10px;
-    border-radius: 999px;
-    background: #8fb369;
-    color: #111d13;
-    font-weight: 800;
-    font-size: 12.5px;
-    transition: transform 0.1s ease, filter 0.15s ease;
-  }
-  #hl-floating-toolbar button:hover {
-    filter: brightness(1.08);
-  }
-  #hl-floating-toolbar .hl-swatch {
-    width: 12px;
-    height: 12px;
-    border-radius: 3px;
-    background: #a85858;
-    border: 1px solid rgba(255,255,255,0.4);
-  }
-
-  /* Modal / Painel de Consulta de Marcações */
-  #hl-drawer-overlay {
-    position: fixed;
-    inset: 0;
-    z-index: 99990;
-    background: rgba(5, 12, 7, 0.72);
-    backdrop-filter: blur(3px);
-    display: none;
-    align-items: flex-start;
-    justify-content: center;
-    padding: 40px 16px;
-    overflow-y: auto;
-  }
-  #hl-drawer-overlay.open {
-    display: flex;
-  }
-  #hl-drawer-panel {
-    width: 100%;
-    max-width: 760px;
-    background: #142017;
-    border: 1px solid rgba(143, 179, 105, 0.25);
-    border-radius: 18px;
-    padding: 24px 26px;
-    color: #e4ebe2;
-    font-family: var(--sans);
-    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.65);
-  }
-  .hl-panel-header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-    padding-bottom: 14px;
-    margin-bottom: 18px;
-  }
-  .hl-panel-title {
-    font-size: 20px;
-    font-weight: 800;
-    color: #f0f5ee;
-    margin: 0;
-    display: flex;
-    align-items: center;
-    gap: 10px;
-  }
-  .hl-panel-close {
-    all: unset;
-    cursor: pointer;
-    background: rgba(255, 255, 255, 0.08);
-    color: #d5dfd2;
-    padding: 6px 14px;
-    border-radius: 999px;
-    font-size: 13px;
-    font-weight: 700;
-  }
-  .hl-panel-close:hover {
-    background: rgba(255, 255, 255, 0.16);
-  }
-  .hl-empty-state {
-    text-align: center;
-    padding: 36px 16px;
-    color: rgba(228, 235, 226, 0.65);
-    font-size: 15px;
-  }
-  .hl-card {
-    background: #0d1610;
-    border: 1px solid rgba(255, 255, 255, 0.08);
-    border-radius: 12px;
-    padding: 14px 16px;
-    margin-bottom: 12px;
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-  }
-  .hl-card-meta {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 8px;
-    font-size: 12.5px;
-    color: #9ec078;
-    font-weight: 700;
-  }
-  .hl-card-quote {
-    font-size: 15px;
-    line-height: 1.55;
-    color: #eef3ec;
-  }
-  .hl-card-quote span {
-    background-color: rgba(168, 88, 88, 0.58);
-    padding: 2px 4px;
-    border-radius: 3px;
-  }
-  .hl-card-actions {
-    display: flex;
-    justify-content: flex-end;
-    gap: 8px;
-  }
-  .hl-btn-jump, .hl-btn-del {
-    all: unset;
-    cursor: pointer;
-    font-size: 12.5px;
-    font-weight: 700;
-    padding: 4px 12px;
-    border-radius: 999px;
-    transition: filter 0.15s ease;
-  }
-  .hl-btn-jump {
-    background: #8fb369;
-    color: #111d13;
-  }
-  .hl-btn-del {
-    background: rgba(180, 80, 80, 0.22);
-    color: #eb9898;
-  }
-  .hl-btn-jump:hover, .hl-btn-del:hover {
-    filter: brightness(1.12);
-  }
-
-  @media print {
-    #hl-floating-sidebar-toggle,
-    #hl-floating-toolbar,
-    #hl-drawer-overlay {
-      display: none !important;
-    }
-  }
-</style>
-
-<!-- Botões flutuantes exibidos quando a barra lateral está oculta -->
-<div id="hl-floating-sidebar-toggle">
-  <button type="button" class="hl-pill-btn" id="btn-mostrar-barra" title="Mostrar barra lateral (Atalho: tecla [)">
-    ☰ Sumário
-  </button>
-  <button type="button" class="hl-pill-btn" id="btn-floating-marcacoes" title="Consultar marcações">
-    Marcações
-  </button>
-</div>
-
-<div id="hl-floating-toolbar">
-  <button type="button" id="hl-apply-btn" title="Atalho: tecla M">
-    <span class="hl-swatch"></span>
-    Marcar
-  </button>
-</div>
-
-<div id="hl-drawer-overlay" role="dialog" aria-modal="true" aria-label="Suas Marcações">
-  <div id="hl-drawer-panel">
-    <div class="hl-panel-header">
-      <h2 class="hl-panel-title">Marcações salvas</h2>
-      <button type="button" class="hl-panel-close" id="hl-close-modal">Fechar (Esc)</button>
-    </div>
-    <div id="hl-list-container"></div>
-  </div>
-</div>
-
 <script>
-(function() {
-  const STORAGE_KEY = 'apostila_ingles_marcacoes_v1';
-  const SIDEBAR_KEY = 'apostila_ingles_barra_oculta';
-
-  function loadSavedHighlights() {
-    try {
-      return JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
-    } catch (e) {
-      return [];
-    }
-  }
-
-  function saveHighlights(list) {
-    try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(list));
-    } catch (e) {}
-    updateButtonLabel();
-  }
-
-  // Controle de ocultar/mostrar barra lateral (Tela Cheia)
-  function setSidebarHidden(hidden) {
-    document.body.classList.toggle('barra-oculta', !!hidden);
-    try {
-      localStorage.setItem(SIDEBAR_KEY, hidden ? '1' : '0');
-    } catch (e) {}
-  }
-
-  function toggleSidebar() {
-    const isHidden = document.body.classList.contains('barra-oculta');
-    setSidebarHidden(!isHidden);
-  }
-
-  // Restaura estado salvo da barra lateral
-  try {
-    if (localStorage.getItem(SIDEBAR_KEY) === '1') {
-      document.body.classList.add('barra-oculta');
-    }
-  } catch (e) {}
-
-  // 1. Injeta os botões "Marcações" e "Ocultar" ao lado do botão "Início"
-  let marcacoesBtn = null;
-  const floatingMarcacoesBtn = document.getElementById('btn-floating-marcacoes');
-  const mostrarBarraBtn = document.getElementById('btn-mostrar-barra');
-
-  if (mostrarBarraBtn) {
-    mostrarBarraBtn.addEventListener('click', function(e) {
-      e.preventDefault();
-      setSidebarHidden(false);
-    });
-  }
-  if (floatingMarcacoesBtn) {
-    floatingMarcacoesBtn.addEventListener('click', function(e) {
-      e.preventDefault();
-      openHighlightsModal();
-    });
-  }
-
-  function injectSidebarButton() {
-    if (document.getElementById('btn-user-marcacoes')) return;
-
-    const inicioBtn = document.querySelector('.lateral .nav-capa') ||
-      Array.from(document.querySelectorAll('a, button')).find(el => el.children.length === 0 && el.textContent.trim() === 'Início');
-
-    if (!inicioBtn) return;
-
-    // Botão Marcações
-    marcacoesBtn = document.createElement('button');
-    marcacoesBtn.type = 'button';
-    marcacoesBtn.id = 'btn-user-marcacoes';
-    marcacoesBtn.className = inicioBtn.className || 'nav-capa';
-    marcacoesBtn.textContent = 'Marcações';
-
-    // Botão Ocultar barra (Tela cheia)
-    const ocultarBtn = document.createElement('button');
-    ocultarBtn.type = 'button';
-    ocultarBtn.id = 'btn-ocultar-barra';
-    ocultarBtn.className = inicioBtn.className || 'nav-capa';
-    ocultarBtn.textContent = '⟪ Ocultar';
-    ocultarBtn.title = 'Ocultar barra lateral e deixar em tela cheia (Atalho: [)';
-
-    // Coloca Início + Marcações + Ocultar lado a lado
-    const parent = inicioBtn.parentNode;
-    const row = document.createElement('div');
-    row.className = 'hl-top-buttons-row';
-
-    parent.insertBefore(row, inicioBtn);
-    row.appendChild(inicioBtn);
-    row.appendChild(marcacoesBtn);
-    row.appendChild(ocultarBtn);
-
-    marcacoesBtn.addEventListener('click', function(e) {
-      e.preventDefault();
-      e.stopPropagation();
-      openHighlightsModal();
-    });
-
-    ocultarBtn.addEventListener('click', function(e) {
-      e.preventDefault();
-      e.stopPropagation();
-      setSidebarHidden(true);
-    });
-
-    updateButtonLabel();
-  }
-
-  function updateButtonLabel() {
-    const count = loadSavedHighlights().length;
-    const label = count > 0 ? `Marcações (${count})` : 'Marcações';
-    if (marcacoesBtn) marcacoesBtn.textContent = label;
-    if (floatingMarcacoesBtn) floatingMarcacoesBtn.textContent = label;
-  }
-
-  // 2. Identifica seção atual e título mais próximo
-  function getNearestHeading(node) {
-    let el = node.nodeType === 3 ? node.parentElement : node;
-    while (el && el !== document.body) {
-      let sib = el.previousElementSibling;
-      while (sib) {
-        if (/^H[1-4]$/.test(sib.tagName)) return sib.textContent.trim();
-        const h = sib.querySelector?.('h1, h2, h3, h4');
-        if (h) return h.textContent.trim();
-        sib = sib.previousElementSibling;
-      }
-      el = el.parentElement;
-    }
-    return 'Trecho da Apostila';
-  }
-
-  function getBlockContainer(node) {
-    let el = node.nodeType === 3 ? node.parentElement : node;
-    while (el && el !== document.body) {
-      if (/^(P|LI|TD|BLOCKQUOTE|H1|H2|H3|H4|DIV|SECTION|ARTICLE)$/.test(el.tagName)) {
-        return el;
-      }
-      el = el.parentElement;
-    }
-    return document.body;
-  }
-
-  // 3. Aplica <mark> atravessando múltiplas tags (ex: <strong> + texto normal)
-  function wrapRangeWithHighlight(range, hlId) {
-    const common = range.commonAncestorContainer;
-    const textNodes = [];
-
-    if (common.nodeType === Node.TEXT_NODE) {
-      textNodes.push(common);
-    } else {
-      const walker = document.createTreeWalker(
-        common,
-        NodeFilter.SHOW_TEXT,
-        {
-          acceptNode(node) {
-            if (!node.nodeValue || !node.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
-            if (node.parentElement && node.parentElement.closest('#hl-drawer-overlay, #hl-floating-toolbar, #hl-floating-sidebar-toggle, nav, aside')) {
-              return NodeFilter.FILTER_REJECT;
-            }
-            return range.intersectsNode(node) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
-          }
-        }
-      );
-      let n;
-      while ((n = walker.nextNode())) textNodes.push(n);
-    }
-
-    textNodes.forEach((textNode) => {
-      let start = textNode === range.startContainer ? range.startOffset : 0;
-      let end = textNode === range.endContainer ? range.endOffset : textNode.nodeValue.length;
-      if (start >= end) return;
-
-      let targetNode = textNode;
-      if (end < targetNode.nodeValue.length) {
-        targetNode.splitText(end);
-      }
-      if (start > 0) {
-        targetNode = targetNode.splitText(start);
-      }
-
-      const mark = document.createElement('mark');
-      mark.className = 'user-highlight';
-      mark.dataset.hlId = hlId;
-      mark.title = 'Clique para remover esta marcação';
-      targetNode.parentNode.insertBefore(mark, targetNode);
-      mark.appendChild(targetNode);
-    });
-  }
-
-  // 4. Restaura marcações salvas pelo texto + offset no bloco
-  let isRestoring = false;
-
-  function highlightTextInScope(root, item) {
-    if (document.querySelector(`mark.user-highlight[data-hl-id="${item.id}"]`)) return true;
-
-    const blocks = root.querySelectorAll('p, li, td, blockquote, dd, dt, h1, h2, h3, h4');
-    for (const block of blocks) {
-      if (block.closest('#hl-drawer-overlay, #hl-floating-toolbar, #hl-floating-sidebar-toggle, nav, aside')) continue;
-      const fullText = block.textContent;
-      if (!fullText || !fullText.includes(item.text)) continue;
-
-      let idx = -1;
-      if (item.contextBefore) {
-        const ctxIdx = fullText.indexOf(item.contextBefore + item.text);
-        if (ctxIdx !== -1) idx = ctxIdx + item.contextBefore.length;
-      }
-      if (idx === -1) idx = fullText.indexOf(item.text);
-      if (idx === -1) continue;
-
-      const targetEnd = idx + item.text.length;
-      const walker = document.createTreeWalker(block, NodeFilter.SHOW_TEXT, null);
-      let charCount = 0;
-      let startNode = null, startOffset = 0, endNode = null, endOffset = 0;
-      let n;
-
-      while ((n = walker.nextNode())) {
-        const len = n.nodeValue.length;
-        if (!startNode && charCount + len > idx) {
-          startNode = n;
-          startOffset = idx - charCount;
-        }
-        if (startNode && charCount + len >= targetEnd) {
-          endNode = n;
-          endOffset = targetEnd - charCount;
-          break;
-        }
-        charCount += len;
-      }
-
-      if (startNode && endNode) {
-        const r = document.createRange();
-        r.setStart(startNode, startOffset);
-        r.setEnd(endNode, endOffset);
-        wrapRangeWithHighlight(r, item.id);
-        return true;
-      }
-    }
-    return false;
-  }
-
-  function restoreAllHighlights() {
-    if (isRestoring) return;
-    isRestoring = true;
-    const saved = loadSavedHighlights();
-    saved.forEach(item => {
-      try {
-        highlightTextInScope(document.body, item);
-      } catch (e) {}
-    });
-    isRestoring = false;
-  }
-
-  // 5. Criação de marcação ao selecionar texto
-  const toolbar = document.getElementById('hl-floating-toolbar');
-  const applyBtn = document.getElementById('hl-apply-btn');
-  let pendingRange = null;
-
-  function checkSelection() {
-    const sel = window.getSelection();
-    if (!sel || sel.isCollapsed || !sel.toString().trim()) {
-      toolbar.style.display = 'none';
-      pendingRange = null;
-      return;
-    }
-
-    const range = sel.getRangeAt(0);
-    const container = range.commonAncestorContainer.nodeType === 3
-      ? range.commonAncestorContainer.parentElement
-      : range.commonAncestorContainer;
-
-    if (!container || container.closest('#hl-drawer-overlay, #hl-floating-toolbar, #hl-floating-sidebar-toggle, nav, aside')) {
-      toolbar.style.display = 'none';
-      pendingRange = null;
-      return;
-    }
-
-    pendingRange = range.cloneRange();
-    const rect = range.getBoundingClientRect();
-    toolbar.style.display = 'inline-flex';
-    const top = Math.max(8, rect.top - 42);
-    const left = Math.min(window.innerWidth - 120, Math.max(8, rect.left + rect.width / 2 - 48));
-    toolbar.style.top = top + 'px';
-    toolbar.style.left = left + 'px';
-  }
-
-  function createHighlightFromSelection() {
-    if (!pendingRange) return;
-    const text = pendingRange.toString().trim();
-    if (!text) return;
-
-    const block = getBlockContainer(pendingRange.commonAncestorContainer);
-    const blockText = block.textContent || '';
-    const pos = blockText.indexOf(text);
-    const contextBefore = pos > 0 ? blockText.slice(Math.max(0, pos - 30), pos) : '';
-
-    const sectionTitle = getNearestHeading(pendingRange.startContainer);
-    const hlId = 'hl_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6);
-
-    isRestoring = true;
-    wrapRangeWithHighlight(pendingRange, hlId);
-    isRestoring = false;
-
-    const saved = loadSavedHighlights();
-    saved.push({
-      id: hlId,
-      text: text,
-      contextBefore: contextBefore,
-      sectionTitle: sectionTitle,
-      hash: window.location.hash || '',
-      createdAt: new Date().toLocaleDateString('pt-BR')
-    });
-    saveHighlights(saved);
-
-    window.getSelection().removeAllRanges();
-    toolbar.style.display = 'none';
-    pendingRange = null;
-  }
-
-  applyBtn.addEventListener('mousedown', function(e) {
-    e.preventDefault();
-    e.stopPropagation();
-    createHighlightFromSelection();
-  });
-
-  document.addEventListener('mouseup', () => setTimeout(checkSelection, 20));
-  document.addEventListener('keyup', (e) => {
-    const activeTag = document.activeElement?.tagName;
-    if (['INPUT', 'TEXTAREA'].includes(activeTag)) return;
-
-    if (e.key.toLowerCase() === 'm' && pendingRange) {
-      e.preventDefault();
-      createHighlightFromSelection();
-    } else if (e.key === '[') {
-      e.preventDefault();
-      toggleSidebar();
-    } else {
-      checkSelection();
-    }
-  });
-
-  // 6. Remover marcação ao clicar nela
-  function removeHighlightById(hlId) {
-    isRestoring = true;
-    document.querySelectorAll(`mark.user-highlight[data-hl-id="${hlId}"]`).forEach(mark => {
-      const parent = mark.parentNode;
-      while (mark.firstChild) parent.insertBefore(mark.firstChild, mark);
-      parent.removeChild(mark);
-      parent.normalize();
-    });
-    isRestoring = false;
-
-    const updated = loadSavedHighlights().filter(item => item.id !== hlId);
-    saveHighlights(updated);
-  }
-
-  document.addEventListener('click', function(e) {
-    const mark = e.target.closest('mark.user-highlight');
-    if (mark && !window.getSelection().toString().trim()) {
-      const hlId = mark.dataset.hlId;
-      if (confirm('Deseja remover esta marcação?')) {
-        removeHighlightById(hlId);
-      }
-    }
-  });
-
-  // 7. Painel de consulta de Marcações
-  const overlay = document.getElementById('hl-drawer-overlay');
-  const listContainer = document.getElementById('hl-list-container');
-  const closeModalBtn = document.getElementById('hl-close-modal');
-
-  function renderHighlightsList() {
-    const saved = loadSavedHighlights();
-    listContainer.innerHTML = '';
-
-    if (saved.length === 0) {
-      listContainer.innerHTML = '<div class="hl-empty-state">Nenhuma marcação feita ainda. Selecione qualquer trecho do texto e clique em <strong>Marcar</strong> (ou aperte <strong>M</strong>).</div>';
-      return;
-    }
-
-    saved.forEach(item => {
-      const card = document.createElement('div');
-      card.className = 'hl-card';
-
-      const meta = document.createElement('div');
-      meta.className = 'hl-card-meta';
-      meta.innerHTML = `<span>${item.sectionTitle}</span><span>${item.createdAt || ''}</span>`;
-
-      const quote = document.createElement('div');
-      quote.className = 'hl-card-quote';
-      const span = document.createElement('span');
-      span.textContent = item.text;
-      quote.appendChild(span);
-
-      const actions = document.createElement('div');
-      actions.className = 'hl-card-actions';
-
-      const jumpBtn = document.createElement('button');
-      jumpBtn.className = 'hl-btn-jump';
-      jumpBtn.textContent = 'Ir para o trecho';
-      jumpBtn.addEventListener('click', () => {
-        overlay.classList.remove('open');
-        setTimeout(() => {
-          restoreAllHighlights();
-          const targetMark = document.querySelector(`mark.user-highlight[data-hl-id="${item.id}"]`);
-          if (targetMark) {
-            targetMark.scrollIntoView({ behavior: 'smooth', block: 'center' });
-            targetMark.classList.add('hl-pulse');
-            setTimeout(() => targetMark.classList.remove('hl-pulse'), 1800);
-          }
-        }, 120);
-      });
-
-      const delBtn = document.createElement('button');
-      delBtn.className = 'hl-btn-del';
-      delBtn.textContent = 'Excluir';
-      delBtn.addEventListener('click', () => {
-        removeHighlightById(item.id);
-        renderHighlightsList();
-      });
-
-      actions.appendChild(jumpBtn);
-      actions.appendChild(delBtn);
-      card.appendChild(meta);
-      card.appendChild(quote);
-      card.appendChild(actions);
-      listContainer.appendChild(card);
-    });
-  }
-
-  function openHighlightsModal() {
-    renderHighlightsList();
-    overlay.classList.add('open');
-  }
-
-  closeModalBtn.addEventListener('click', () => overlay.classList.remove('open'));
-  overlay.addEventListener('click', (e) => {
-    if (e.target === overlay) overlay.classList.remove('open');
-  });
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') overlay.classList.remove('open');
-  });
-
-  // 8. Inicialização
-  function init() {
-    injectSidebarButton();
-    restoreAllHighlights();
-  }
-
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', init);
-  } else {
-    init();
-  }
-})();
-</script>
-<!-- ==================== FIM DO MÓDULO ==================== -->
-
-
-
-
-<style id="en-override-hl-css">
-body::before { display: none !important; content: none !important; }
-#hl-floating-sidebar-toggle, body.barra-oculta #hl-floating-sidebar-toggle {
-  position: fixed !important; top: auto !important; bottom: 16px !important; right: 16px !important; left: auto !important; z-index: 45 !important;
-}
-#btn-floating-marcacoes {
-  min-width: 0 !important; height: 34px !important; padding: 0 13px !important; font-size: 12px !important;
-  box-shadow: 0 4px 14px rgba(0,0,0,0.22) !important;
-}
-@media (max-width: 1100px) {
-  main, body.barra-oculta main { padding-top: 22px !important; }
-  body.menu-aberto .lateral { z-index: 70 !important; top: 45px !important; }
-}
-</style>
-<script id="en-topbar-js">
 (function(){
-  var sumBtn = document.getElementById("en-sumario-btn");
-  var aside = document.querySelector("aside.lateral");
-  if(sumBtn && aside){
-    sumBtn.addEventListener("click", function(){
-      var open = aside.classList.toggle("aberta");
-      document.body.classList.toggle("menu-aberto", open);
-      sumBtn.setAttribute("aria-expanded", String(open));
-    });
-    aside.querySelectorAll("a").forEach(function(a){
-      a.addEventListener("click", function(){
-        aside.classList.remove("aberta");
-        document.body.classList.remove("menu-aberto");
-      });
-    });
+  var slot = document.querySelector(".topbar-extra");
+  if(slot){
+    var a = document.createElement("a");
+    a.className = "en-nav-link";
+    a.href = "exercicios/index.html";
+    a.textContent = "Exercícios (20)";
+    slot.appendChild(a);
   }
-  var tBtn = document.getElementById("en-tema-btn");
-  if(tBtn){
-    function sync(){
-      var d = document.documentElement.dataset.theme === "dark";
-      tBtn.textContent = d ? "Claro" : "Escuro";
-    }
-    tBtn.addEventListener("click", function(){
-      var next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
-      document.documentElement.dataset.theme = next;
-      try{ localStorage.setItem("tema-v10", next); localStorage.setItem("tema", next); }catch(e){}
-      sync();
-    });
-    sync();
-  }
+  try{ localStorage.setItem("ultimo-idioma-estudo","en"); }catch(e){}
 })();
 </script>
-
+<style>.en-nav-link{display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border-radius:999px;border:1.5px solid var(--destaque);background:var(--destaque-claro);color:var(--destaque);font-family:var(--sans);font-size:12.5px;font-weight:800;text-decoration:none;white-space:nowrap;}</style>
 </body>
 </html>

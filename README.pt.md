@@ -2,7 +2,7 @@
 
 [English](README.md) | **Português** | [Deutsch](README.de.md) | [Français](README.fr.md)
 
-Central pessoal de estudo de **Alemão** (Pré-A1 ao C2, incluindo trilha de vocabulário técnico de TI com áudios nativos em HD e exercícios) e **Inglês Britânico** (Pré-A1 ao C2), publicada como site estático.
+Central pessoal de estudo de **Alemão** (Pré-A1 ao C2 + TI) e **Inglês Britânico** (Pré-A1 ao C2 + TI), ambos no **Modelo V10 em 3 Zonas** com áudios nativos em HD sob demanda, páginas divididas para celular e 250 questões comentadas em cada idioma, publicada como site estático.
 
 **Acesse online:** [https://briito-yuri.github.io/LanguageStudy/](https://briito-yuri.github.io/LanguageStudy/)
 
@@ -23,9 +23,9 @@ Antes deste repositório, os dois materiais ficavam separados (`GermanyStudy` e 
 ## Decisões técnicas
 
 - **Site estático sem build:** HTML, CSS e JavaScript puro servidos direto no GitHub Pages com `.nojekyll`, sem bundler nem etapa de compilação.
-- **Tipografia pronta para uso offline:** As fontes do guia V10 de alemão ficam embutidas via `@font-face` (`woff2` em base64), permitindo abrir o material sem depender de conexão externa.
-- **Caminhos 100% relativos:** Todos os links e arquivos de mídia apontam de forma relativa para `alemao/`, `alemao/audios/`, `alemao/exercicios/` e `ingles/`, mantendo tudo funcionando em subcaminhos do GitHub Pages ou em servidor local.
-- **Conteúdo completo preservado:** Mantém os 78 áudios MP3 em HD (`manifesto.json`), 470 clipes de pronúncia (`palavras-hd.json`) e 20 páginas de exercícios e gabaritos comentados (10 listas + 10 gabaritos) do modelo V10 em 3 Zonas (Entenda, Visualize e Teste), além do manual completo de inglês britânico.
+- **Tipografia pronta para uso offline:** As fontes do modelo V10 ficam embutidas via `@font-face` (`woff2` em base64) no CSS compartilhado de ambos os cursos, permitindo abrir o material sem depender de conexão externa.
+- **Caminhos 100% relativos:** Todos os links e arquivos de mídia apontam de forma relativa para `alemao/` e `ingles/`, mantendo tudo funcionando em subcaminhos do GitHub Pages ou em servidor local.
+- **Paridade completa V10 (Alemão e Inglês Britânico):** Ambos os cursos usam páginas divididas por Parte para carregamento rápido no celular, modelo V10 em 3 Zonas (Entenda, Visualize e Teste), áudios MP3 em HD sob demanda (78 faixas + 470 clipes em alemão; 80 faixas + 675 clipes em inglês britânico `en-GB`) e 20 folhas de exercícios e gabaritos comentados (10 listas + 10 gabaritos = 250 questões por idioma).
 - **Estado sincronizado via `localStorage`:** O tema claro/escuro é salvo nas chaves `tema-v10` e `tema` para ficar consistente entre o hub e os cursos, e o último idioma aberto (`ultimo-idioma-estudo`) alimenta a barra de retomada na página inicial.
 
 ## Estrutura do projeto
@@ -45,7 +45,16 @@ LanguageStudy/
 │       ├── lista-parte*.html   # 10 listas de exercícios
 │       └── gabarito-parte*.html# 10 gabaritos comentados
 └── ingles/
-    └── index.html              # Manual completo de inglês britânico (Pré-A1 ao C2)
+    ├── index.html              # Hub de inglês britânico (Pré-A1 ao C2 + TI, modelo V10)
+    ├── parte-1.html..parte-8.html  # Módulos leves para celular + referencias.html
+    ├── audios/
+    │   ├── manifesto.json      # Índice dos 80 áudios MP3 UK HD
+    │   ├── palavras-index.json # Índice sob demanda dos 675 clipes de pronúncia (w/*.mp3)
+    │   └── *.mp3               # 80 arquivos MP3 UK HD (incluindo 8 diálogos em 2 vozes)
+    └── exercicios/
+        ├── index.html          # Central de exercícios
+        ├── lista-parte*.html   # 10 listas de exercícios (250 questões)
+        └── gabarito-parte*.html# 10 gabaritos comentados
 ```
 
 ## Acessar online e rodar localmente

@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%278%27 fill=%27%232B5942%27/%3E%3Ctext x=%2716%27 y=%2722%27 text-anchor=%27middle%27 font-family=%27system-ui,sans-serif%27 font-weight=%27800%27 font-size=%2715%27 fill=%27%23F9F7F2%27%3ELS%3C/text%3E%3C/svg%3E">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exercícios & Gabaritos · Inglês Britânico do Pré-A1 ao C2 + TI (V10)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+<script>try{var t=localStorage.getItem("tema-v10")||localStorage.getItem("tema");if(t)document.documentElement.dataset.theme=t;localStorage.setItem("ultimo-idioma-estudo","en");}catch(e){}</script>
+<style>
+:root {
+  --papel: #F9F7F2;
+  --cartao: #FFFFFF;
+  --lavado: #F0ECE3;
+  --tinta: #1C2320;
+  --suave: #56635D;
+  --linha: #DDD7CB;
+  --destaque: #2B5942;
+  --destaque-claro: #E6F0EA;
+  --sobre-destaque: #FFFFFF;
+  --aco: #356187;
+  --aco-claro: #E6EEF5;
+  --secundario: #AE5528;
+  --secundario-claro: #F8ECE6;
+  --sans: 'Nunito', system-ui, -apple-system, sans-serif;
+  --mono: 'JetBrains Mono', ui-monospace, monospace;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --papel: #121212;
+  --cartao: #181818;
+  --lavado: #242424;
+  --tinta: #EBEBEB;
+  --suave: #A7A7A7;
+  --linha: #2E2E2E;
+  --destaque: #4BA375;
+  --destaque-claro: #1A2F24;
+  --sobre-destaque: #101512;
+  --aco: #6DA3D0;
+  --aco-claro: #1A2633;
+  --secundario: #DF8254;
+  --secundario-claro: #2F2018;
+  color-scheme: dark;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0;
+  background: var(--papel);
+  color: var(--tinta);
+  font-family: var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+.topbar {
+  position: sticky; top: 0; z-index: 50;
+  background: var(--cartao);
+  border-bottom: 1px solid var(--linha);
+}
+.topbar-inner {
+  max-width: 1080px; margin: 0 auto;
+  padding: 10px 18px;
+  display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+}
+.back-btn {
+  display: inline-flex; align-items: center; gap: 7px;
+  padding: 7px 14px; border-radius: 999px;
+  background: var(--destaque); color: var(--sobre-destaque);
+  font-size: 13px; font-weight: 800; text-decoration: none;
+}
+.back-btn:hover { filter: brightness(1.08); }
+.brand { font-size: 14px; font-weight: 800; color: var(--tinta); }
+.tema-btn {
+  padding: 7px 14px; border-radius: 999px;
+  border: 1.5px solid var(--linha); background: var(--lavado); color: var(--tinta);
+  font-family: var(--sans); font-size: 12.5px; font-weight: 700; cursor: pointer;
+}
+.tema-btn:hover { border-color: var(--destaque); color: var(--destaque); }
+main {
+  max-width: 1080px; margin: 0 auto;
+  padding: 28px 18px 56px;
+}
+.hero {
+  background: var(--cartao);
+  border: 1px solid var(--linha);
+  border-left: 5px solid var(--destaque);
+  border-radius: 16px;
+  padding: 24px 24px 22px;
+  margin-bottom: 28px;
+}
+.kicker {
+  font-family: var(--mono); font-size: 11px; font-weight: 700;
+  text-transform: uppercase; letter-spacing: 0.06em;
+  color: var(--destaque); margin-bottom: 6px;
+}
+.hero h1 {
+  margin: 0 0 8px; font-size: clamp(22px, 3.6vw, 32px); line-height: 1.2;
+}
+.hero p {
+  margin: 0 0 16px; color: var(--suave); font-size: 15px; line-height: 1.55; max-width: 72ch;
+}
+.stats {
+  display: flex; flex-wrap: wrap; gap: 8px;
+}
+.stat {
+  font-family: var(--mono); font-size: 11.5px; font-weight: 700;
+  padding: 5px 11px; border-radius: 999px;
+  background: var(--lavado); border: 1px solid var(--linha); color: var(--tinta);
+}
+.bloco { margin-bottom: 30px; }
+.bloco-title {
+  font-size: 17px; font-weight: 800; margin: 0 0 14px;
+  padding-bottom: 6px; border-bottom: 1.5px solid var(--linha);
+}
+.ex-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(295px, 1fr));
+  gap: 14px;
+}
+.ex-card {
+  background: var(--cartao);
+  border: 1px solid var(--linha);
+  border-radius: 14px;
+  padding: 18px;
+  display: flex; flex-direction: column; gap: 10px;
+  transition: border-color .15s ease, transform .12s ease;
+}
+.ex-card:hover { border-color: var(--destaque); transform: translateY(-2px); }
+.ex-card-top {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+}
+.ex-badge {
+  font-family: var(--mono); font-size: 10.5px; font-weight: 700;
+  padding: 3px 9px; border-radius: 999px; text-transform: uppercase;
+}
+.b-a { background: var(--destaque-claro); color: var(--destaque); }
+.b-b { background: var(--aco-claro); color: var(--aco); }
+.b-c { background: var(--secundario-claro); color: var(--secundario); }
+.ex-qtd { font-family: var(--mono); font-size: 11px; color: var(--suave); }
+.ex-card h2 { margin: 0; font-size: 17px; line-height: 1.3; }
+.ex-card p { margin: 0; font-size: 13.5px; line-height: 1.5; color: var(--suave); flex: 1; }
+.ex-actions {
+  display: flex; gap: 8px; margin-top: 6px; flex-wrap: wrap;
+}
+.ex-btn {
+  flex: 1; min-width: 120px; text-align: center;
+  padding: 9px 12px; border-radius: 10px;
+  font-size: 13px; font-weight: 800; text-decoration: none;
+  transition: filter .14s ease, background .14s ease;
+}
+.ex-btn.lista {
+  background: var(--destaque); color: var(--sobre-destaque);
+}
+.ex-btn.lista:hover { filter: brightness(1.08); }
+.ex-btn.gab {
+  background: var(--secundario-claro); color: var(--secundario);
+  border: 1px solid var(--secundario);
+}
+.ex-btn.gab:hover { background: var(--secundario); color: var(--sobre-destaque); }
+footer {
+  max-width: 1080px; margin: 0 auto; padding: 0 18px 34px;
+  color: var(--suave); font-size: 12.5px; text-align: center;
+}
+@media (max-width: 520px) {
+  .hero { padding: 18px 16px; }
+  .ex-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <div style="display:inline-flex;gap:6px;flex-wrap:wrap"><a class="back-btn" href="../../index.html" style="background:var(--lavado);color:var(--tinta);border:1px solid var(--linha)">&larr; Idiomas</a><a class="back-btn" href="../index.html">&larr; Inglês</a></div>
+    <span class="brand">Inglês Pré-A1&rarr;C2 + TI · Exercícios</span>
+    <button type="button" class="tema-btn" id="tema-btn">Tema escuro</button>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="kicker">Modelo V10 · Zona 03 · Teste &amp; Gabaritos Comentados</div>
+    <h1>Central de Exercícios de Inglês Britânico (Pré-A1 ao C2 + TI)</h1>
+    <p>Todas as listas aprovadas do curso, com gabarito comentado separado e <strong>áudio de pronúncia britânica HD</strong> (Hollie &amp; Oliver · <code>en-GB</code>) integrado em cada folha. Escolha seu nível abaixo:</p>
+    <div class="stats">
+      <span class="stat">10 módulos</span>
+      <span class="stat">250 questões</span>
+      <span class="stat">250 gabaritos comentados</span>
+      <span class="stat">🎧 Áudio UK HD (en-GB)</span>
+    </div>
+  </section>
+      <section class="bloco">
+        <h2 class="bloco-title">Bloco A · Fundamentos (Pré-A1, A1 e A2)</h2>
+        <div class="ex-grid">
+        <article class="ex-card">
+          <div class="ex-card-top">
+            <span class="ex-badge b-a">Bloco A</span>
+            <span class="ex-qtd">25 questões + gabarito</span>
+          </div>
+          <h2>Parte 1 · Pré-A1</h2>
+          <p>Introdução, CEFR, UK×US, Alfabeto UK (Z=/zed/), IPA, Números, Horas, to be e a/an/the</p>
+          <div class="ex-actions">
+            <a class="ex-btn lista" href="lista-parte1-pre-a1.html">Abrir Lista</a>
+            <a class="ex-btn gab" href="gabarito-parte1-pre-a1.html">Gabarito Comentado</a>
+          </div>
+        </article>
+        <article class="ex-card">
+          <div class="ex-card-top">
+            <span class="ex-badge b-a">Bloco A</span>
+            <span class="ex-qtd">25 questões + gabarito</span>
+          </div>
+          <h2>Parte 2 · Nível A1</h2>
+          <p>Breakthrough · Present Simple/Continuous, have got, there is/are, can, in/on/at e would like</p>
+          <div class="ex-actions">
+            <a class="ex-btn lista" href="lista-parte2-a1.html">Abrir Lista</a>
+            <a class="ex-btn gab" href="gabarito-parte2-a1.html">Gabarito Comentado</a>
+          </div>
+        </article>
+        <article class="ex-card">
+          <div class="ex-card-top">
+            <span class="ex-badge b-a">Bloco A</span>
+            <span class="ex-qtd">25 questões + gabarito</span>
+          </div>
+          <h2>Parte 3 · Nível A2</h2>
+          <p>A2 Key · Past Simple/Continuous, Futuro & shall, Comparativos, Modais e Present Perfect introdutório</p>
+          <div class="ex-actions">
+            <a class="ex-btn lista" href="lista-parte3-a2.html">Abrir Lista</a>
+            <a class="ex-btn gab" href="gabarito-parte3-a2.html">Gabarito Comentado</a>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="bloco">
+        <h2 class="bloco-title">Bloco B · Intermediário & Autonomia (B1 e B2)</h2>
+        <div class="ex-grid">
+        <article class="ex-card">
+          <div class="ex-card-top">
+            <span class="ex-badge b-b">Bloco B</span>
+            <span class="ex-qtd">25 questões + gabarito</span>
+          </div>
+          <h2>Parte 4 · Nível B1</h2>
+          <p>B1 Preliminary · Present Perfect × Past Simple, Past Perfect, Condicionais 0–2, Passiva e Reported Speech</p>
+          <div class="ex-actions">
+            <a class="ex-btn lista" href="lista-parte4-b1.html">Abrir Lista</a>
+            <a class="ex-btn gab" href="gabarito-parte4-b1.html">Gabarito Comentado</a>
+          </div>
+        </article>
+        <article class="ex-card">
+          <div class="ex-card-top">
+            <span class="ex-badge b-b">Bloco B</span>
+            <span class="ex-qtd">25 questões + gabarito</span>
+          </div>
+          <h2>Parte 5 · Nível B2</h2>
+          <p>B2 First / IELTS / TOEFL · 3ª Condicional/Mistas, wish, Modais Perfeitos, Phrasal Verbs e Entrevista TI</p>
+          <div class="ex-actions">
+            <a class="ex-btn lista" href="lista-parte5-b2.html">Abrir Lista</a>
+            <a class="ex-btn gab" href="gabarito-parte5-b2.html">Gabarito Comentado</a>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="bloco">
+        <h2 class="bloco-title">Bloco C · Domínio & Carreira (C1, C2 e Inglês para TI)</h2>
+        <div class="ex-grid">
+        <article class="ex-card">
+          <div class="ex-card-top">
+            <span class="ex-badge b-c">Bloco C</span>
+            <span class="ex-qtd">25 questões + gabarito</span>
+          </div>
+          <h2>Parte 6 · Nível C1</h2>
+          <p>C1 Advanced · Inversão, Cleft Sentences, Participle Clauses, Hedging, Understatement e Chairing</p>
+          <div class="ex-actions">
+            <a class="ex-btn lista" href="lista-parte6-c1.html">Abrir Lista</a>
+            <a class="ex-btn gab" href="gabarito-parte6-c1.html">Gabarito Comentado</a>
+          </div>
+        </article>
+        <article class="ex-card">
+          <div class="ex-card-top">
+            <span class="ex-badge b-c">Bloco C</span>
+            <span class="ex-qtd">25 questões + gabarito</span>
+          </div>
+          <h2>Parte 7 · Nível C2 (CPE)</h2>
+          <p>C2 Proficiency · Fronting, Semântica Fina, Nativelike Selection, Zombie Nouns e Mediação sob Pressão</p>
+          <div class="ex-actions">
+            <a class="ex-btn lista" href="lista-parte7-c2.html">Abrir Lista</a>
+            <a class="ex-btn gab" href="gabarito-parte7-c2.html">Gabarito Comentado</a>
+          </div>
+        </article>
+        <article class="ex-card">
+          <div class="ex-card-top">
+            <span class="ex-badge b-c">Bloco C</span>
+            <span class="ex-qtd">25 questões + gabarito</span>
+          </div>
+          <h2>Parte 8 · TI Básico</h2>
+          <p>Inglês para TI (A2+) · Pronúncia IPA UK em TI, Stack Traces, Logs, RFC 2119 e No Hello Assíncrono</p>
+          <div class="ex-actions">
+            <a class="ex-btn lista" href="lista-parte8b-ti-basico.html">Abrir Lista</a>
+            <a class="ex-btn gab" href="gabarito-parte8b-ti-basico.html">Gabarito Comentado</a>
+          </div>
+        </article>
+        <article class="ex-card">
+          <div class="ex-card-top">
+            <span class="ex-badge b-c">Bloco C</span>
+            <span class="ex-qtd">25 questões + gabarito</span>
+          </div>
+          <h2>Parte 8 · TI Intermediário</h2>
+          <p>Inglês para TI (B1+) · Dailies, Tickets, PRs, Conventional Comments, Diátaxis, Live Coding e System Design</p>
+          <div class="ex-actions">
+            <a class="ex-btn lista" href="lista-parte8i-ti-intermediario.html">Abrir Lista</a>
+            <a class="ex-btn gab" href="gabarito-parte8i-ti-intermediario.html">Gabarito Comentado</a>
+          </div>
+        </article>
+        <article class="ex-card">
+          <div class="ex-card-top">
+            <span class="ex-badge b-c">Bloco C</span>
+            <span class="ex-qtd">25 questões + gabarito</span>
+          </div>
+          <h2>Parte 8 · TI Avançado</h2>
+          <p>Inglês para TI (C1+) · Design Docs, RFCs/ADRs, Blameless Postmortems, SRE, Negociação e Liderança Técnica</p>
+          <div class="ex-actions">
+            <a class="ex-btn lista" href="lista-parte8a-ti-avancado.html">Abrir Lista</a>
+            <a class="ex-btn gab" href="gabarito-parte8a-ti-avancado.html">Gabarito Comentado</a>
+          </div>
+        </article>
+        </div>
+      </section>
+</main>
+<footer>Inglês do pré-A1 ao C2 + Inglês para TI · Inglês Britânico (RP/SSBE) · Modelo V10 (Claro + Spotify Dark)</footer>
+<script>
+(function(){
+  var btn = document.getElementById("tema-btn");
+  function sync(){
+    var d = document.documentElement.dataset.theme === "dark";
+    btn.textContent = d ? "Tema claro" : "Tema escuro";
+  }
+  btn.addEventListener("click", function(){
+    var next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+    document.documentElement.dataset.theme = next;
+    try{ localStorage.setItem("tema-v10", next); localStorage.setItem("tema", next); }catch(e){}
+    sync();
+  });
+  sync();
+})();
+</script>
+</body>
+</html>

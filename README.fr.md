@@ -2,7 +2,7 @@
 
 [English](README.md) | [Português](README.pt.md) | [Deutsch](README.de.md) | **Français**
 
-Plateforme personnelle d'étude pour l'**allemand** (Pré-A1 à C2, avec parcours de vocabulaire technique informatique, audios HD et exercices) et l'**anglais britannique** (Pré-A1 à C2), publiée en site statique.
+Plateforme personnelle d'étude pour l'**allemand** (Pré-A1 à C2 + IT) et l'**anglais britannique** (Pré-A1 à C2 + IT), tous deux dans le **modèle V10 en 3 zones** avec audios HD à la demande, pages mobiles par module et 250 exercices commentés par langue, publiée en site statique.
 
 **Accès en ligne :** [https://briito-yuri.github.io/LanguageStudy/](https://briito-yuri.github.io/LanguageStudy/)
 
@@ -25,7 +25,7 @@ Auparavant, les deux supports vivaient dans deux dépôts séparés (`GermanyStu
 - **Site statique sans étape de build :** HTML, CSS et JavaScript natifs servis directement sur GitHub Pages avec un fichier `.nojekyll`, sans bundler ni dépendances externes.
 - **Polices intégrées pour le mode hors ligne :** Les polices du guide allemand V10 sont embarquées en `@font-face` (`woff2` en base64) afin que la mise en page reste lisible même sans connexion internet.
 - **Chemins 100 % relatifs :** Tous les liens et ressources pointent en relatif vers `alemao/`, `alemao/audios/`, `alemao/exercicios/` et `ingles/`, assurant un fonctionnement fiable sur les sous-chemins GitHub Pages comme en local.
-- **Contenu complet V10 conservé :** Regroupe 78 pistes audio MP3 HD (`manifesto.json`), 470 clips de prononciation (`palavras-hd.json`) et 20 pages d'exercices et corrigés commentés (10 fiches + 10 corrigés) structurés selon le modèle V10 en 3 zones (Comprendre, Visualiser, Tester), aux côtés du manuel complet d'anglais britannique.
+- **Parité complète V10 (Allemand & Anglais britannique) :** Les deux cours utilisent des pages légères par partie optimisées mobile dans le modèle V10 en 3 zones (Comprendre, Visualiser, Tester), des audios MP3 HD à la demande (78 pistes + 470 clips en allemand ; 80 pistes + 675 clips en anglais britannique `en-GB`) et 20 pages d'exercices et corrigés commentés (10 fiches + 10 corrigés = 250 questions par langue).
 - **État partagé via `localStorage` :** Synchronise le thème clair/sombre entre le hub et les guides (`tema-v10` et `tema`) et mémorise la dernière langue ouverte (`ultimo-idioma-estudo`) pour afficher une barre de reprise rapide sur l'accueil.
 
 ## Structure du projet
@@ -45,7 +45,16 @@ LanguageStudy/
 │       ├── lista-parte*.html   # 10 listes d'exercices
 │       └── gabarito-parte*.html# 10 corrigés commentés
 └── ingles/
-    └── index.html              # Manuel complet d'anglais britannique (Pré-A1 à C2)
+    ├── index.html              # Hub d'anglais britannique (Pré-A1 à C2 + IT, modèle V10)
+    ├── parte-1.html..parte-8.html  # Modules légers mobile + referencias.html
+    ├── audios/
+    │   ├── manifesto.json      # Index des 80 pistes MP3 UK HD
+    │   ├── palavras-index.json # Index à la demande des 675 clips de prononciation (w/*.mp3)
+    │   └── *.mp3               # 80 fichiers MP3 UK HD
+    └── exercicios/
+        ├── index.html          # Sommaire des exercices
+        ├── lista-parte*.html   # 10 listes d'exercices (250 questions)
+        └── gabarito-parte*.html# 10 corrigés commentés
 ```
 
 ## Accéder en ligne et exécuter en local

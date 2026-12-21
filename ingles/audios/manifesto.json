@@ -1,0 +1,1356 @@
+[
+  {
+    "id": "p1-00-alphabet-uk",
+    "parte": 1,
+    "cat": "Alfabeto & Soletração",
+    "text": "Ay, Bee, Cee, Dee, Ee, Eff, Gee, Aitch, Eye, Jay, Kay, Ell, Em, En, Oh, Pee, Cue, Are, Ess, Tee, You, Vee, Double-u, Ex, Why, Zed.",
+    "legenda": "Alfabeto inglês completo em britânico padrão (A–Z, com Z = /zed/)",
+    "voice": "Hollie UK HD",
+    "file": "p1-00-alphabet-uk.mp3",
+    "bytes": 98496,
+    "keys": []
+  },
+  {
+    "id": "p1-01-spelling-emails",
+    "parte": 1,
+    "cat": "Alfabeto & Soletração",
+    "text": "How do you spell that? Could you spell your surname, please? B, E, double N, E, double T. Ana dot Silva at mail dot com.",
+    "legenda": "Soletração prática: double, dot, at, hyphen, underscore, forward slash",
+    "voice": "Oliver UK HD",
+    "file": "p1-01-spelling-emails.mp3",
+    "bytes": 62496,
+    "keys": [
+      "How do you spell that?",
+      "Could you spell your surname, please?",
+      "double",
+      "forward slash",
+      "underscore"
+    ]
+  },
+  {
+    "id": "p1-02-vowels-long-short",
+    "parte": 1,
+    "cat": "Fonética IPA (UK)",
+    "text": "sheep, ship. see, sit. eat, it. beat, bit. leave, live. feel, fill.",
+    "legenda": "Pares mínimos: /iː/ longo vs. /ɪ/ curto (sheep × ship)",
+    "voice": "Hollie UK HD",
+    "file": "p1-02-vowels-long-short.mp3",
+    "bytes": 67536,
+    "keys": [
+      "sheep",
+      "ship",
+      "see",
+      "sit",
+      "eat",
+      "leave",
+      "live",
+      "feel",
+      "fill"
+    ]
+  },
+  {
+    "id": "p1-03-vowels-ae-e-uh",
+    "parte": 1,
+    "cat": "Fonética IPA (UK)",
+    "text": "bed, bad. pen, pan. men, man. cat, cup. bad, love. apple, bus.",
+    "legenda": "Contraste /e/ × /æ/ × /ʌ/ (bed/bad, cat/cup)",
+    "voice": "Oliver UK HD",
+    "file": "p1-03-vowels-ae-e-uh.mp3",
+    "bytes": 62928,
+    "keys": [
+      "bed",
+      "bad",
+      "pen",
+      "pan",
+      "cat",
+      "cup",
+      "apple",
+      "love",
+      "bus"
+    ]
+  },
+  {
+    "id": "p1-04-non-rhotic-r",
+    "parte": 1,
+    "cat": "Fonética IPA (UK)",
+    "text": "car, bath, father, can't, park, water, teacher, better, red, right.",
+    "legenda": "R não rótico britânico (/ɑː/, schwa final) vs. R inicial",
+    "voice": "Hollie UK HD",
+    "file": "p1-04-non-rhotic-r.mp3",
+    "bytes": 45072,
+    "keys": [
+      "car",
+      "bath",
+      "father",
+      "can't",
+      "water",
+      "teacher",
+      "better",
+      "red",
+      "right"
+    ]
+  },
+  {
+    "id": "p1-05-th-sounds",
+    "parte": 1,
+    "cat": "Fonética IPA (UK)",
+    "text": "think, thank, three, bath, month. this, that, these, those, the, brother, mother.",
+    "legenda": "Consoantes TH: surdo /θ/ (think) e sonoro /ð/ (this, the)",
+    "voice": "Oliver UK HD",
+    "file": "p1-05-th-sounds.mp3",
+    "bytes": 46368,
+    "keys": [
+      "think",
+      "thank",
+      "three",
+      "month",
+      "this",
+      "that",
+      "these",
+      "those",
+      "brother",
+      "mother"
+    ]
+  },
+  {
+    "id": "p1-06-h-vs-r-and-dark-l",
+    "parte": 1,
+    "cat": "Fonética IPA (UK)",
+    "text": "hat, rat. head, red. hair, rare. house, hotel. feel, full, milk, bottle, little.",
+    "legenda": "H aspirado (/h/ × /r/) e L escuro em fim de sílaba",
+    "voice": "Hollie UK HD",
+    "file": "p1-06-h-vs-r-and-dark-l.mp3",
+    "bytes": 69408,
+    "keys": [
+      "hat",
+      "rat",
+      "head",
+      "hair",
+      "house",
+      "hotel",
+      "milk",
+      "bottle",
+      "little"
+    ]
+  },
+  {
+    "id": "p1-07-diphthongs-uk",
+    "parte": 1,
+    "cat": "Fonética IPA (UK)",
+    "text": "day, name, rain. go, home, no, phone. time, five, my. boy, choice. now, house. near, here. square, there.",
+    "legenda": "Ditongos britânicos: /eɪ/, /əʊ/ (go/home UK), /aɪ/, /ɔɪ/, /aʊ/, /ɪə/, /eə/",
+    "voice": "Oliver UK HD",
+    "file": "p1-07-diphthongs-uk.mp3",
+    "bytes": 91440,
+    "keys": [
+      "day",
+      "name",
+      "go",
+      "home",
+      "phone",
+      "time",
+      "five",
+      "choice",
+      "here",
+      "there"
+    ]
+  },
+  {
+    "id": "p1-08-uk-vs-us",
+    "parte": 1,
+    "cat": "Britânico × Americano",
+    "text": "flat, lift, underground, autumn, holiday, pavement, queue, rubbish, lorry, CV, programme, colour, centre.",
+    "legenda": "Vocabulário e grafia britânica (UK) de uso diário",
+    "voice": "Hollie UK HD",
+    "file": "p1-08-uk-vs-us.mp3",
+    "bytes": 61344,
+    "keys": [
+      "flat",
+      "lift",
+      "underground",
+      "autumn",
+      "holiday",
+      "pavement",
+      "queue",
+      "rubbish",
+      "lorry",
+      "programme",
+      "colour",
+      "centre"
+    ]
+  },
+  {
+    "id": "p1-09-numbers-0-20",
+    "parte": 1,
+    "cat": "Números, Datas & Horas",
+    "text": "zero, nought, one, two, three, four, five, six, seven, eight, nine, ten, eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen, twenty.",
+    "legenda": "Números de 0 a 20 (incluindo nought /nɔːt/ britânico)",
+    "voice": "Oliver UK HD",
+    "file": "p1-09-numbers-0-20.mp3",
+    "bytes": 86400,
+    "keys": [
+      "nought",
+      "zero",
+      "eleven",
+      "twelve",
+      "thirteen",
+      "fourteen",
+      "fifteen",
+      "twenty"
+    ]
+  },
+  {
+    "id": "p1-10-tens-dates-uk",
+    "parte": 1,
+    "cat": "Números, Datas & Horas",
+    "text": "thirty, forty, fifty, sixty, seventy, eighty, ninety, a hundred. the first of May, the fifth of November, the twenty-second of July.",
+    "legenda": "Dezenas e datas no formato britânico (the fifth of November)",
+    "voice": "Hollie UK HD",
+    "file": "p1-10-tens-dates-uk.mp3",
+    "bytes": 72000,
+    "keys": [
+      "thirty",
+      "forty",
+      "fifty",
+      "a hundred",
+      "the fifth of November",
+      "the first of May"
+    ]
+  },
+  {
+    "id": "p1-11-days-months",
+    "parte": 1,
+    "cat": "Números, Datas & Horas",
+    "text": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday. January, February, March, April, May, June, July, August, September, October, November, December.",
+    "legenda": "Dias da semana e meses do ano (atenção a Wednesday /ˈwenzdeɪ/)",
+    "voice": "Oliver UK HD",
+    "file": "p1-11-days-months.mp3",
+    "bytes": 84960,
+    "keys": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday",
+      "February",
+      "January"
+    ]
+  },
+  {
+    "id": "p1-12-telling-time-uk",
+    "parte": 1,
+    "cat": "Números, Datas & Horas",
+    "text": "What time is it? It's eight o'clock. It's quarter past three. It's half past seven. Half seven. It's quarter to four. It's ten to nine.",
+    "legenda": "Horas no padrão britânico (quarter past, half past, half seven)",
+    "voice": "Hollie UK HD",
+    "file": "p1-12-telling-time-uk.mp3",
+    "bytes": 85104,
+    "keys": [
+      "What time is it?",
+      "quarter past",
+      "half past",
+      "half seven",
+      "quarter to"
+    ]
+  },
+  {
+    "id": "p1-13-greetings-politeness",
+    "parte": 1,
+    "cat": "Cumprimentos & Sobrevivência",
+    "text": "Good morning. Good afternoon. Good evening. Hello, nice to meet you. Excuse me. Please. Thank you very much. Cheers! Sorry. No problem.",
+    "legenda": "Cumprimentos, apresentações e cortesia britânica (cheers, sorry)",
+    "voice": "Oliver UK HD",
+    "file": "p1-13-greetings-politeness.mp3",
+    "bytes": 100368,
+    "keys": [
+      "Good morning",
+      "Good afternoon",
+      "Good evening",
+      "Nice to meet you",
+      "Excuse me",
+      "Thank you",
+      "Cheers",
+      "sorry"
+    ]
+  },
+  {
+    "id": "p1-14-verb-to-be",
+    "parte": 1,
+    "cat": "Gramática Pré-A1",
+    "text": "I'm from Brazil. You're welcome. He's an engineer. She's British. It's late. We're students. They're at home. Are you Brazilian? Yes, I am. No, I'm not.",
+    "legenda": "Verbo to be no presente: afirmativa, negativa e respostas curtas",
+    "voice": "Hollie UK HD",
+    "file": "p1-14-verb-to-be.mp3",
+    "bytes": 110880,
+    "keys": [
+      "to be",
+      "Yes, I am",
+      "It's late",
+      "I'm 20",
+      "Are you Brazilian?"
+    ]
+  },
+  {
+    "id": "p1-15-articles-a-an-the",
+    "parte": 1,
+    "cat": "Gramática Pré-A1",
+    "text": "a book, a university, a European city. an apple, an hour, an honest answer. the sun, the underground, the United Kingdom.",
+    "legenda": "Artigos a/an (som, não letra: a university, an hour) e the",
+    "voice": "Oliver UK HD",
+    "file": "p1-15-articles-a-an-the.mp3",
+    "bytes": 60768,
+    "keys": [
+      "a university",
+      "an hour",
+      "an apple",
+      "the underground",
+      "the"
+    ]
+  },
+  {
+    "id": "p1-16-plurals-demonstratives",
+    "parte": 1,
+    "cat": "Gramática Pré-A1",
+    "text": "book, books. bus, buses. city, cities. man, men. woman, women. child, children. person, people. This book, that chair, these keys, those bags.",
+    "legenda": "Plurais regulares/irregulares e demonstrativos (this/that/these/those)",
+    "voice": "Hollie UK HD",
+    "file": "p1-16-plurals-demonstratives.mp3",
+    "bytes": 110736,
+    "keys": [
+      "children",
+      "people",
+      "women",
+      "men",
+      "this",
+      "these",
+      "those"
+    ]
+  },
+  {
+    "id": "p1-17-survival-classroom",
+    "parte": 1,
+    "cat": "Sala de Aula & Viagem",
+    "text": "Could you repeat that, please? Could you speak more slowly, please? How do you say that in English? What does this mean? Where is the toilet? How much is it?",
+    "legenda": "Frases prontas de sala de aula e sobrevivência em viagem",
+    "voice": "Oliver UK HD",
+    "file": "p1-17-survival-classroom.mp3",
+    "bytes": 80928,
+    "keys": [
+      "Could you repeat that, please?",
+      "How much is it?",
+      "What does this mean?",
+      "Where is the toilet?"
+    ]
+  },
+  {
+    "id": "p1-18-brazilian-traps-p1",
+    "parte": 1,
+    "cat": "Erros de Brasileiros",
+    "text": "I'm twenty years old. There's a bank near here. It's raining today. Actually, I'm at university. I'd like a receipt, please.",
+    "legenda": "Armadilhas típicas: idade com be, there's, sujeito it, falsos cognatos",
+    "voice": "Hollie UK HD",
+    "file": "p1-18-brazilian-traps-p1.mp3",
+    "bytes": 70704,
+    "keys": [
+      "I'm twenty",
+      "There's a bank here",
+      "It's raining",
+      "actually",
+      "receipt"
+    ]
+  },
+  {
+    "id": "p1-19-dialogue-pre-a1-uk",
+    "parte": 1,
+    "cat": "Diálogo (2 Vozes UK)",
+    "text": "[F] Good morning! Welcome to London English School. What's your name, please? [M] Good morning! My name's Lucas Silva. I'm from Brazil. [F] Nice to meet you, Lucas. Could you spell your surname, please? [M] Yes, of course. S, I, L, V, A. [F] Thank you. And what's your email address? [M] It's lucas dot silva at mail dot com. [F] Lovely. Your class is in Room four at half past nine. [M] Room four at half past nine. Thank you very much!",
+    "legenda": "Diálogo Pré-A1: apresentação num curso de inglês em Londres (2 vozes UK)",
+    "voice": "Diálogo UK HD · Hollie & Oliver",
+    "file": "p1-19-dialogue-pre-a1-uk.mp3",
+    "bytes": 244368,
+    "keys": [
+      "Welcome",
+      "surname",
+      "email address",
+      "Lovely"
+    ]
+  },
+  {
+    "id": "p2-01-present-simple",
+    "parte": 2,
+    "cat": "Tempos Verbais A1",
+    "text": "I work in a bank. She works from home. He goes to London on Mondays. Do you live in Bristol? Does she speak English? No, she doesn't.",
+    "legenda": "Present simple: rotina, 3ª pessoa (-s/-es) e auxiliares do/does",
+    "voice": "Hollie UK HD",
+    "file": "p2-01-present-simple.mp3",
+    "bytes": 80496,
+    "keys": [
+      "present simple",
+      "What do you do?",
+      "work",
+      "does",
+      "doesn't"
+    ]
+  },
+  {
+    "id": "p2-02-present-continuous",
+    "parte": 2,
+    "cat": "Tempos Verbais A1",
+    "text": "I'm studying English at the moment. She's waiting for the bus. Are they working today? It isn't raining now.",
+    "legenda": "Present continuous: ações em andamento agora",
+    "voice": "Oliver UK HD",
+    "file": "p2-02-present-continuous.mp3",
+    "bytes": 53280,
+    "keys": [
+      "present continuous",
+      "at the moment",
+      "waiting for the bus"
+    ]
+  },
+  {
+    "id": "p2-03-have-got-uk",
+    "parte": 2,
+    "cat": "Gramática Britânica A1",
+    "text": "I've got a flat near the station. Have you got a pen? Yes, I have. She hasn't got a car. We've got two meetings this afternoon.",
+    "legenda": "Posse britânica com have got (afirmativa, negativa e pergunta)",
+    "voice": "Hollie UK HD",
+    "file": "p2-03-have-got-uk.mp3",
+    "bytes": 71136,
+    "keys": [
+      "have got",
+      "I've got",
+      "Have you got",
+      "hasn't got"
+    ]
+  },
+  {
+    "id": "p2-04-there-is-possessives",
+    "parte": 2,
+    "cat": "Estrutura A1",
+    "text": "There's a café on the corner. There aren't any chairs here. Whose bag is this? It's Sarah's bag. That's my parents' house.",
+    "legenda": "There is/are, possessivos, genitivo 's e whose",
+    "voice": "Oliver UK HD",
+    "file": "p2-04-there-is-possessives.mp3",
+    "bytes": 63504,
+    "keys": [
+      "there is",
+      "there are",
+      "whose",
+      "bag"
+    ]
+  },
+  {
+    "id": "p2-05-can-imperative",
+    "parte": 2,
+    "cat": "Funções A1",
+    "text": "I can swim, but I can't drive. Can you open the window, please? Turn left at the traffic lights and go straight on.",
+    "legenda": "Can/can't (habilidade/pedido) e imperativo para direções",
+    "voice": "Hollie UK HD",
+    "file": "p2-05-can-imperative.mp3",
+    "bytes": 57312,
+    "keys": [
+      "I can swim",
+      "can",
+      "can't",
+      "Turn left",
+      "go straight on"
+    ]
+  },
+  {
+    "id": "p2-06-prepositions-in-on-at",
+    "parte": 2,
+    "cat": "Preposições A1",
+    "text": "at the weekend, at night, at half past eight, at home, at university. on Monday, on the fifteenth of June, on the bus. in May, in autumn, in London.",
+    "legenda": "Preposições in, on, at (destaque britânico: at the weekend)",
+    "voice": "Oliver UK HD",
+    "file": "p2-06-prepositions-in-on-at.mp3",
+    "bytes": 71136,
+    "keys": [
+      "at the weekend",
+      "at night",
+      "at university",
+      "on the bus"
+    ]
+  },
+  {
+    "id": "p2-07-countable-would-like",
+    "parte": 2,
+    "cat": "Quantidades & Pedidos",
+    "text": "I'd like a cup of tea, please. Would you like some milk? I love cooking, and I hate queuing. How much water do we need? How many apples are there?",
+    "legenda": "Contáveis/incontáveis, like/love/hate + -ing e would like",
+    "voice": "Hollie UK HD",
+    "file": "p2-07-countable-would-like.mp3",
+    "bytes": 77616,
+    "keys": [
+      "would like",
+      "a cup of tea",
+      "queuing",
+      "how much",
+      "how many"
+    ]
+  },
+  {
+    "id": "p2-08-pronunciation-a1",
+    "parte": 2,
+    "cat": "Pronúncia UK A1",
+    "text": "works, plays, watches. buses, boxes, finishes. comfortable, vegetable, chocolate, Wednesday, library.",
+    "legenda": "Terminação -s/-es (/s/, /z/, /ɪz/) e redução silábica britânica",
+    "voice": "Oliver UK HD",
+    "file": "p2-08-pronunciation-a1.mp3",
+    "bytes": 59472,
+    "keys": [
+      "watches",
+      "comfortable",
+      "vegetable",
+      "chocolate",
+      "library"
+    ]
+  },
+  {
+    "id": "p2-09-dialogue-a1-cafe-uk",
+    "parte": 2,
+    "cat": "Diálogo (2 Vozes UK)",
+    "text": "[F] Hello! What can I get you today? [M] Hi! I'd like a flat white and a cheese sandwich, please. [F] Sure. To have here or to take away? [M] To take away, please. Have you got any oat milk? [F] Yes, we have. That's six pounds fifty altogether. [M] Here you are. Excuse me, is there a post office near here? [F] Yes, turn right outside, walk for two minutes, and it's on your left, opposite the bookshop. [M] Brilliant, cheers! Have a lovely day.",
+    "legenda": "Diálogo A1: pedindo café e direções em Oxford (2 vozes UK)",
+    "voice": "Diálogo UK HD · Hollie & Oliver",
+    "file": "p2-09-dialogue-a1-cafe-uk.mp3",
+    "bytes": 231264,
+    "keys": [
+      "take away",
+      "Brilliant",
+      "bookshop",
+      "post office"
+    ]
+  },
+  {
+    "id": "p3-01-past-simple-ed",
+    "parte": 3,
+    "cat": "Passado A2",
+    "text": "worked, watched, stopped. played, lived, travelled. wanted, decided, needed. I went to Edinburgh last weekend. Did you enjoy the trip?",
+    "legenda": "Past simple: pronúncia de -ed (/t/, /d/, /ɪd/) e irregulares",
+    "voice": "Hollie UK HD",
+    "file": "p3-01-past-simple-ed.mp3",
+    "bytes": 81936,
+    "keys": [
+      "past simple",
+      "travelled",
+      "decided",
+      "went",
+      "last weekend"
+    ]
+  },
+  {
+    "id": "p3-02-past-continuous",
+    "parte": 3,
+    "cat": "Passado A2",
+    "text": "I was walking to the station when it started to rain. While we were having dinner, the phone rang.",
+    "legenda": "Past continuous + past simple (cena de fundo × interrupção)",
+    "voice": "Oliver UK HD",
+    "file": "p3-02-past-continuous.mp3",
+    "bytes": 40176,
+    "keys": [
+      "past continuous",
+      "while",
+      "when"
+    ]
+  },
+  {
+    "id": "p3-03-future-forms-shall",
+    "parte": 3,
+    "cat": "Futuro A2 (UK)",
+    "text": "I'm going to study tonight. We're meeting Tom at seven. I'll carry that bag for you. Shall we grab a coffee? Shall I open the window?",
+    "legenda": "Futuro (going to, present continuous, will) e shall britânico",
+    "voice": "Hollie UK HD",
+    "file": "p3-03-future-forms-shall.mp3",
+    "bytes": 70416,
+    "keys": [
+      "going to",
+      "will",
+      "shall",
+      "Shall we"
+    ]
+  },
+  {
+    "id": "p3-04-comparatives-adverbs",
+    "parte": 3,
+    "cat": "Comparação & Advérbios",
+    "text": "London is bigger and more expensive than Manchester. That's the best café in town. She speaks clearly and carefully. I hardly ever eat fast food.",
+    "legenda": "Comparativos, superlativos, advérbios de modo e frequência",
+    "voice": "Oliver UK HD",
+    "file": "p3-04-comparatives-adverbs.mp3",
+    "bytes": 68688,
+    "keys": [
+      "more expensive",
+      "hardly ever",
+      "carefully",
+      "better",
+      "the best"
+    ]
+  },
+  {
+    "id": "p3-05-quantifiers-a2",
+    "parte": 3,
+    "cat": "Quantificadores A2",
+    "text": "There's a little milk left, and a few biscuits. We haven't got much time, and there aren't many seats. There are a lot of people in the queue.",
+    "legenda": "some/any, much/many, a lot of, a few e a little",
+    "voice": "Hollie UK HD",
+    "file": "p3-05-quantifiers-a2.mp3",
+    "bytes": 62064,
+    "keys": [
+      "a few",
+      "a little",
+      "a lot of",
+      "biscuits"
+    ]
+  },
+  {
+    "id": "p3-06-modals-a2",
+    "parte": 3,
+    "cat": "Modais A2 (UK)",
+    "text": "You mustn't park here. You don't have to wear a tie. You needn't bring anything. You should see a doctor. It might rain later.",
+    "legenda": "Modais A2: mustn't × don't have to, needn't (UK), should, might",
+    "voice": "Oliver UK HD",
+    "file": "p3-06-modals-a2.mp3",
+    "bytes": 64080,
+    "keys": [
+      "mustn't",
+      "don't have to",
+      "needn't",
+      "should",
+      "might"
+    ]
+  },
+  {
+    "id": "p3-07-present-perfect-intro",
+    "parte": 3,
+    "cat": "Present Perfect A2 (UK)",
+    "text": "Have you ever been to Scotland? I've never tried haggis. She's just arrived. We've already booked the tickets. Have you finished yet?",
+    "legenda": "Present perfect introdutório britânico: ever, never, just, already, yet",
+    "voice": "Hollie UK HD",
+    "file": "p3-07-present-perfect-intro.mp3",
+    "bytes": 69120,
+    "keys": [
+      "present perfect",
+      "Have you ever",
+      "just",
+      "already",
+      "yet"
+    ]
+  },
+  {
+    "id": "p3-08-verb-patterns-a2",
+    "parte": 3,
+    "cat": "Padrões Verbais A2",
+    "text": "I want to learn English. She decided to move to Leeds. I enjoy reading novels. Have you finished writing the email?",
+    "legenda": "Verbo + to-infinitivo vs. verbo + -ing no nível A2",
+    "voice": "Oliver UK HD",
+    "file": "p3-08-verb-patterns-a2.mp3",
+    "bytes": 57744,
+    "keys": [
+      "decided to",
+      "enjoy reading",
+      "finished writing",
+      "small talk"
+    ]
+  },
+  {
+    "id": "p3-09-dialogue-a2-interview",
+    "parte": 3,
+    "cat": "Diálogo (2 Vozes UK)",
+    "text": "[F] Thanks for coming in today, Daniel. Tell me a bit about your last job. [M] I worked as a customer assistant in a bookshop for two years. I really enjoyed helping people. [F] Great. Have you ever used a stock management system? [M] Yes, I have. I used one every day and I learnt it quite quickly. [F] That's lovely. Can you work at the weekend? [M] Yes, I don't mind working on Saturdays, and I can start next Monday. [F] Brilliant. We'll call you on Friday afternoon to let you know. [M] Thank you very much. I look forward to hearing from you.",
+    "legenda": "Diálogo A2: entrevista de emprego simples em Manchester (2 vozes UK)",
+    "voice": "Diálogo UK HD · Hollie & Oliver",
+    "file": "p3-09-dialogue-a2-interview.mp3",
+    "bytes": 251856,
+    "keys": [
+      "learnt",
+      "customer assistant",
+      "I don't mind",
+      "look forward to"
+    ]
+  },
+  {
+    "id": "p4-01-present-perfect-for-since",
+    "parte": 4,
+    "cat": "Tempos B1",
+    "text": "I've lived in London for three years. She's worked here since twenty twenty-two. How long have you known him? I moved here in twenty twenty-three.",
+    "legenda": "Present perfect × past simple com for, since e how long",
+    "voice": "Hollie UK HD",
+    "file": "p4-01-present-perfect-for-since.mp3",
+    "bytes": 68976,
+    "keys": [
+      "for",
+      "since",
+      "how long",
+      "for/since"
+    ]
+  },
+  {
+    "id": "p4-02-narrative-past-perfect",
+    "parte": 4,
+    "cat": "Narrativa B1",
+    "text": "When we arrived at the station, the train had already left. I realised I had forgotten my passport at home.",
+    "legenda": "Tempos narrativos e past perfect simples",
+    "voice": "Oliver UK HD",
+    "file": "p4-02-narrative-past-perfect.mp3",
+    "bytes": 45216,
+    "keys": [
+      "past perfect",
+      "had already left",
+      "realised"
+    ]
+  },
+  {
+    "id": "p4-03-used-to-would",
+    "parte": 4,
+    "cat": "Hábitos no Passado",
+    "text": "I used to live in a small village. We didn't use to have a car. Every summer, we would cycle down to the coast.",
+    "legenda": "used to (hábitos e estados) vs. would (ações repetidas)",
+    "voice": "Hollie UK HD",
+    "file": "p4-03-used-to-would.mp3",
+    "bytes": 53856,
+    "keys": [
+      "used to",
+      "would",
+      "didn't use to"
+    ]
+  },
+  {
+    "id": "p4-04-conditionals-0-1-2",
+    "parte": 4,
+    "cat": "Condicionais B1",
+    "text": "If you heat ice, it melts. Unless we leave now, we'll miss the train. If I were you, I'd accept the offer, as long as the salary is fair.",
+    "legenda": "Condicionais 0, 1 e 2 com unless, as long as e If I were you",
+    "voice": "Oliver UK HD",
+    "file": "p4-04-conditionals-0-1-2.mp3",
+    "bytes": 62352,
+    "keys": [
+      "If I were you",
+      "unless",
+      "as long as"
+    ]
+  },
+  {
+    "id": "p4-05-passive-voice-b1",
+    "parte": 4,
+    "cat": "Voz Passiva B1",
+    "text": "The bridge was built in eighteen ninety-four. Tea is grown in India. The parcel has just been delivered. This room is cleaned every morning.",
+    "legenda": "Voz passiva (presente, passado e present perfect)",
+    "voice": "Hollie UK HD",
+    "file": "p4-05-passive-voice-b1.mp3",
+    "bytes": 66384,
+    "keys": [
+      "was built",
+      "has just been delivered",
+      "passive voice"
+    ]
+  },
+  {
+    "id": "p4-06-reported-speech-b1",
+    "parte": 4,
+    "cat": "Discurso Indireto B1",
+    "text": "She said she was busy. He told me he had finished the report. They asked whether I could attend the meeting on Thursday.",
+    "legenda": "Reported speech: say vs. tell, recuo verbal e whether/if",
+    "voice": "Oliver UK HD",
+    "file": "p4-06-reported-speech-b1.mp3",
+    "bytes": 50688,
+    "keys": [
+      "reported speech",
+      "say",
+      "tell",
+      "whether"
+    ]
+  },
+  {
+    "id": "p4-07-relative-clauses-phrasal",
+    "parte": 4,
+    "cat": "Relativas & Phrasal Verbs",
+    "text": "That's the colleague who helped me. The laptop that I bought yesterday is brilliant. We ran out of coffee, so I'll pick some up on the way back.",
+    "legenda": "Relative clauses e phrasal verbs frequentes do B1",
+    "voice": "Hollie UK HD",
+    "file": "p4-07-relative-clauses-phrasal.mp3",
+    "bytes": 61344,
+    "keys": [
+      "phrasal verbs",
+      "ran out of",
+      "pick up",
+      "relative clauses"
+    ]
+  },
+  {
+    "id": "p4-08-pronunciation-b1-tags",
+    "parte": 4,
+    "cat": "Pronúncia & Tags B1",
+    "text": "It's a lovely day, isn't it? You haven't seen my keys, have you? Let's take a break, shall we? Could you possibly clarify that point?",
+    "legenda": "Question tags (entonação descendente × ascendente) e aulas B1",
+    "voice": "Oliver UK HD",
+    "file": "p4-08-pronunciation-b1-tags.mp3",
+    "bytes": 64224,
+    "keys": [
+      "question tags",
+      "isn't it",
+      "shall we",
+      "be able to"
+    ]
+  },
+  {
+    "id": "p4-09-dialogue-b1-consumer-uk",
+    "parte": 4,
+    "cat": "Diálogo (2 Vozes UK)",
+    "text": "[M] Excuse me, I bought these headphones here last Tuesday, and the left side has stopped working. [F] I'm really sorry to hear that. Have you got the receipt with you? [M] Yes, here it is. I've only used them twice, so I'd prefer a refund rather than a replacement, if that's alright. [F] Of course. Under the Consumer Rights Act, you're entitled to a full refund within thirty days. [M] That's brilliant, thank you. Will it go straight back onto my card? [F] Yes, it should appear in two to three working days. Let me process that for you right now.",
+    "legenda": "Diálogo B1: reclamação educada numa loja britânica (2 vozes UK)",
+    "voice": "Diálogo UK HD · Hollie & Oliver",
+    "file": "p4-09-dialogue-b1-consumer-uk.mp3",
+    "bytes": 236448,
+    "keys": [
+      "refund",
+      "replacement",
+      "entitled to",
+      "working days"
+    ]
+  },
+  {
+    "id": "p5-01-conditionals-3-mixed",
+    "parte": 5,
+    "cat": "Condicionais B2",
+    "text": "If we had left earlier, we wouldn't have missed the flight. If I had studied medicine, I would be a doctor now.",
+    "legenda": "Terceira condicional e condicionais mistas (would've / hadn't)",
+    "voice": "Hollie UK HD",
+    "file": "p5-01-conditionals-3-mixed.mp3",
+    "bytes": 45792,
+    "keys": [
+      "would have",
+      "would've",
+      "third conditional",
+      "mixed conditional"
+    ]
+  },
+  {
+    "id": "p5-02-wish-if-only-rather",
+    "parte": 5,
+    "cat": "Desejos & Preferências",
+    "text": "I wish I lived closer to the centre. If only I hadn't sent that email! I'd rather you didn't mention it yet. It's high time we updated the policy.",
+    "legenda": "wish, if only, would rather e it's high time",
+    "voice": "Oliver UK HD",
+    "file": "p5-02-wish-if-only-rather.mp3",
+    "bytes": 66240,
+    "keys": [
+      "wish",
+      "if only",
+      "would rather",
+      "it's high time"
+    ]
+  },
+  {
+    "id": "p5-03-perfect-modals",
+    "parte": 5,
+    "cat": "Modais Perfeitos B2",
+    "text": "She must have forgotten about the call. He can't have finished already. You shouldn't have said that. We could have avoided the delay.",
+    "legenda": "Modais perfeitos: must have, can't have, shouldn't have, could have",
+    "voice": "Hollie UK HD",
+    "file": "p5-03-perfect-modals.mp3",
+    "bytes": 61488,
+    "keys": [
+      "must have",
+      "can't have",
+      "shouldn't have",
+      "could have"
+    ]
+  },
+  {
+    "id": "p5-04-advanced-passive-reporting",
+    "parte": 5,
+    "cat": "Passiva & Relato B2",
+    "text": "I'm having my laptop repaired. The project is expected to launch in October. She insisted on paying. He denied having leaked the memo.",
+    "legenda": "Passiva causativa (have something done) e verbos de relato",
+    "voice": "Oliver UK HD",
+    "file": "p5-04-advanced-passive-reporting.mp3",
+    "bytes": 64512,
+    "keys": [
+      "is expected to",
+      "insisted on",
+      "denied",
+      "having"
+    ]
+  },
+  {
+    "id": "p5-05-discourse-markers-b2",
+    "parte": 5,
+    "cat": "Coesão & Escrita B2",
+    "text": "However, the data suggests otherwise. Nevertheless, we proceeded. Whereas the first option is cheaper, the second is far more scalable. Yours sincerely, Yours faithfully.",
+    "legenda": "Marcadores de discurso, contraste formal e fechos britânicos",
+    "voice": "Hollie UK HD",
+    "file": "p5-05-discourse-markers-b2.mp3",
+    "bytes": 86832,
+    "keys": [
+      "however",
+      "nevertheless",
+      "whereas",
+      "Yours sincerely",
+      "Yours faithfully",
+      "comma splice"
+    ]
+  },
+  {
+    "id": "p5-06-verb-patterns-used-to",
+    "parte": 5,
+    "cat": "Padrões & Be Used To",
+    "text": "I remembered to lock the door. I remember locking the door. Stop to rest vs. stop smoking. I'm getting used to driving on the left in the UK.",
+    "legenda": "Verbo + -ing × infinitivo com mudança de sentido e be/get used to",
+    "voice": "Oliver UK HD",
+    "file": "p5-06-verb-patterns-used-to.mp3",
+    "bytes": 66384,
+    "keys": [
+      "be used to",
+      "get used to",
+      "remember to",
+      "stop smoking"
+    ]
+  },
+  {
+    "id": "p5-07-phrasal-collocations-b2",
+    "parte": 5,
+    "cat": "Phrasal Verbs & Colocações",
+    "text": "We need to come up with a solution and put off the launch until Friday. She brought up an important issue. Make a decision, take responsibility, reach a consensus.",
+    "legenda": "Phrasal verbs de 3 partes e colocações fortes do B2",
+    "voice": "Hollie UK HD",
+    "file": "p5-07-phrasal-collocations-b2.mp3",
+    "bytes": 73296,
+    "keys": [
+      "come up with",
+      "put off",
+      "brought up",
+      "reach a consensus"
+    ]
+  },
+  {
+    "id": "p5-08-pronunciation-hedging-b2",
+    "parte": 5,
+    "cat": "Prosódia & Hedging B2",
+    "text": "It tends to be rather expensive. To some extent, I agree, although the evidence appears to be inconclusive. That's a fair point, isn't it?",
+    "legenda": "Hedging acadêmico/britânico e entonação fall-rise",
+    "voice": "Oliver UK HD",
+    "file": "p5-08-pronunciation-hedging-b2.mp3",
+    "bytes": 59328,
+    "keys": [
+      "hedging",
+      "fall-rise",
+      "to some extent",
+      "inconclusive"
+    ]
+  },
+  {
+    "id": "p5-09-dialogue-b2-pub-remote",
+    "parte": 5,
+    "cat": "Diálogo (2 Vozes UK)",
+    "text": "[M] So, are they really asking everyone to go back to the office four days a week? [F] Apparently so, yes. I mean, I can see why management want more collaboration, though it feels a bit short-sighted. [M] Definitely. If they'd consulted the team first, they wouldn't have had such a backlash. [F] Exactly. To be fair, being in the office twice a week is great for mentoring juniors, whereas commuting every day just drains your energy. [M] You're spot on. I've got so used to hybrid working that I'd seriously think about looking elsewhere if they made it mandatory. [F] Same here. Still, they might soften the policy once they see the survey results.",
+    "legenda": "Diálogo B2: debate britânico no pub sobre trabalho remoto (2 vozes UK)",
+    "voice": "Diálogo UK HD · Hollie & Oliver",
+    "file": "p5-09-dialogue-b2-pub-remote.mp3",
+    "bytes": 264240,
+    "keys": [
+      "backlash",
+      "short-sighted",
+      "spot on",
+      "commuting",
+      "hybrid working"
+    ]
+  },
+  {
+    "id": "p6-01-inversion-c1",
+    "parte": 6,
+    "cat": "Sintaxe C1",
+    "text": "Not only did the proposal cut costs, but it also improved reliability. Rarely have I seen such thorough analysis. Little did we know how quickly the market would shift. Had we acted sooner, the outage would have been prevented.",
+    "legenda": "Inversão negativa e condicional sem if (Not only did..., Rarely have..., Had we...)",
+    "voice": "Hollie UK HD",
+    "file": "p6-01-inversion-c1.mp3",
+    "bytes": 99792,
+    "keys": [
+      "Not only did",
+      "Rarely have",
+      "Little did",
+      "Had we"
+    ]
+  },
+  {
+    "id": "p6-02-cleft-sentences",
+    "parte": 6,
+    "cat": "Ênfase & Clefts C1",
+    "text": "It was the latency spike that triggered the alert. What worries me most is the lack of observability. All I'm asking for is a realistic timeline.",
+    "legenda": "It-clefts, wh-clefts e foco informacional",
+    "voice": "Oliver UK HD",
+    "file": "p6-02-cleft-sentences.mp3",
+    "bytes": 60336,
+    "keys": [
+      "cleft sentences",
+      "it-cleft",
+      "wh-cleft",
+      "All I'm asking"
+    ]
+  },
+  {
+    "id": "p6-03-participle-clauses",
+    "parte": 6,
+    "cat": "Cláusulas Participiais",
+    "text": "Having reviewed the evidence, the committee revised its recommendation. Built to withstand heavy traffic, the platform rarely slows down.",
+    "legenda": "Participle clauses adverbiais e prevenção de dangling participles",
+    "voice": "Hollie UK HD",
+    "file": "p6-03-participle-clauses.mp3",
+    "bytes": 57744,
+    "keys": [
+      "participle clauses",
+      "dangling participle",
+      "Having reviewed"
+    ]
+  },
+  {
+    "id": "p6-04-academic-hedging-c1",
+    "parte": 6,
+    "cat": "Registro Acadêmico C1",
+    "text": "These findings lend support to the hypothesis, albeit with notable caveats. It would be premature to draw definitive conclusions without longitudinal data.",
+    "legenda": "Escrita acadêmica avançada: hedging calibrado e nominalização",
+    "voice": "Oliver UK HD",
+    "file": "p6-04-academic-hedging-c1.mp3",
+    "bytes": 60768,
+    "keys": [
+      "albeit",
+      "caveats",
+      "longitudinal",
+      "being critical"
+    ]
+  },
+  {
+    "id": "p6-05-british-understatement",
+    "parte": 6,
+    "cat": "Pragmática Britânica C1",
+    "text": "That's a brave decision. I'm not entirely convinced that will work. With respect, there may be a slight flaw in that assumption. It's not quite what we had in mind.",
+    "legenda": "Understatement britânico em reuniões e discordância diplomática",
+    "voice": "Hollie UK HD",
+    "file": "p6-05-british-understatement.mp3",
+    "bytes": 75168,
+    "keys": [
+      "understatement",
+      "With respect",
+      "not entirely convinced",
+      "slight flaw"
+    ]
+  },
+  {
+    "id": "p6-06-negotiation-chairing",
+    "parte": 6,
+    "cat": "Reuniões & Negociação C1",
+    "text": "Shall we kick off? Let's park that for now and circle back to it under any other business. Where do we have room to manoeuvre on the deadline?",
+    "legenda": "Condução de reuniões (chairing) e negociação em inglês britânico",
+    "voice": "Oliver UK HD",
+    "file": "p6-06-negotiation-chairing.mp3",
+    "bytes": 56592,
+    "keys": [
+      "chairing",
+      "kick off",
+      "circle back",
+      "room to manoeuvre"
+    ]
+  },
+  {
+    "id": "p6-07-prominence-prosody-c1",
+    "parte": 6,
+    "cat": "Prosódia & Prominência C1",
+    "text": "We didn't say the design was wrong; we said the timing was risky. I do appreciate the effort, honestly.",
+    "legenda": "Acento contrastivo (prominence), auxiliar enfático do e tom fall-rise",
+    "voice": "Hollie UK HD",
+    "file": "p6-07-prominence-prosody-c1.mp3",
+    "bytes": 46656,
+    "keys": [
+      "prominence",
+      "do so",
+      "word formation"
+    ]
+  },
+  {
+    "id": "p6-08-dialogue-c1-boardroom",
+    "parte": 6,
+    "cat": "Diálogo (2 Vozes UK)",
+    "text": "[F] Right, thanks everyone for joining. Before we sign off on the Q3 roadmap, there's one constraint we ought to address. [M] Go ahead. Is this about the compliance audit being brought forward? [F] Precisely. Had the deadline stayed in November, we'd have had plenty of buffer. As it stands, trying to ship both features looks rather ambitious. [M] I hear you. What if we ring-fence the audit deliverables and push the analytics dashboard to October? [F] That's a sensible compromise. Provided the stakeholders agree to the phased rollout, I'm happy to champion that proposal. [M] Brilliant. I'll circulate a concise summary before close of play today.",
+    "legenda": "Diálogo C1: negociação de escopo e prazo em reunião em Londres (2 vozes UK)",
+    "voice": "Diálogo UK HD · Hollie & Oliver",
+    "file": "p6-08-dialogue-c1-boardroom.mp3",
+    "bytes": 276480,
+    "keys": [
+      "sign off",
+      "ring-fence",
+      "phased rollout",
+      "close of play",
+      "sensible compromise"
+    ]
+  },
+  {
+    "id": "p7-01-fronting-precision-c2",
+    "parte": 7,
+    "cat": "Sintaxe & Estilo C2",
+    "text": "Compelling though the argument may appear, its premise remains unsubstantiated. Seldom, if ever, has a regulatory reform provoked such polarisation.",
+    "legenda": "Fronting concessivo (though/as), elipse refinada e precisão sintática",
+    "voice": "Hollie UK HD",
+    "file": "p7-01-fronting-precision-c2.mp3",
+    "bytes": 66672,
+    "keys": [
+      "fronting",
+      "Compelling though",
+      "Seldom, if ever",
+      "unsubstantiated"
+    ]
+  },
+  {
+    "id": "p7-02-register-nuance-c2",
+    "parte": 7,
+    "cat": "Semântica Fina & Registro",
+    "text": "Childish versus childlike. Economical versus economic. Disinterested versus uninterested. A moot point in British English means open to debate.",
+    "legenda": "Conotação fina, precisão lexical e nuances UK (a moot point)",
+    "voice": "Oliver UK HD",
+    "file": "p7-02-register-nuance-c2.mp3",
+    "bytes": 69696,
+    "keys": [
+      "register clash",
+      "a moot point",
+      "disinterested",
+      "economical"
+    ]
+  },
+  {
+    "id": "p7-03-nativelike-selection",
+    "parte": 7,
+    "cat": "Colocações & Naturalidade",
+    "text": "Bitterly disappointed, deeply ingrained, starkly contrasting, a foregone conclusion, to err on the side of caution, to take something with a pinch of salt.",
+    "legenda": "Nativelike selection: colocações de alta sofisticação e idioms UK",
+    "voice": "Hollie UK HD",
+    "file": "p7-03-nativelike-selection.mp3",
+    "bytes": 61632,
+    "keys": [
+      "nativelike selection",
+      "chunks",
+      "pinch of salt",
+      "foregone conclusion",
+      "err on the side of caution"
+    ]
+  },
+  {
+    "id": "p7-04-stylistic-editing-c2",
+    "parte": 7,
+    "cat": "Escrita & Voz Autoral C2",
+    "text": "Avoid zombie nouns: instead of 'the implementation of the optimisation of the process', write 'we optimised the process'. Clarity outperforms pomposity.",
+    "legenda": "Corte de nominalizações excessivas (zombie nouns) e estilo claro",
+    "voice": "Oliver UK HD",
+    "file": "p7-04-stylistic-editing-c2.mp3",
+    "bytes": 60336,
+    "keys": [
+      "zombie nouns",
+      "peer review",
+      "viva voce",
+      "depth"
+    ]
+  },
+  {
+    "id": "p7-05-hostile-qa-mediation",
+    "parte": 7,
+    "cat": "Pressão & Mediação C2",
+    "text": "That's a fair challenge, and it gets to the heart of the trade-off. If I may reframe the question, the crux isn't whether we invest, but where the marginal return is highest.",
+    "legenda": "Questionamento hostil, mediação e síntese sob pressão",
+    "voice": "Hollie UK HD",
+    "file": "p7-05-hostile-qa-mediation.mp3",
+    "bytes": 68256,
+    "keys": [
+      "fair challenge",
+      "reframe the question",
+      "the crux",
+      "marginal return"
+    ]
+  },
+  {
+    "id": "p7-06-cpe-prosody-c2",
+    "parte": 7,
+    "cat": "Exame C2 & Prosódia",
+    "text": "C2 Proficiency tests precision under time pressure: nuanced register control, effortless turn-taking, and noticing subtle pragmatic cues in real British speech.",
+    "legenda": "C2 Proficiency (CPE), noticing e o caminho pós-C2",
+    "voice": "Oliver UK HD",
+    "file": "p7-06-cpe-prosody-c2.mp3",
+    "bytes": 61056,
+    "keys": [
+      "C2 Proficiency",
+      "noticing",
+      "Cambridge English Scale",
+      "Mastery"
+    ]
+  },
+  {
+    "id": "p7-07-dialogue-c2-seminar",
+    "parte": 7,
+    "cat": "Diálogo (2 Vozes UK)",
+    "text": "[M] Compelling though your corpus findings are, couldn't one argue that the sample skews heavily towards metropolitan speakers? [F] That's a very fair challenge, and one we wrestled with extensively. While the London sub-corpus is admittedly over-represented, the regional controls yielded virtually identical pragmatic patterns. [M] Interesting — so the divergence isn't merely geographical, then? [F] Precisely. It's generational and institutional register that accounts for most of the variance, rather than postcode alone. [M] That certainly reframes the debate. I'd be keen to see how the longitudinal follow-up bears that out. [F] Likewise — we're aiming to submit the follow-up for peer review early next autumn.",
+    "legenda": "Diálogo C2: defesa crítica em seminário acadêmico britânico (2 vozes UK)",
+    "voice": "Diálogo UK HD · Hollie & Oliver",
+    "file": "p7-07-dialogue-c2-seminar.mp3",
+    "bytes": 282096,
+    "keys": [
+      "wrestled with",
+      "bears that out",
+      "metropolitan",
+      "variance"
+    ]
+  },
+  {
+    "id": "p8-01-it-pronunciation-uk",
+    "parte": 8,
+    "cat": "TI Básico · Pronúncia",
+    "text": "cache, queue, query, schema, daemon, archive, deprecation, latency, throughput, boolean, asynchronous, tuple, hierarchy, route.",
+    "legenda": "Pronúncia IPA UK de termos essenciais de computação (cache, route, schema)",
+    "voice": "Hollie UK HD",
+    "file": "p8-01-it-pronunciation-uk.mp3",
+    "bytes": 72432,
+    "keys": [
+      "cache",
+      "query",
+      "schema",
+      "deprecation",
+      "latency",
+      "throughput",
+      "asynchronous",
+      "route"
+    ]
+  },
+  {
+    "id": "p8-02-errors-logs-rfc",
+    "parte": 8,
+    "cat": "TI Básico · Logs & RFC 2119",
+    "text": "Null pointer exception. Connection timed out. Permission denied. Under RFC 2119, MUST means an absolute requirement, SHOULD means recommended, and MAY means truly optional.",
+    "legenda": "Mensagens de erro, stack traces, logs e verbos normativos RFC 2119",
+    "voice": "Oliver UK HD",
+    "file": "p8-02-errors-logs-rfc.mp3",
+    "bytes": 85392,
+    "keys": [
+      "stack traces",
+      "logs",
+      "log",
+      "timed out",
+      "RFC 2119"
+    ]
+  },
+  {
+    "id": "p8-03-async-no-hello",
+    "parte": 8,
+    "cat": "TI Básico · Assíncrono",
+    "text": "Hi Alex — quick question about the staging database: are we refreshing the seed data before two o'clock? No worries if you're heads-down, happy to pick this up tomorrow.",
+    "legenda": "Comunicação assíncrona eficaz (No Hello) no Slack, Teams e e-mail",
+    "voice": "Hollie UK HD",
+    "file": "p8-03-async-no-hello.mp3",
+    "bytes": 69840,
+    "keys": [
+      "No Hello",
+      "staging",
+      "heads-down",
+      "pick this up"
+    ]
+  },
+  {
+    "id": "p8-04-daily-tickets",
+    "parte": 8,
+    "cat": "TI Intermediário · Daily & Tickets",
+    "text": "Yesterday I wrapped up the authentication fix and opened a pull request. Today I'm pairing with Sam on the pagination bug. My only blocker is waiting for staging credentials.",
+    "legenda": "Dailies/stand-ups (Scrum Guide 2020), tickets e bug reports",
+    "voice": "Oliver UK HD",
+    "file": "p8-04-daily-tickets.mp3",
+    "bytes": 71424,
+    "keys": [
+      "Sprint Goal",
+      "user stories",
+      "bug reports",
+      "blocker",
+      "pull request"
+    ]
+  },
+  {
+    "id": "p8-05-commits-prs-review",
+    "parte": 8,
+    "cat": "TI Intermediário · PR & Code Review",
+    "text": "nit: could we rename this helper for clarity? suggestion (non-blocking): extracting this query into a repository method would make unit testing much cleaner. Looks good to me!",
+    "legenda": "Conventional Commits, PRs e Conventional Comments em code review",
+    "voice": "Hollie UK HD",
+    "file": "p8-05-commits-prs-review.mp3",
+    "bytes": 76464,
+    "keys": [
+      "code review",
+      "Conventional Comments",
+      "Conventional Commits",
+      "non-blocking"
+    ]
+  },
+  {
+    "id": "p8-06-docs-diataxis",
+    "parte": 8,
+    "cat": "TI Intermediário · Documentação",
+    "text": "Diátaxis separates tutorials, how-to guides, technical reference, and explanation. Keep runbooks actionable so the on-call engineer can mitigate an incident at three in the morning.",
+    "legenda": "Documentação técnica (Diátaxis), READMEs, runbooks e changelogs",
+    "voice": "Oliver UK HD",
+    "file": "p8-06-docs-diataxis.mp3",
+    "bytes": 71280,
+    "keys": [
+      "runbooks",
+      "on-call",
+      "mitigate",
+      "rollback"
+    ]
+  },
+  {
+    "id": "p8-07-tech-interview-system",
+    "parte": 8,
+    "cat": "TI Intermediário · Entrevista",
+    "text": "Before jumping into code, let me clarify the functional requirements and scale constraints. The core trade-off here is strong consistency versus lower read latency.",
+    "legenda": "Live coding e system design: clarificar requisitos e trade-offs",
+    "voice": "Hollie UK HD",
+    "file": "p8-07-tech-interview-system.mp3",
+    "bytes": 70704,
+    "keys": [
+      "live coding",
+      "system design",
+      "trade-offs",
+      "strong consistency"
+    ]
+  },
+  {
+    "id": "p8-08-design-docs-incidents",
+    "parte": 8,
+    "cat": "TI Avançado · Arquitetura & SRE",
+    "text": "This RFC outlines three architectural alternatives, their error budgets, and our rollback strategy. In a blameless postmortem, we focus on systemic safeguards rather than individual fault. Disagree and commit.",
+    "legenda": "Design docs, RFCs/ADRs, blameless postmortems, error budgets e liderança",
+    "voice": "Oliver UK HD",
+    "file": "p8-08-design-docs-incidents.mp3",
+    "bytes": 85392,
+    "keys": [
+      "design doc",
+      "design docs",
+      "RFCs",
+      "blameless postmortems",
+      "error budgets",
+      "disagree and commit",
+      "SEV-1",
+      "stakeholders"
+    ]
+  },
+  {
+    "id": "p8-09-dialogue-it-incident-uk",
+    "parte": 8,
+    "cat": "Diálogo TI (2 Vozes UK)",
+    "text": "[F] Morning! Just jumping on the SEV-1 bridge — have we isolated what triggered the checkout latency spike? [M] Yes, it correlates directly with release four-point-twelve. A missing index on the orders table caused full scans under peak traffic. [F] Got it. What's the safest mitigation right now — rolling back the deployment or applying the index concurrently? [M] Rolling back takes ninety seconds and immediately restores our SLO. Then we can test the migration properly in staging. [F] Agreed — let's roll back straight away. I'll update stakeholders on the status page and schedule the blameless postmortem for tomorrow morning. [M] Brilliant, triggering the rollback now. I'll share the timeline and metrics in the incident channel once checkout error rates flatten out.",
+    "legenda": "Diálogo TI: triagem de incidente SEV-1 e code review em equipe UK (2 vozes UK)",
+    "voice": "Diálogo UK HD · Hollie & Oliver",
+    "file": "p8-09-dialogue-it-incident-uk.mp3",
+    "bytes": 313920,
+    "keys": [
+      "mitigation",
+      "rolling back",
+      "status page",
+      "checkout",
+      "error rates"
+    ]
+  }
+]
