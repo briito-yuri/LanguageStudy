@@ -5509,6 +5509,10 @@ Start with a casual greeting appropriate to LEVEL and ask one easy question.
 
 
 <style id="en-web-nav-css">
+.en-ex-nav-pill {
+  display: inline-flex; align-items: center; gap: 5px; padding: 5px 11px; border-radius: 999px; border: 1px solid var(--linha); background: var(--lavado); color: var(--tinta); font-family: var(--sans); font-size: 12px; font-weight: 700; text-decoration: none; white-space: nowrap;
+}
+.en-ex-nav-pill:hover { border-color: var(--destaque); color: var(--destaque); background: var(--destaque-claro); }
 .en-nav-link {
   display: inline-flex;
   align-items: center;
@@ -5585,10 +5589,15 @@ Start with a casual greeting appropriate to LEVEL and ask one easy question.
   // 1) Botão "Exercícios (20)" na topbar-extra do V10
   var slot = document.querySelector(".topbar-extra");
   if(slot){
+    var pBtn = document.createElement("a");
+    pBtn.className = "en-ex-nav-pill";
+    pBtn.href = "index.html";
+    pBtn.textContent = "Partes";
+    slot.appendChild(pBtn);
     var a = document.createElement("a");
     a.className = "en-nav-link";
     a.href = "exercicios/index.html";
-    a.textContent = "Exercícios (20)";
+    a.textContent = "Exercícios";
     slot.appendChild(a);
   }
   // 2) Atalhos diretos para Lista + Gabarito de cada Parte (1 a 8)
